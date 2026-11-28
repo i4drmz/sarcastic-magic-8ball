@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-11-28T08:10:03.321Z",
+  "generatedAt": "2026-11-28T20:23:33.737Z",
   "count": 50,
   "songs": [
+    {
+      "title": "cave",
+      "artist": "김나영",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/976/15204976_20261125141545_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604085001"
+    },
+    {
+      "title": "Someone said that.",
+      "artist": "정밀아",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/472/15204472_20261125120050_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604083328"
+    },
+    {
+      "title": "The more you love,",
+      "artist": "성태 (포스트맨)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/048/15210048_20261126144546_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604099299"
+    },
+    {
+      "title": "Live better than I did.",
+      "artist": "임가영",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/151/99/108/15199108_20261127130637_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604068500"
+    },
+    {
+      "title": "Where We At",
+      "artist": "ABOUT (어바웃)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/473/15204473_20261125120110_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604083333"
+    },
+    {
+      "title": "Make a wish",
+      "artist": "Big Ocean",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/13/496/15213496_20261127111618_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604109343"
+    },
+    {
+      "title": "Porto (Feat. Yooin)",
+      "artist": "노르웨이 숲",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/134/00/145/13400145_20261126185538_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604097236"
+    },
+    {
+      "title": "INTO YOU",
+      "artist": "문현아",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/474/15204474_20261125120111_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604083335"
+    },
+    {
+      "title": "Why did you give me your love?",
+      "artist": "리디아 (Lydia)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/722/15209722_20261126120513_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604098640"
+    },
+    {
+      "title": "peanut butter",
+      "artist": "스티피 (STEEPY)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/727/15210727_20261126173235_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604101706"
+    },
+    {
+      "title": "Feat. Gist",
+      "artist": "노아주다 (noahjooda)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/929/15204929_20261125135439_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604084742"
+    },
     {
       "title": "Fany Hwang",
       "artist": "이영훈",
@@ -93,7 +159,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604100821"
     },
     {
-      "title": "Because it has to be you every day.",
+      "title": "Because it has to be you every day",
       "artist": "오월오일 ( 五月五日 )",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/164/15209164_20261126095654_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604096799"
@@ -111,7 +177,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604098709"
     },
     {
-      "title": "Window Seat (Feat. Jeong-ho)",
+      "title": "Window Seat (Feat. Jeongho)",
       "artist": "바부르즈",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/469/15204469_20261125120006_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604083297"
@@ -231,76 +297,10 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604098553"
     },
     {
-      "title": "One day, all of a sudden,",
+      "title": "One day, suddenly",
       "artist": "손지연",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/008/15210008_20261126142729_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604099188"
-    },
-    {
-      "title": "Starlight Walk (feat. Shirayuki Hina)",
-      "artist": "아주르 프로밀리아",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/174/15204174_20261125112839_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604082210"
-    },
-    {
-      "title": "FEAT. RAF SANDOU",
-      "artist": "Colde (콜드)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/05/191/15205191_20261125152741_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604086173"
-    },
-    {
-      "title": "2026",
-      "artist": "#안녕",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/151/95/057/15195057_20261123161923_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604056945"
-    },
-    {
-      "title": "Wintered",
-      "artist": "에피톤 프로젝트",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/151/99/474/15199474_20261124145542_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604069397"
-    },
-    {
-      "title": "It's okay because it's you.",
-      "artist": "숙희",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/040/15204040_20261125104458_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604081707"
-    },
-    {
-      "title": "GYARU!",
-      "artist": "치인",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/017/15210017_20261126143035_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604099213"
-    },
-    {
-      "title": "My heart's pounding. What should I do?",
-      "artist": "소밍",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/031/15210031_20261126143553_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604099235"
-    },
-    {
-      "title": "The Best Christmas",
-      "artist": "JUKINI (주키니)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/241/15204241_20261125113338_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604082394"
-    },
-    {
-      "title": "Way Of Love (sarangui Gil) Classic Ver.",
-      "artist": "김준선 (AK)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/151/99/403/15199403_20261124141730_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604069105"
-    },
-    {
-      "title": "Take a picture.",
-      "artist": "언더독스 (UnderDoggs)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/124/15210124_20261126151208_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604099626"
-    },
-    {
-      "title": "O",
-      "artist": "ChRocktikal (크록티칼)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/151/98/924/15198924_20261124111121_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604068000"
     }
   ]
 }
