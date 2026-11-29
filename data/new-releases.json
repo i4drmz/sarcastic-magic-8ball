@@ -1,7 +1,67 @@
 {
-  "generatedAt": "2026-11-29T07:45:10.671Z",
+  "generatedAt": "2026-11-29T20:44:32.470Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Borealis",
+      "artist": "먼데이 키즈",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/025/15210025_20261126143437_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604099227"
+    },
+    {
+      "title": "Stay",
+      "artist": "Colde (콜드)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/030/15210030_20261126143551_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604099233"
+    },
+    {
+      "title": "A Few Weeks Passed",
+      "artist": "윤지영",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/930/15204930_20261125135639_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604084743"
+    },
+    {
+      "title": "Effort and love are inversely proportional.",
+      "artist": "연서",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/024/15210024_20261126143337_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604099225"
+    },
+    {
+      "title": "What I want to hear from you",
+      "artist": "PATEKO (파테코)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/029/15210029_20261126143551_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604099232"
+    },
+    {
+      "title": "Snow For Love",
+      "artist": "스윗소로우 (SWEET SORROW)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/163/15209163_20261126095626_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604096795"
+    },
+    {
+      "title": "2027",
+      "artist": "순순희(기태)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/521/15204521_20261125120627_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604083533"
+    },
+    {
+      "title": "Even your tears",
+      "artist": "이아영",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/730/15209730_20261126120930_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604098681"
+    },
+    {
+      "title": "Temperature of the day",
+      "artist": "나비드 (NAVID)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/679/15209679_20261126114659_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604098539"
+    },
+    {
+      "title": "&#x08;Ahhk",
+      "artist": "호미들",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/167/15209167_20261126095755_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604096811"
+    },
     {
       "title": "1225",
       "artist": "네이비쿼카 (NavyQuokka)",
@@ -9,7 +69,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604098557"
     },
     {
-      "title": "How much I love you (With Ju Ye-in)",
+      "title": "How much I love you (with Ju Ye-in)",
       "artist": "새봄 (saevom)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/147/07/799/14707799_20261126144114_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604098073"
@@ -117,7 +177,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604109343"
     },
     {
-      "title": "Porto (feat. Yooin)",
+      "title": "Porto (Feat. Yooin)",
       "artist": "노르웨이 숲",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/134/00/145/13400145_20261126185538_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604097236"
@@ -159,7 +219,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604083294"
     },
     {
-      "title": "Chilgap-san",
+      "title": "Chilgap Mountain",
       "artist": "손빈아",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/041/15210041_20261126144342_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604099271"
@@ -237,70 +297,10 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604100821"
     },
     {
-      "title": "Because it has to be you every day.",
+      "title": "Because it has to be you every day",
       "artist": "오월오일 ( 五月五日 )",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/164/15209164_20261126095654_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604096799"
-    },
-    {
-      "title": "Moving On",
-      "artist": "김재환",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/283/15204283_20261125113628_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604082511"
-    },
-    {
-      "title": "HALO",
-      "artist": "WINKX (윙스)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/736/15209736_20261126121339_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604098709"
-    },
-    {
-      "title": "Window Seat (feat. Jeongho)",
-      "artist": "바부르즈",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/469/15204469_20261125120006_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604083297"
-    },
-    {
-      "title": "It's because you're pretty.",
-      "artist": "MELDY (멜디)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/536/15209536_20261126110251_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604097841"
-    },
-    {
-      "title": "My Only One",
-      "artist": "폴킴",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/734/15209734_20261126121034_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604098707"
-    },
-    {
-      "title": "English Ver.",
-      "artist": "aespa",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/345/15210345_20261126164239_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604100514"
-    },
-    {
-      "title": "What star did you come from?",
-      "artist": "나르샤 (Brown Eyed Girls)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/700/15209700_20261126115640_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604098586"
-    },
-    {
-      "title": "Over The New World",
-      "artist": "SAY MY NAME (세이마이네임)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/068/15210068_20261126150332_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604099371"
-    },
-    {
-      "title": "edisoncore",
-      "artist": "Coa White",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/151/99/119/15199119_20261124120229_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604068530"
-    },
-    {
-      "title": "NOMADESQUE (feat. Ha Hyun-woo)",
-      "artist": "양방언",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/061/15204061_20261125110437_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604081749"
     }
   ]
 }
