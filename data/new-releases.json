@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-11-28T20:23:33.737Z",
+  "generatedAt": "2026-11-29T07:45:10.671Z",
   "count": 50,
   "songs": [
+    {
+      "title": "1225",
+      "artist": "네이비쿼카 (NavyQuokka)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/686/15209686_20261126115120_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604098557"
+    },
+    {
+      "title": "How much I love you (With Ju Ye-in)",
+      "artist": "새봄 (saevom)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/147/07/799/14707799_20261126144114_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604098073"
+    },
+    {
+      "title": "Flower in the Snow",
+      "artist": "UNB",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/435/15210435_20261126171017_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604100753"
+    },
+    {
+      "title": "Line 1",
+      "artist": "김재원(Kimis06)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/016/15210016_20261126143032_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604099211"
+    },
+    {
+      "title": "I wish I could be your happiness (To. Jeong-yi)",
+      "artist": "신현우",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/417/15209417_20261126103932_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604097433"
+    },
+    {
+      "title": "Out of My Hands",
+      "artist": "임지우(imzoo)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/772/15210772_20261126173546_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604101884"
+    },
     {
       "title": "cave",
       "artist": "김나영",
@@ -15,13 +51,43 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604083328"
     },
     {
+      "title": "I was always anxious when I was alone, and I was lonely when we were together.",
+      "artist": "추화정",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/331/15210331_20261126162801_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604100489"
+    },
+    {
+      "title": "End of the day",
+      "artist": "NOWIZ",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/171/15209171_20261126095856_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604096819"
+    },
+    {
+      "title": "Tell me it's okay.",
+      "artist": "초원",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/488/15204488_20261125120214_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604083396"
+    },
+    {
+      "title": "Silent Blue",
+      "artist": "굿나잇스탠드",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/14/263/15214263_20261127155737_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604111449"
+    },
+    {
+      "title": "Falling Without U",
+      "artist": "노블레스",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/05/575/15205575_20261125165218_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604087643"
+    },
+    {
       "title": "The more you love,",
       "artist": "성태 (포스트맨)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/048/15210048_20261126144546_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604099299"
     },
     {
-      "title": "Live better than I did.",
+      "title": "Live better than me.",
       "artist": "임가영",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/151/99/108/15199108_20261127130637_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604068500"
@@ -33,13 +99,25 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604083333"
     },
     {
+      "title": "Numb",
+      "artist": "Hanbin Kim",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/492/15204492_20261125120316_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604083443"
+    },
+    {
+      "title": "For as long as now",
+      "artist": "Blin (블린)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/509/15204509_20261125120519_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604083507"
+    },
+    {
       "title": "Make a wish",
       "artist": "Big Ocean",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/13/496/15213496_20261127111618_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604109343"
     },
     {
-      "title": "Porto (Feat. Yooin)",
+      "title": "Porto (feat. Yooin)",
       "artist": "노르웨이 숲",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/134/00/145/13400145_20261126185538_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604097236"
@@ -81,7 +159,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604083294"
     },
     {
-      "title": "Chilgap Mountain",
+      "title": "Chilgap-san",
       "artist": "손빈아",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/041/15210041_20261126144342_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604099271"
@@ -159,7 +237,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604100821"
     },
     {
-      "title": "Because it has to be you every day",
+      "title": "Because it has to be you every day.",
       "artist": "오월오일 ( 五月五日 )",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/164/15209164_20261126095654_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604096799"
@@ -177,7 +255,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604098709"
     },
     {
-      "title": "Window Seat (Feat. Jeongho)",
+      "title": "Window Seat (feat. Jeongho)",
       "artist": "바부르즈",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/469/15204469_20261125120006_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604083297"
@@ -223,84 +301,6 @@
       "artist": "양방언",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/061/15204061_20261125110437_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604081749"
-    },
-    {
-      "title": "Limbo",
-      "artist": "우수현",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/259/15204259_20261125113438_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604082454"
-    },
-    {
-      "title": "Hotteok",
-      "artist": "이세준(유리상자)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/100/15210100_20261126150847_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604099504"
-    },
-    {
-      "title": "falling",
-      "artist": "이라온",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/075/15204075_20261125111015_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604081804"
-    },
-    {
-      "title": "Sunset",
-      "artist": "휘영",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/379/15204379_20261125114903_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604082924"
-    },
-    {
-      "title": "Old letter",
-      "artist": "박지우",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/060/15204060_20261125110345_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604081747"
-    },
-    {
-      "title": "Caroline",
-      "artist": "Maggie’s Garden",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/737/15209737_20261126121435_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604098713"
-    },
-    {
-      "title": "LOOK!",
-      "artist": "디타 (DITA)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/05/537/15205537_20261125164735_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604087562"
-    },
-    {
-      "title": "Messed Up",
-      "artist": "Slevin",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/04/137/15204137_20261125112255_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604082033"
-    },
-    {
-      "title": "MY DUALITY",
-      "artist": "MOVE ØN",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/663/15209663_20261126113318_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604098452"
-    },
-    {
-      "title": "Songbird",
-      "artist": "오존 (O3ohn)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/03/961/15203961_20261125102301_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604081482"
-    },
-    {
-      "title": "OVER U",
-      "artist": "KIIRAS (키라스)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/05/188/15205188_20261125152455_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604086163"
-    },
-    {
-      "title": "With a snowman as the cherry blossoms fall",
-      "artist": "놀이터의 그네",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/683/15209683_20261126114819_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604098553"
-    },
-    {
-      "title": "One day, suddenly",
-      "artist": "손지연",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/008/15210008_20261126142729_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604099188"
     }
   ]
 }
