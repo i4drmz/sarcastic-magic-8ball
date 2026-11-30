@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-30T05:04:05.847Z",
+  "ranAt": "2026-11-30T17:45:15.973Z",
   "success": false,
   "apiRequests": 18,
   "providersRegistered": [
@@ -21,11 +21,11 @@
       "ok": true,
       "httpStatus": 200,
       "items": 60,
-      "eventRelated": 1,
-      "extracted": 1,
-      "discarded": 59,
+      "eventRelated": 0,
+      "extracted": 0,
+      "discarded": 60,
       "discardReasons": {
-        "no_event_signal": 50,
+        "no_event_signal": 51,
         "not_event_announcement": 9
       }
     },
@@ -37,11 +37,11 @@
       "httpStatus": 200,
       "items": 60,
       "eventRelated": 5,
-      "extracted": 4,
+      "extracted": 5,
       "discarded": 55,
       "discardReasons": {
-        "not_event_announcement": 16,
-        "no_event_signal": 39
+        "no_event_signal": 40,
+        "not_event_announcement": 15
       }
     },
     {
@@ -55,8 +55,8 @@
       "extracted": 1,
       "discarded": 39,
       "discardReasons": {
-        "not_event_announcement": 9,
-        "no_event_signal": 30
+        "no_event_signal": 31,
+        "not_event_announcement": 8
       }
     },
     {
@@ -70,7 +70,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 10
+        "no_event_signal": 8,
+        "not_event_announcement": 2
       }
     },
     {
@@ -84,8 +85,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 8,
-        "not_event_announcement": 2
+        "no_event_signal": 6,
+        "not_event_announcement": 4
       }
     },
     {
@@ -99,8 +100,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 8,
-        "not_event_announcement": 2
+        "no_event_signal": 4,
+        "not_event_announcement": 6
       }
     },
     {
@@ -110,12 +111,12 @@
       "ok": true,
       "httpStatus": 200,
       "items": 10,
-      "eventRelated": 1,
+      "eventRelated": 2,
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 8,
-        "not_kpop": 1,
+        "no_event_signal": 7,
+        "not_kpop": 2,
         "not_event_announcement": 1
       }
     },
@@ -146,8 +147,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 9,
-        "not_event_announcement": 1
+        "no_event_signal": 6,
+        "not_event_announcement": 4
       }
     },
     {
@@ -161,8 +162,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 9,
-        "not_event_announcement": 1
+        "no_event_signal": 7,
+        "not_event_announcement": 3
       }
     },
     {
@@ -190,8 +191,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "not_event_announcement": 4,
-        "no_event_signal": 6
+        "no_event_signal": 6,
+        "not_event_announcement": 4
       }
     }
   ],
@@ -201,20 +202,20 @@
   "totalItems": 243,
   "totalEventRelated": 9,
   "totalExtracted": 6,
-  "totalDiscarded": 236,
+  "totalDiscarded": 237,
   "extractionAccuracyPct": 66.7,
-  "previousCount": 5,
+  "previousCount": 6,
   "writtenCount": 6,
   "changed": true,
   "published": false,
   "notes": [
-    "rss:soompi: items=60 related=1 extracted=1 discarded=59",
-    "rss:soompi-music: items=60 related=5 extracted=4 discarded=55",
+    "rss:soompi: items=60 related=0 extracted=0 discarded=60",
+    "rss:soompi-music: items=60 related=5 extracted=5 discarded=55",
     "rss:allkpop: items=40 related=1 extracted=1 discarded=39",
     "rss:koreaboo: items=10 related=0 extracted=0 discarded=10",
     "rss:billboard: items=10 related=0 extracted=0 discarded=10",
     "rss:billboard-music: items=10 related=0 extracted=0 discarded=10",
-    "rss:nme: items=10 related=1 extracted=0 discarded=10",
+    "rss:nme: items=10 related=2 extracted=0 discarded=10",
     "rss:nme-music: items=10 related=1 extracted=0 discarded=10",
     "rss:rollingstone: items=10 related=0 extracted=0 discarded=10",
     "rss:rollingstone-music: items=10 related=0 extracted=0 discarded=10",

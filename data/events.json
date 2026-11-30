@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-11-30T05:04:05.847Z",
-  "lastUpdated": "2026-11-30T05:04:05.847Z",
+  "generatedAt": "2026-11-30T17:45:15.973Z",
+  "lastUpdated": "2026-11-30T17:45:15.973Z",
   "sourceSummary": [
-    "soompi",
     "soompi-music",
     "allkpop"
   ],
@@ -25,7 +24,7 @@
       "sourceUrl": "https://lab.allkpop.com/article/2026/11/nmixx-close-first-world-tour-with-incheon-encore-announce-december-7-winter-special-album",
       "ticketUrl": null,
       "source": "rss:allkpop",
-      "lastUpdated": "2026-11-30T05:04:05.847Z"
+      "lastUpdated": "2026-11-30T17:45:15.973Z"
     },
     {
       "id": "evt-6f24e98450b4c936",
@@ -44,8 +43,8 @@
       "shortDescription": "SUPER JUNIOR TOUR COMING UP",
       "sourceUrl": "https://www.soompi.com/article/1891251wpp/super-junior-de-announces-2027-live-tour-destival-the-15-15",
       "ticketUrl": null,
-      "source": "rss:soompi",
-      "lastUpdated": "2026-11-30T05:04:05.847Z"
+      "source": "rss:soompi-music",
+      "lastUpdated": "2026-11-30T17:45:15.973Z"
     },
     {
       "id": "evt-b10bca8712408d10",
@@ -65,7 +64,7 @@
       "sourceUrl": "https://www.soompi.com/article/1889538wpp/iu-announces-dates-and-cities-for-2027-world-tour",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-11-30T05:04:05.847Z"
+      "lastUpdated": "2026-11-30T17:45:15.973Z"
     },
     {
       "id": "evt-ec220f7501a33d5e",
@@ -85,7 +84,7 @@
       "sourceUrl": "https://www.soompi.com/article/1888986wpp/wayv-announces-2027-u-s-tour-dates-and-cities-for-born-this-way",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-11-30T05:04:05.847Z"
+      "lastUpdated": "2026-11-30T17:45:15.973Z"
     },
     {
       "id": "evt-15753a0661406742",
@@ -105,7 +104,7 @@
       "sourceUrl": "https://www.soompi.com/article/1888389wpp/taeyeon-announces-stops-for-concert-tour-f-l-y",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-11-30T05:04:05.847Z"
+      "lastUpdated": "2026-11-30T17:45:15.973Z"
     },
     {
       "id": "evt-7ee351b2fe2cecbc",
@@ -125,7 +124,7 @@
       "sourceUrl": "https://www.soompi.com/article/1887941wpp/choo-young-woo-and-iznas-bang-jeemin-confirmed-to-host-2026-kbs-song-festival",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-11-30T05:04:05.847Z"
+      "lastUpdated": "2026-11-30T17:45:15.973Z"
     }
   ]
 }
