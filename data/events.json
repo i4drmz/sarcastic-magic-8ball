@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-11-30T17:45:15.973Z",
-  "lastUpdated": "2026-11-30T17:45:15.973Z",
+  "generatedAt": "2026-12-01T08:05:11.645Z",
+  "lastUpdated": "2026-12-01T08:05:11.645Z",
   "sourceSummary": [
     "soompi-music",
     "allkpop"
   ],
   "events": [
     {
-      "id": "evt-e273b762e0806e50",
+      "id": "evt-5807203bd7d08b89",
       "type": "Concert",
-      "title": "First World Tour",
-      "artist": "NMIXX",
-      "group": "NMIXX",
+      "title": "From20 and Kang Yu Chan announce 9-day Brazil tour 'BODY TALK in Brazil' this December",
+      "artist": null,
+      "group": null,
       "date": "2026-11-30",
       "time": null,
       "venue": "TBA",
-      "city": "Incheon",
+      "city": "Seoul",
       "country": "KR",
       "latitude": null,
       "longitude": null,
       "image": null,
-      "shortDescription": "NMIXX FIRST WORLD TOUR COMING UP",
-      "sourceUrl": "https://lab.allkpop.com/article/2026/11/nmixx-close-first-world-tour-with-incheon-encore-announce-december-7-winter-special-album",
+      "shortDescription": "WAY BETTER labelmates from20 and Kang Yu Chan are continuing their global tour following successful performances across Europe and Seoul, with a nine-city tour in Brazil scheduled for December. WAY BETTER, from20 and Kang Yu Chan will ki…",
+      "sourceUrl": "https://lab.allkpop.com/article/2026/11/from20-and-kang-yu-chan-announce-9-day-brazil-tour-body-talk-in-brazil-this-december",
       "ticketUrl": null,
       "source": "rss:allkpop",
-      "lastUpdated": "2026-11-30T17:45:15.973Z"
+      "lastUpdated": "2026-12-01T08:05:11.645Z"
     },
     {
       "id": "evt-6f24e98450b4c936",
@@ -44,7 +44,7 @@
       "sourceUrl": "https://www.soompi.com/article/1891251wpp/super-junior-de-announces-2027-live-tour-destival-the-15-15",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-11-30T17:45:15.973Z"
+      "lastUpdated": "2026-12-01T08:05:11.645Z"
     },
     {
       "id": "evt-b10bca8712408d10",
@@ -64,7 +64,7 @@
       "sourceUrl": "https://www.soompi.com/article/1889538wpp/iu-announces-dates-and-cities-for-2027-world-tour",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-11-30T17:45:15.973Z"
+      "lastUpdated": "2026-12-01T08:05:11.645Z"
     },
     {
       "id": "evt-ec220f7501a33d5e",
@@ -84,7 +84,7 @@
       "sourceUrl": "https://www.soompi.com/article/1888986wpp/wayv-announces-2027-u-s-tour-dates-and-cities-for-born-this-way",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-11-30T17:45:15.973Z"
+      "lastUpdated": "2026-12-01T08:05:11.645Z"
     },
     {
       "id": "evt-15753a0661406742",
@@ -104,7 +104,7 @@
       "sourceUrl": "https://www.soompi.com/article/1888389wpp/taeyeon-announces-stops-for-concert-tour-f-l-y",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-11-30T17:45:15.973Z"
+      "lastUpdated": "2026-12-01T08:05:11.645Z"
     },
     {
       "id": "evt-7ee351b2fe2cecbc",
@@ -124,7 +124,7 @@
       "sourceUrl": "https://www.soompi.com/article/1887941wpp/choo-young-woo-and-iznas-bang-jeemin-confirmed-to-host-2026-kbs-song-festival",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-11-30T17:45:15.973Z"
+      "lastUpdated": "2026-12-01T08:05:11.645Z"
     }
   ]
 }
