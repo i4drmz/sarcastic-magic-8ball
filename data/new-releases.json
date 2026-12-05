@@ -1,12 +1,42 @@
 {
-  "generatedAt": "2026-12-04T21:02:01.592Z",
+  "generatedAt": "2026-12-05T08:07:42.132Z",
   "count": 50,
   "songs": [
     {
-      "title": "“What’s your dream?”, “Don’t have one”",
-      "artist": "Mark Lee (마크리)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/133/15233133_20261202162428_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604166406"
+      "title": "O Little Town of Bethlehem",
+      "artist": "윤도현",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/435/15233435_20261202170635_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604167345"
+    },
+    {
+      "title": "Late Night on Christmas",
+      "artist": "S2AM",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/863/15235863_20261203103854_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604174417"
+    },
+    {
+      "title": "I Love Watching You Sleep",
+      "artist": "Wooks",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/32/888/15232888_20261202150400_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604165128"
+    },
+    {
+      "title": "Life is…",
+      "artist": "김용빈",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/713/15241713_20261204142133_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604190869"
+    },
+    {
+      "title": "feat. Sein Kwon",
+      "artist": "아넌딜라이트(Anandelight)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/38/130/15238130_20261203182556_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604180739"
+    },
+    {
+      "title": "WeCantStop:)",
+      "artist": "한희",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/340/15241340_20261204113118_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189652"
     },
     {
       "title": "Happiness Score",
@@ -15,19 +45,73 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604178753"
     },
     {
-      "title": "Oneulbuteo Keuriseumaseu",
+      "title": "From today until Christmas",
       "artist": "김연우",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/222/15233222_20261202164432_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604166657"
     },
     {
-      "title": "Biroso Sarang",
+      "title": "Putting aside the night with you,",
+      "artist": "김길영",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/996/15235996_20261203112713_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604174735"
+    },
+    {
+      "title": "Worn out",
+      "artist": "이택기",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/32/889/15232889_20261202150501_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604165129"
+    },
+    {
+      "title": "Feat. heeheon",
+      "artist": "HWAN",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/828/15241828_20261204144950_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604191322"
+    },
+    {
+      "title": "Like love and like lovers",
+      "artist": "수은",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/38/129/15238129_20261203182553_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604180736"
+    },
+    {
+      "title": "The Romance of a Punk Girl",
+      "artist": "피싱걸스",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/217/15241217_20261204105318_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189204"
+    },
+    {
+      "title": "Solo Christmas",
+      "artist": "개똥 (류진)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/265/15241265_20261204110331_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189297"
+    },
+    {
+      "title": "The Curse of Memory",
+      "artist": "OORO (우로)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/212/15241212_20261204105116_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189186"
+    },
+    {
+      "title": "Human!",
+      "artist": "bendersea",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/485/15241485_20261204121600_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604190151"
+    },
+    {
+      "title": "Icarus",
+      "artist": "ABOUT (어바웃)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/427/15233427_20261202170529_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604167284"
+    },
+    {
+      "title": "Love at Last",
       "artist": "그_냥",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/371/15237371_20261203154653_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604178755"
     },
     {
-      "title": "Saebyeokbit",
+      "title": "Dawn Light",
       "artist": "예빛",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/31/635/15231635_20261202121454_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604160497"
@@ -39,13 +123,19 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604174448"
     },
     {
-      "title": "Ibyeolhaengseong (Feat. Dallim)",
+      "title": "Breakup Planet (Feat. Dallim)",
       "artist": "Miiro (미로)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/296/15233296_20261202165723_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604167010"
     },
     {
-      "title": "Siganeul Geonneunda",
+      "title": "“What’s your dream?”, “Don’t have one”",
+      "artist": "Mark Lee (마크리)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/133/15233133_20261202162428_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604166406"
+    },
+    {
+      "title": "Walking through time",
       "artist": "박시환",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/31/208/15231208_20261202113600_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604159041"
@@ -69,25 +159,25 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604179078"
     },
     {
-      "title": "Gyeouri Omyeon",
+      "title": "When winter comes",
       "artist": "TOVE",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/994/15235994_20261203112557_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604174730"
     },
     {
-      "title": "Uriui Badareul Boreo",
+      "title": "To see our sea",
       "artist": "uwallnamu",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/567/15237567_20261203171130_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604179361"
     },
     {
-      "title": "Bin Jan",
+      "title": "Empty glass",
       "artist": "홍성윤",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/369/15237369_20261203154409_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604178749"
     },
     {
-      "title": "Saranghaetjana (Feat. Jangnyechan (YECHAN))",
+      "title": "I Loved You (feat. Yechan)",
       "artist": "현서 (HYUN SEO)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/991/15235991_20261203111956_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604174722"
@@ -117,25 +207,25 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604160243"
     },
     {
-      "title": "Jinagabeoryeo",
+      "title": "Let it pass.",
       "artist": "chzz!",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/992/15235992_20261203112356_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604174725"
     },
     {
-      "title": "Nuneul Tteumyeon",
+      "title": "When you open your eyes,",
       "artist": "이상웅",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/32/823/15232823_20261202144559_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604164753"
     },
     {
-      "title": "Gidae",
+      "title": "Anticipation",
       "artist": "나윤권",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/005/15233005_20261202154926_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604165515"
     },
     {
-      "title": "Seulmyeosi",
+      "title": "quietly",
       "artist": "양동욱",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/32/915/15232915_20261202151841_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604165185"
@@ -153,7 +243,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604164722"
     },
     {
-      "title": "Ibyeoreun Cham Neurige Apawa",
+      "title": "Breakups hurt really slowly.",
       "artist": "숙희",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/31/060/15231060_20261202112555_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604158645"
@@ -171,13 +261,13 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604179217"
     },
     {
-      "title": "Gwaenchana,gwaenchana",
+      "title": "Okay..",
       "artist": "서율",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/32/959/15232959_20261202153920_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604165310"
     },
     {
-      "title": "Uri Saiga Yejeon Gatjil Anchana",
+      "title": "Our relationship isn't the same as it used to be.",
       "artist": "다무 (Damu)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/32/838/15232838_20261202145059_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604164805"
@@ -189,19 +279,19 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604158961"
     },
     {
-      "title": "Jangwang",
+      "title": "Afterglow",
       "artist": "Paper Life",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/627/15237627_20261203172722_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604179564"
     },
     {
-      "title": "Neoui Nuneul Barabomyeon",
+      "title": "When I look into your eyes,",
       "artist": "범진",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/26/551/15226551_20261201170630_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604146159"
     },
     {
-      "title": "Yaegihae Jugo Sipeosseo",
+      "title": "I wanted to tell you.",
       "artist": "한동근",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/30/502/15230502_20261202102726_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604156585"
@@ -211,96 +301,6 @@
       "artist": "허회경",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/26/559/15226559_20261201171115_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604146178"
-    },
-    {
-      "title": "feat. JUNHEE",
-      "artist": "칸토",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/25/672/15225672_20261201124208_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604143414"
-    },
-    {
-      "title": "STUPID",
-      "artist": "LATENCY (레이턴시)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/015/15233015_20261202155204_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604165594"
-    },
-    {
-      "title": "Geu Saram Pume Angin Neo",
-      "artist": "40",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/26/637/15226637_20261201174149_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604146458"
-    },
-    {
-      "title": "BLUE HOUR",
-      "artist": "김뮤지엄 (KIMMUSEUM)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/32/835/15232835_20261202145038_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604164801"
-    },
-    {
-      "title": "Noeureun Naeildo Manna",
-      "artist": "음율",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/31/233/15231233_20261202114117_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604159162"
-    },
-    {
-      "title": "friends",
-      "artist": "윤다혜",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/30/316/15230316_20261202100627_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604156193"
-    },
-    {
-      "title": "Minimal Love",
-      "artist": "Heii",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/26/202/15226202_20261201150419_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604145009"
-    },
-    {
-      "title": "ALL THE WAY",
-      "artist": "노디시카 (Nody Cika)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/151/76/827/15176827_20261118123439_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=603997796"
-    },
-    {
-      "title": "Butjapgo Sipeo",
-      "artist": "혜진 (HEZIIN)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/26/693/15226693_20261201175643_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604146652"
-    },
-    {
-      "title": "Seonnyeoui Otgit",
-      "artist": "요요미",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/26/552/15226552_20261201170644_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604146160"
-    },
-    {
-      "title": "Snapshot",
-      "artist": "예함(YEHAM)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/10/120/15210120_20261126151108_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604099575"
-    },
-    {
-      "title": "It's U (Feat. Bakyeonjin)",
-      "artist": "박창민",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/30/730/15230730_20261202105539_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604157549"
-    },
-    {
-      "title": "Sarange Chumchugo",
-      "artist": "연정 (YEONJEONG)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/194/15233194_20261202163920_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604166620"
-    },
-    {
-      "title": "2more",
-      "artist": "heyden",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/25/487/15225487_20261201114834_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604143005"
-    },
-    {
-      "title": "Byeori Tteuji Aneun Bam",
-      "artist": "이보람",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/240/15233240_20261202165140_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604166740"
     }
   ]
 }
