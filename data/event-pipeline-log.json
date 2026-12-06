@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-06T14:52:22.033Z",
+  "ranAt": "2026-12-06T23:44:19.420Z",
   "success": false,
   "apiRequests": 17,
   "providersRegistered": [
@@ -25,8 +25,8 @@
       "extracted": 0,
       "discarded": 60,
       "discardReasons": {
-        "no_event_signal": 52,
-        "not_event_announcement": 8
+        "no_event_signal": 51,
+        "not_event_announcement": 9
       }
     },
     {
@@ -55,8 +55,8 @@
       "extracted": 0,
       "discarded": 40,
       "discardReasons": {
-        "no_event_signal": 29,
-        "not_event_announcement": 11
+        "no_event_signal": 32,
+        "not_event_announcement": 8
       }
     },
     {
@@ -70,7 +70,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 10
+        "no_event_signal": 9,
+        "not_event_announcement": 1
       }
     },
     {
@@ -80,11 +81,11 @@
       "ok": true,
       "httpStatus": 200,
       "items": 10,
-      "eventRelated": 1,
-      "extracted": 1,
-      "discarded": 9,
+      "eventRelated": 0,
+      "extracted": 0,
+      "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 7,
+        "no_event_signal": 8,
         "not_event_announcement": 2
       }
     },
@@ -96,11 +97,11 @@
       "httpStatus": 200,
       "items": 10,
       "eventRelated": 1,
-      "extracted": 0,
+      "extracted": 1,
       "discarded": 9,
       "discardReasons": {
-        "no_event_signal": 6,
-        "not_event_announcement": 3
+        "no_event_signal": 7,
+        "not_event_announcement": 2
       }
     },
     {
@@ -166,14 +167,15 @@
       "id": "hellokpop",
       "label": "helloKpop",
       "url": "https://hellokpop.com/feed/",
-      "ok": false,
-      "httpStatus": 202,
-      "items": 0,
+      "ok": true,
+      "httpStatus": 200,
+      "items": 6,
       "eventRelated": 0,
       "extracted": 0,
-      "discarded": 0,
-      "discardReasons": {},
-      "error": "response is not RSS/Atom XML"
+      "discarded": 6,
+      "discardReasons": {
+        "no_event_signal": 6
+      }
     },
     {
       "id": "biaslist",
@@ -194,12 +196,12 @@
   "rawEvents": 6,
   "afterDedupe": 6,
   "afterUpcomingFilter": 6,
-  "totalItems": 240,
-  "totalEventRelated": 8,
+  "totalItems": 246,
+  "totalEventRelated": 7,
   "totalExtracted": 6,
-  "totalDiscarded": 233,
-  "extractionAccuracyPct": 75,
-  "previousCount": 7,
+  "totalDiscarded": 240,
+  "extractionAccuracyPct": 85.7,
+  "previousCount": 6,
   "writtenCount": 6,
   "changed": true,
   "published": false,
@@ -208,13 +210,13 @@
     "rss:soompi-music: items=60 related=5 extracted=5 discarded=55",
     "rss:allkpop: items=40 related=0 extracted=0 discarded=40",
     "rss:koreaboo: items=10 related=0 extracted=0 discarded=10",
-    "rss:billboard: items=10 related=1 extracted=1 discarded=9",
-    "rss:billboard-music: items=10 related=1 extracted=0 discarded=9",
+    "rss:billboard: items=10 related=0 extracted=0 discarded=10",
+    "rss:billboard-music: items=10 related=1 extracted=1 discarded=9",
     "rss:nme: items=10 related=0 extracted=0 discarded=10",
     "rss:nme-music: items=10 related=1 extracted=0 discarded=10",
     "rss:rollingstone: items=10 related=0 extracted=0 discarded=10",
     "rss:rollingstone-music: items=10 related=0 extracted=0 discarded=10",
-    "rss:hellokpop: not RSS/Atom",
+    "rss:hellokpop: items=6 related=0 extracted=0 discarded=6",
     "rss:biaslist: items=10 related=0 extracted=0 discarded=10",
     "rss:images resolved from articles=5/6"
   ]
