@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-12-06T07:53:42.155Z",
+  "generatedAt": "2026-12-06T20:45:32.073Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Burn",
+      "artist": "이홍기 (FT아일랜드)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/731/15241731_20261204142834_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604190945"
+    },
+    {
+      "title": "Come Primavera",
+      "artist": "조수미 (Sumi Jo)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/352/15237352_20261203154127_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604178607"
+    },
+    {
+      "title": "Starlight Confession (feat. Chaehyun Kim (Kep1er))",
+      "artist": "MJ (써니사이드)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/751/15241751_20261204143222_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604191003"
+    },
+    {
+      "title": "all alone",
+      "artist": "래원 (Layone)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/156/15241156_20261204103744_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189000"
+    },
+    {
+      "title": "GAZE",
+      "artist": "니나스",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/749/15241749_20261204143141_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604191000"
+    },
+    {
+      "title": "The grasshopper is coming out. Make way!",
+      "artist": "숨비",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/399/15241399_20261204115642_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189854"
+    },
+    {
+      "title": "2026",
+      "artist": "neu(노이/ノイ)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/352/15241352_20261204113525_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189716"
+    },
+    {
+      "title": "Vacancy",
+      "artist": "나플라 (nafla)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/273/15241273_20261204110623_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189306"
+    },
+    {
+      "title": "How can I erase you?",
+      "artist": "음성사서함",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/36/070/15236070_20261203121133_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604174893"
+    },
+    {
+      "title": "A heart that doesn't miss a single particle",
+      "artist": "조춘복씨",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/811/15235811_20261203095239_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604174284"
+    },
+    {
+      "title": "I like you. I really, really like you.",
+      "artist": "냥아치",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/872/15235872_20261203105301_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604174449"
+    },
     {
       "title": "Feat. The Quiett",
       "artist": "KOREANGROOVE",
@@ -235,72 +301,6 @@
       "artist": "개똥 (류진)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/265/15241265_20261204110331_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604189297"
-    },
-    {
-      "title": "The Curse of Memory",
-      "artist": "OORO (우로)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/212/15241212_20261204105116_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604189186"
-    },
-    {
-      "title": "Human!",
-      "artist": "bendersea",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/485/15241485_20261204121600_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604190151"
-    },
-    {
-      "title": "Icarus",
-      "artist": "ABOUT (어바웃)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/427/15233427_20261202170529_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604167284"
-    },
-    {
-      "title": "Finally, love",
-      "artist": "그_냥",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/371/15237371_20261203154653_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604178755"
-    },
-    {
-      "title": "Dawn Light",
-      "artist": "예빛",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/31/635/15231635_20261202121454_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604160497"
-    },
-    {
-      "title": "Rouge",
-      "artist": "oceanfromtheblue",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/871/15235871_20261203105243_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604174448"
-    },
-    {
-      "title": "Breakup Planet (Feat. Dallim)",
-      "artist": "Miiro (미로)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/296/15233296_20261202165723_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604167010"
-    },
-    {
-      "title": "“What’s your dream?”, “Don’t have one”",
-      "artist": "Mark Lee (마크리)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/133/15233133_20261202162428_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604166406"
-    },
-    {
-      "title": "Walking through time",
-      "artist": "박시환",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/31/208/15231208_20261202113600_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604159041"
-    },
-    {
-      "title": "2027",
-      "artist": "아샤트리",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/31/636/15231636_20261202121456_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604160499"
-    },
-    {
-      "title": "Orchestra Ver.",
-      "artist": "서울시립교향악단",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/363/15237363_20261203154319_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604178734"
     }
   ]
 }
