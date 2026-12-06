@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-05T20:44:15.359Z",
+  "generatedAt": "2026-12-06T07:53:42.155Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Feat. The Quiett",
+      "artist": "KOREANGROOVE",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/717/15233717_20261202180826_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604168341"
+    },
+    {
+      "title": "Christmas ver.",
+      "artist": "한올",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/433/15233433_20261202170634_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604167339"
+    },
+    {
+      "title": "Feat. add9",
+      "artist": "노르웨이 숲",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/722/15233722_20261202180941_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604168348"
+    },
+    {
+      "title": "A year has passed.",
+      "artist": "임세모",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/394/15241394_20261204115631_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189849"
+    },
+    {
+      "title": "Instinct",
+      "artist": "이파란",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/374/15237374_20261203154824_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604178765"
+    },
+    {
+      "title": "Image",
+      "artist": "유용민",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/937/15241937_20261204151238_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604191728"
+    },
     {
       "title": "A face I want to see",
       "artist": "거미 (GUMMY)",
@@ -9,10 +45,34 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604190913"
     },
     {
-      "title": "As you live another day,",
+      "title": "As I live another day,",
       "artist": "리제(이지혜)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/714/15233714_20261202180725_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604168337"
+    },
+    {
+      "title": "Nest",
+      "artist": "HORURAGI",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/662/15241662_20261204135342_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604190535"
+    },
+    {
+      "title": "Amateur (Feat. Jae-woo An)",
+      "artist": "Inf",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/447/15241447_20261204120627_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604190015"
+    },
+    {
+      "title": "are you okay",
+      "artist": "진진경 (真真敬)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/368/15241368_20261204114053_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189740"
+    },
+    {
+      "title": "Songs for Adults",
+      "artist": "하야만",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/358/15241358_20261204113730_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189723"
     },
     {
       "title": "Don't be surprised.",
@@ -25,6 +85,30 @@
       "artist": "박성온",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/729/15241729_20261204142733_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604190939"
+    },
+    {
+      "title": "A long dream",
+      "artist": "백유경",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/321/15241321_20261204112342_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189470"
+    },
+    {
+      "title": "Your tears",
+      "artist": "KOZ (코즈)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/317/15241317_20261204111941_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189451"
+    },
+    {
+      "title": "On a snow-covered street",
+      "artist": "kaenavi",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/580/15233580_20261202172749_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604167907"
+    },
+    {
+      "title": "At the end of winter",
+      "artist": "배우리",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/439/15241439_20261204120422_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604189986"
     },
     {
       "title": "Crazy",
@@ -171,7 +255,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604167284"
     },
     {
-      "title": "Love at Last",
+      "title": "Finally, love",
       "artist": "그_냥",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/371/15237371_20261203154653_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604178755"
@@ -189,7 +273,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604174448"
     },
     {
-      "title": "Breakup Planet (feat. Dallim)",
+      "title": "Breakup Planet (Feat. Dallim)",
       "artist": "Miiro (미로)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/296/15233296_20261202165723_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604167010"
@@ -217,90 +301,6 @@
       "artist": "서울시립교향악단",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/363/15237363_20261203154319_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604178734"
-    },
-    {
-      "title": "MAPO",
-      "artist": "유명한아이",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/472/15237472_20261203161355_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604179078"
-    },
-    {
-      "title": "When winter comes",
-      "artist": "TOVE",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/994/15235994_20261203112557_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604174730"
-    },
-    {
-      "title": "To see our sea",
-      "artist": "uwallnamu",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/567/15237567_20261203171130_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604179361"
-    },
-    {
-      "title": "Empty glass",
-      "artist": "홍성윤",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/369/15237369_20261203154409_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604178749"
-    },
-    {
-      "title": "I Loved You (feat. Yechan)",
-      "artist": "현서 (HYUN SEO)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/991/15235991_20261203111956_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604174722"
-    },
-    {
-      "title": "dance alone",
-      "artist": "서액터",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/854/15235854_20261203102342_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604174367"
-    },
-    {
-      "title": "Saturn's Avenue",
-      "artist": "SWAN (수안)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/868/15235868_20261203105159_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604174438"
-    },
-    {
-      "title": "Feat. Jung Kook of BTS",
-      "artist": "코드 쿤스트 (CODE KUNST)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/079/15233079_20261202161743_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604165914"
-    },
-    {
-      "title": "Panorama",
-      "artist": "406호 프로젝트",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/31/574/15231574_20261202121030_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604160243"
-    },
-    {
-      "title": "Let it pass.",
-      "artist": "chzz!",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/35/992/15235992_20261203112356_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604174725"
-    },
-    {
-      "title": "When you open your eyes,",
-      "artist": "이상웅",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/32/823/15232823_20261202144559_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604164753"
-    },
-    {
-      "title": "Anticipation",
-      "artist": "나윤권",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/005/15233005_20261202154926_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604165515"
-    },
-    {
-      "title": "quietly",
-      "artist": "양동욱",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/32/915/15232915_20261202151841_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604165185"
-    },
-    {
-      "title": "Sarangmisu",
-      "artist": "옛그리움 (Old Yearning)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/31/204/15231204_20261202113459_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604159026"
     }
   ]
 }
