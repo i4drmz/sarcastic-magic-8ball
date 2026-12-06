@@ -1,9 +1,8 @@
 {
-  "generatedAt": "2026-12-06T04:49:42.672Z",
-  "lastUpdated": "2026-12-06T04:49:42.672Z",
+  "generatedAt": "2026-12-06T14:52:22.033Z",
+  "lastUpdated": "2026-12-06T14:52:22.033Z",
   "sourceSummary": [
     "soompi-music",
-    "allkpop",
     "billboard"
   ],
   "events": [
@@ -25,27 +24,7 @@
       "sourceUrl": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/",
       "ticketUrl": null,
       "source": "rss:billboard",
-      "lastUpdated": "2026-12-06T04:49:42.672Z"
-    },
-    {
-      "id": "evt-1b833cf7cbf0f8f4",
-      "type": "Concert",
-      "title": "Concert “Shadows”",
-      "artist": "Red Velvet",
-      "group": "Red Velvet",
-      "date": "2026-12-05",
-      "time": null,
-      "venue": "TBA",
-      "city": "TBA",
-      "country": "XX",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "shortDescription": "RED VELVET CONCERT COMING UP",
-      "sourceUrl": "https://lab.allkpop.com/article/2026/12/red-velvets-wendy-unveils-atmospheric-live-clip-for-shadows-from-gleam-hour",
-      "ticketUrl": null,
-      "source": "rss:allkpop",
-      "lastUpdated": "2026-12-06T04:49:42.672Z"
+      "lastUpdated": "2026-12-06T14:52:22.033Z"
     },
     {
       "id": "evt-6280aaf01b87b408",
@@ -65,7 +44,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893335wpp/zerobaseone-announces-stops-for-2027-world-tour-into-the-v",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-06T04:49:42.672Z"
+      "lastUpdated": "2026-12-06T14:52:22.033Z"
     },
     {
       "id": "evt-2cba1296fd72a66d",
@@ -85,7 +64,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-06T04:49:42.672Z"
+      "lastUpdated": "2026-12-06T14:52:22.033Z"
     },
     {
       "id": "evt-cf6e073acb59676e",
@@ -105,7 +84,7 @@
       "sourceUrl": "https://www.soompi.com/article/1892744wpp/xlov-announces-dates-and-cities-for-2027-tour-lov-or-x",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-06T04:49:42.672Z"
+      "lastUpdated": "2026-12-06T14:52:22.033Z"
     },
     {
       "id": "evt-6f24e98450b4c936",
@@ -125,7 +104,7 @@
       "sourceUrl": "https://www.soompi.com/article/1891251wpp/super-junior-de-announces-2027-live-tour-destival-the-15-15",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-06T04:49:42.672Z"
+      "lastUpdated": "2026-12-06T14:52:22.033Z"
     },
     {
       "id": "evt-b10bca8712408d10",
@@ -145,7 +124,7 @@
       "sourceUrl": "https://www.soompi.com/article/1889538wpp/iu-announces-dates-and-cities-for-2027-world-tour",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-06T04:49:42.672Z"
+      "lastUpdated": "2026-12-06T14:52:22.033Z"
     }
   ]
 }
