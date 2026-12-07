@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T05:09:21.472Z",
-  "lastUpdated": "2026-12-07T05:09:21.472Z",
+  "generatedAt": "2026-12-07T17:52:06.701Z",
+  "lastUpdated": "2026-12-07T17:52:06.701Z",
   "sourceSummary": [
     "soompi-music",
     "allkpop"
@@ -24,7 +24,7 @@
       "sourceUrl": "https://lab.allkpop.com/article/2026/12/dragon-pony-impresses-with-fresh-arrangements-at-solo-concert-calling-back",
       "ticketUrl": null,
       "source": "rss:allkpop",
-      "lastUpdated": "2026-12-07T05:09:21.472Z"
+      "lastUpdated": "2026-12-07T17:52:06.701Z"
     },
     {
       "id": "evt-6280aaf01b87b408",
@@ -44,7 +44,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893335wpp/zerobaseone-announces-stops-for-2027-world-tour-into-the-v",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-07T05:09:21.472Z"
+      "lastUpdated": "2026-12-07T17:52:06.701Z"
     },
     {
       "id": "evt-2cba1296fd72a66d",
@@ -64,7 +64,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-07T05:09:21.472Z"
+      "lastUpdated": "2026-12-07T17:52:06.701Z"
     },
     {
       "id": "evt-cf6e073acb59676e",
@@ -84,14 +84,14 @@
       "sourceUrl": "https://www.soompi.com/article/1892744wpp/xlov-announces-dates-and-cities-for-2027-tour-lov-or-x",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-07T05:09:21.472Z"
+      "lastUpdated": "2026-12-07T17:52:06.701Z"
     },
     {
       "id": "evt-6f24e98450b4c936",
       "type": "Concert",
       "title": "Tour “D&ESTIVAL: THE 15/15”",
-      "artist": "SUPER JUNIOR-D&E",
-      "group": "SUPER JUNIOR-D&E",
+      "artist": "Super Junior",
+      "group": "Super Junior",
       "date": "2026-11-27",
       "time": null,
       "venue": "TBA",
@@ -100,31 +100,11 @@
       "latitude": null,
       "longitude": null,
       "image": "https://0.soompi.io/wp-content/uploads/2026/11/27121633/dE-1.jpeg",
-      "shortDescription": "SUPER JUNIOR-D&E TOUR COMING UP",
+      "shortDescription": "SUPER JUNIOR TOUR COMING UP",
       "sourceUrl": "https://www.soompi.com/article/1891251wpp/super-junior-de-announces-2027-live-tour-destival-the-15-15",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-07T05:09:21.472Z"
-    },
-    {
-      "id": "evt-b10bca8712408d10",
-      "type": "Concert",
-      "title": "World Tour",
-      "artist": "IU",
-      "group": "IU",
-      "date": "2026-11-22",
-      "time": null,
-      "venue": "TBA",
-      "city": "Bangkok",
-      "country": "TH",
-      "latitude": null,
-      "longitude": null,
-      "image": "https://0.soompi.io/wp-content/uploads/2026/11/23004619/IU.jpeg",
-      "shortDescription": "IU WORLD TOUR COMING UP",
-      "sourceUrl": "https://www.soompi.com/article/1889538wpp/iu-announces-dates-and-cities-for-2027-world-tour",
-      "ticketUrl": null,
-      "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-07T05:09:21.472Z"
+      "lastUpdated": "2026-12-07T17:52:06.701Z"
     }
   ]
 }
