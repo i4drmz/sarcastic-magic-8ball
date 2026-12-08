@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-07T17:52:06.701Z",
-  "lastUpdated": "2026-12-07T17:52:06.701Z",
+  "generatedAt": "2026-12-08T05:53:59.158Z",
+  "lastUpdated": "2026-12-08T05:53:59.158Z",
   "sourceSummary": [
     "soompi-music",
     "allkpop"
   ],
   "events": [
     {
-      "id": "evt-01eea7359eebdeb3",
-      "type": "Concert",
-      "title": "Concert",
-      "artist": "Dragon Pony",
-      "group": "Dragon Pony",
-      "date": "2026-12-07",
+      "id": "evt-416333d1680436b4",
+      "type": "Fan Meeting",
+      "title": "Solo Fan Meeting “s Day”",
+      "artist": "Girl's Day",
+      "group": "Girl's Day",
+      "date": "2026-12-08",
       "time": null,
       "venue": "TBA",
       "city": "Seoul",
@@ -20,11 +20,11 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "shortDescription": "DRAGON PONY CONCERT COMING UP",
-      "sourceUrl": "https://lab.allkpop.com/article/2026/12/dragon-pony-impresses-with-fresh-arrangements-at-solo-concert-calling-back",
+      "shortDescription": "GIRL'S DAY SOLO FAN MEETING COMING UP",
+      "sourceUrl": "https://lab.allkpop.com/article/2026/12/girls-days-minah-to-hold-first-solo-fan-meeting-minah-bang-16-years-after-debut",
       "ticketUrl": null,
       "source": "rss:allkpop",
-      "lastUpdated": "2026-12-07T17:52:06.701Z"
+      "lastUpdated": "2026-12-08T05:53:59.158Z"
     },
     {
       "id": "evt-6280aaf01b87b408",
@@ -44,7 +44,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893335wpp/zerobaseone-announces-stops-for-2027-world-tour-into-the-v",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-07T17:52:06.701Z"
+      "lastUpdated": "2026-12-08T05:53:59.158Z"
     },
     {
       "id": "evt-2cba1296fd72a66d",
@@ -64,7 +64,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-07T17:52:06.701Z"
+      "lastUpdated": "2026-12-08T05:53:59.158Z"
     },
     {
       "id": "evt-cf6e073acb59676e",
@@ -84,7 +84,7 @@
       "sourceUrl": "https://www.soompi.com/article/1892744wpp/xlov-announces-dates-and-cities-for-2027-tour-lov-or-x",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-07T17:52:06.701Z"
+      "lastUpdated": "2026-12-08T05:53:59.158Z"
     },
     {
       "id": "evt-6f24e98450b4c936",
@@ -104,7 +104,7 @@
       "sourceUrl": "https://www.soompi.com/article/1891251wpp/super-junior-de-announces-2027-live-tour-destival-the-15-15",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-07T17:52:06.701Z"
+      "lastUpdated": "2026-12-08T05:53:59.158Z"
     }
   ]
 }
