@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-12-10T03:23:55.722Z",
+  "generatedAt": "2026-12-10T23:13:28.164Z",
   "count": 50,
   "songs": [
+    {
+      "title": "NO F**KERY (Feat. Yanghongwon, Araheun)",
+      "artist": "식케이 (Sik-K)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/06/567/15306567_20261209155939_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604249841"
+    },
+    {
+      "title": "Helelleh",
+      "artist": "민규",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/51/365/15351365_20261210101054_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604260323"
+    },
+    {
+      "title": "DUNK",
+      "artist": "TRADE L (트레이드 엘)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/57/117/15257117_20261208173222_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604235972"
+    },
+    {
+      "title": "Ujugorae",
+      "artist": "이주혁",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/06/423/15306423_20261209155752_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604249824"
+    },
+    {
+      "title": "Mirror",
+      "artist": "ICHILLIN' (아이칠린)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/56/969/15256969_20261208172243_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604235539"
+    },
+    {
+      "title": "Hambangnun",
+      "artist": "이우",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/04/313/15304313_20261209153350_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604249447"
+    },
+    {
+      "title": "Band Ver.",
+      "artist": "강다니엘",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/739/15255739_20261208150031_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604231853"
+    },
+    {
+      "title": "why do you love me?",
+      "artist": "줍에이 (Joob A)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/99/031/15299031_20261209143348_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604248745"
+    },
     {
       "title": "Winter love",
       "artist": "보라미유",
@@ -9,7 +57,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604245638"
     },
     {
-      "title": "Coffee Elegy",
+      "title": "Keopi Elleji",
       "artist": "에녹",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/05/881/15305881_20261209155135_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604249760"
@@ -21,13 +69,19 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604145949"
     },
     {
+      "title": "Gikkeoi",
+      "artist": "장하은",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/89/548/15289548_20261209111342_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604246094"
+    },
+    {
       "title": "Get Up",
       "artist": "이레",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/06/165/15306165_20261209155459_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604249820"
     },
     {
-      "title": "Gobigo",
+      "title": "Gobigobi",
       "artist": "장윤정",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/02/123/15302123_20261209150846_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604248871"
@@ -51,16 +105,22 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604235113"
     },
     {
-      "title": "Songs of the Time",
+      "title": "Sijeollorae",
       "artist": "김훨",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/56/983/15256983_20261208172311_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604235567"
     },
     {
-      "title": "BEST WORST (feat. Jay Park, DIMO REX)",
+      "title": "BEST WORST (feat. Bakjaebeom, DIMO REX)",
       "artist": "Bryan Chase",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/105/15255105_20261208112152_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604230574"
+    },
+    {
+      "title": "Hal Geon Maneunde Hagi Sireo",
+      "artist": "도토리 스튜디오",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/89/533/15289533_20261209111335_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604246067"
     },
     {
       "title": "Pride Tax",
@@ -75,13 +135,13 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604248334"
     },
     {
-      "title": "Cage",
+      "title": "Saejang",
       "artist": "이혁",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/90/076/15290076_20261209114218_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604246746"
     },
     {
-      "title": "Don't go.",
+      "title": "Gajimayo",
       "artist": "김아연",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/03/723/15303723_20261209152641_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604249210"
@@ -99,7 +159,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604235143"
     },
     {
-      "title": "Payphone",
+      "title": "Gongjungjeonhwa",
       "artist": "이인규",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/50/176/15250176_20261207161727_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604217363"
@@ -111,37 +171,37 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604235489"
     },
     {
-      "title": "elephant",
+      "title": "Kokkiri",
       "artist": "SMUZ(스뮤즈)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/02/113/15302113_20261209150839_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604248868"
     },
     {
-      "title": "Winter Flowers",
+      "title": "Gyeoul Kkot",
       "artist": "정지은",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/87/214/15287214_20261209103836_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604245528"
     },
     {
-      "title": "I picture you in my heart.",
+      "title": "Geudaereul Nae Mame Geuryeoyo",
       "artist": "DOKO (도코)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/05/818/15305818_20261209155052_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604249742"
     },
     {
-      "title": "Title TBD",
+      "title": "Jemogeun Mijeong",
       "artist": "노브레인 (NoBrain)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/49/725/15249725_20261207141323_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604215700"
     },
     {
-      "title": "What is love at first sight?",
+      "title": "Cheonnuni Mwogillae",
       "artist": "남규리",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/952/15255952_20261208155953_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604232529"
     },
     {
-      "title": "When I was young",
+      "title": "Eorin Nal",
       "artist": "김연지",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/694/15255694_20261208144622_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604231767"
@@ -165,7 +225,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604232567"
     },
     {
-      "title": "An idol for you",
+      "title": "Neol Wihan Aidol",
       "artist": "허니즈(HONEYZ)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/54/782/15254782_20261208102635_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604229954"
@@ -183,19 +243,19 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604231065"
     },
     {
-      "title": "APA",
+      "title": "Apa",
       "artist": "MEENOI",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/54/730/15254730_20261208164116_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604229833"
     },
     {
-      "title": "Then we",
+      "title": "Geuttae Urin",
       "artist": "지진석",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/829/15255829_20261208153237_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604232212"
     },
     {
-      "title": "Our relationship",
+      "title": "Uri Saineun",
       "artist": "별",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/943/15255943_20261208155849_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604232508"
@@ -213,7 +273,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604229927"
     },
     {
-      "title": "NICE SHOT!",
+      "title": "Cham Jalhaesseoyo",
       "artist": "서노아",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/703/15255703_20261208144840_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604231780"
@@ -225,13 +285,13 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604231003"
     },
     {
-      "title": "Please, let's go.",
+      "title": "Jebal Gaja",
       "artist": "로꼬",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/49/624/15249624_20261207115112_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604215372"
     },
     {
-      "title": "pastel",
+      "title": "Paseutel",
       "artist": "이무진",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/50/310/15250310_20261207163631_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604217964"
@@ -241,66 +301,6 @@
       "artist": "키제 (Ki:XÉ)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/696/15255696_20261208144626_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604231771"
-    },
-    {
-      "title": "English ver.",
-      "artist": "김꽃",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/708/15255708_20261208145051_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604231784"
-    },
-    {
-      "title": "Don't go. Don't go like this.",
-      "artist": "이보람",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/698/15255698_20261208144711_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604231772"
-    },
-    {
-      "title": "4boojackboy",
-      "artist": "Twiky Kaya (트위키 카야)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/151/67/267/15167267_20261116164451_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=603960889"
-    },
-    {
-      "title": "Hope",
-      "artist": "UR TURN",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/56/881/15256881_20261208171453_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604235145"
-    },
-    {
-      "title": "2Slow_2know",
-      "artist": "이즈미차일드",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/682/15255682_20261208144417_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604231752"
-    },
-    {
-      "title": "Christmas Tree",
-      "artist": "츄 (CHUU)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/50/122/15250122_20261207160020_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604217075"
-    },
-    {
-      "title": "Obscured Path",
-      "artist": "최유리",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/514/15241514_20261204122640_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604190216"
-    },
-    {
-      "title": "For You",
-      "artist": "Lagna.",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/695/15255695_20261208144623_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604231769"
-    },
-    {
-      "title": "You're my destiny, my fate, my love.",
-      "artist": "모닝커피 (Morning Coffee)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/56/835/15256835_20261208171221_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604235060"
-    },
-    {
-      "title": "Misty",
-      "artist": "정기고",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/50/118/15250118_20261207155836_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604217048"
     }
   ]
 }
