@@ -1,12 +1,60 @@
 {
-  "generatedAt": "2026-12-09T11:45:11.549Z",
+  "generatedAt": "2026-12-10T03:23:55.722Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Winter love",
+      "artist": "보라미유",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/88/273/15288273_20261209105032_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604245638"
+    },
+    {
+      "title": "Coffee Elegy",
+      "artist": "에녹",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/05/881/15305881_20261209155135_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604249760"
+    },
+    {
+      "title": "Feat. by me",
+      "artist": "뎁트",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/26/504/15226504_20261201162631_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604145949"
+    },
+    {
+      "title": "Get Up",
+      "artist": "이레",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/06/165/15306165_20261209155459_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604249820"
+    },
+    {
+      "title": "Gobigo",
+      "artist": "장윤정",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/02/123/15302123_20261209150846_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604248871"
+    },
+    {
+      "title": "Feat. KURO",
+      "artist": "숨셔",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/735/15255735_20261208145948_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604231848"
+    },
     {
       "title": "ZOOM",
       "artist": "하데스(HADES)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/986/15255986_20261208160411_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604232619"
+    },
+    {
+      "title": "Blue Sky",
+      "artist": "이엘리야",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/56/872/15256872_20261208171435_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604235113"
+    },
+    {
+      "title": "Songs of the Time",
+      "artist": "김훨",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/56/983/15256983_20261208172311_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604235567"
     },
     {
       "title": "BEST WORST (feat. Jay Park, DIMO REX)",
@@ -15,13 +63,79 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604230574"
     },
     {
+      "title": "Pride Tax",
+      "artist": "Meshell Hazel",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/56/894/15256894_20261208171556_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604235176"
+    },
+    {
+      "title": "zone out",
+      "artist": "아도레 (adore)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/91/895/15291895_20261209131325_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604248334"
+    },
+    {
+      "title": "Cage",
+      "artist": "이혁",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/90/076/15290076_20261209114218_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604246746"
+    },
+    {
+      "title": "Don't go.",
+      "artist": "김아연",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/03/723/15303723_20261209152641_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604249210"
+    },
+    {
+      "title": "Feat. hongyoung",
+      "artist": "MUZIN (뮤진)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/85/890/15285890_20261209102350_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604245399"
+    },
+    {
+      "title": "End Credits",
+      "artist": "PS영준",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/56/880/15256880_20261208171452_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604235143"
+    },
+    {
+      "title": "Payphone",
+      "artist": "이인규",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/50/176/15250176_20261207161727_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604217363"
+    },
+    {
+      "title": "Colliding",
+      "artist": "AM8IC",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/56/958/15256958_20261208172155_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604235489"
+    },
+    {
+      "title": "elephant",
+      "artist": "SMUZ(스뮤즈)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/02/113/15302113_20261209150839_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604248868"
+    },
+    {
+      "title": "Winter Flowers",
+      "artist": "정지은",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/87/214/15287214_20261209103836_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604245528"
+    },
+    {
+      "title": "I picture you in my heart.",
+      "artist": "DOKO (도코)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/05/818/15305818_20261209155052_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604249742"
+    },
+    {
       "title": "Title TBD",
       "artist": "노브레인 (NoBrain)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/49/725/15249725_20261207141323_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604215700"
     },
     {
-      "title": "What's so special about love at first sight?",
+      "title": "What is love at first sight?",
       "artist": "남규리",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/55/952/15255952_20261208155953_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604232529"
@@ -187,120 +301,6 @@
       "artist": "정기고",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/50/118/15250118_20261207155836_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604217048"
-    },
-    {
-      "title": "Unrequited love",
-      "artist": "조현아 (어반자카파)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/42/535/15242535_20261204172729_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604193476"
-    },
-    {
-      "title": "Spring is coming to me.",
-      "artist": "김은성",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/49/751/15249751_20261207145322_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604215963"
-    },
-    {
-      "title": "Seems like you (feat. Kim Han-gyeol, Ha-rin)",
-      "artist": "송파울프스",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/50/427/15250427_20261207171015_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604218598"
-    },
-    {
-      "title": "What love is",
-      "artist": "최준성 (Jun S)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/49/722/15249722_20261207140230_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604215686"
-    },
-    {
-      "title": "Hide and Seek (Webtoon \"Daytime at the Bunker\" OST X We Are The Night)",
-      "artist": "위아더나잇 (We Are The Night)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/497/15241497_20261204121906_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604190166"
-    },
-    {
-      "title": "feat. Lov3rboi",
-      "artist": "뱃사공 & Yosi",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/49/758/15249758_20261207150023_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604215994"
-    },
-    {
-      "title": "ISO",
-      "artist": "토나리",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/49/615/15249615_20261207113934_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604215265"
-    },
-    {
-      "title": "Was it you?",
-      "artist": "예소",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/350/15237350_20261203154050_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604178600"
-    },
-    {
-      "title": "Harmonics",
-      "artist": "박예승",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/50/124/15250124_20261207160121_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604217084"
-    },
-    {
-      "title": "ON THE ROAD",
-      "artist": "RAKUNELAMA",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/49/593/15249593_20261207112042_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604215155"
-    },
-    {
-      "title": "Christmas Invitation",
-      "artist": "이날(YNR)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/343/15241343_20261204113323_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604189667"
-    },
-    {
-      "title": "A man with no ulterior motives",
-      "artist": "채무자들",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/49/764/15249764_20261207150330_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604216020"
-    },
-    {
-      "title": "on my way",
-      "artist": "지효 (JIHYO)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/355/15241355_20261204113626_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604189720"
-    },
-    {
-      "title": "Perfect Ruin",
-      "artist": "시연 (QWER)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/777/15241777_20261204143931_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604191123"
-    },
-    {
-      "title": "upload",
-      "artist": "DYMIN (다이민)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/42/560/15242560_20261204175826_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604193569"
-    },
-    {
-      "title": "Our Winter",
-      "artist": "서온",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/41/956/15241956_20261204151941_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604191772"
-    },
-    {
-      "title": "Before December ends",
-      "artist": "소에 (soé)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/49/721/15249721_20261207135824_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604215684"
-    },
-    {
-      "title": "F- Christmas (Feat. Hyun-jin Park)",
-      "artist": "김하얀",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/50/387/15250387_20261207165445_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604218356"
-    },
-    {
-      "title": "FYM",
-      "artist": "SETSETSET",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/50/498/15250498_20261207171803_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604218817"
     }
   ]
 }
