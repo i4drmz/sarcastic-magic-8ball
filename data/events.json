@@ -1,10 +1,31 @@
 {
-  "generatedAt": "2026-12-10T12:00:22.040Z",
-  "lastUpdated": "2026-12-10T12:00:22.040Z",
+  "generatedAt": "2026-12-11T05:32:10.948Z",
+  "lastUpdated": "2026-12-11T05:32:10.948Z",
   "sourceSummary": [
+    "soompi",
     "soompi-music"
   ],
   "events": [
+    {
+      "id": "evt-927ac4641d992059",
+      "type": "Local Event",
+      "title": "Billboard Reveals Top 10 Highest-Grossing K-Pop Tours Of 2026",
+      "artist": "Billboard",
+      "group": "Billboard",
+      "date": "2026-12-11",
+      "time": null,
+      "venue": "TBA",
+      "city": "TBA",
+      "country": "XX",
+      "latitude": null,
+      "longitude": null,
+      "image": "https://0.soompi.io/wp-content/uploads/2026/12/11123524/BTS-TWICE-SEVENTEEN-1.jpg",
+      "shortDescription": "Billboard, 2026 was a record year for K-pop tours! On December 10 local time, Billboard published its year-end list of the top 10 highest-grossing K-pop tours of 2026. Notably, K-pop scored a record high this year. Billboard Boxscore dat…",
+      "sourceUrl": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
+      "ticketUrl": null,
+      "source": "rss:soompi",
+      "lastUpdated": "2026-12-11T05:32:10.948Z"
+    },
     {
       "id": "evt-6280aaf01b87b408",
       "type": "Concert",
@@ -23,7 +44,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893335wpp/zerobaseone-announces-stops-for-2027-world-tour-into-the-v",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-10T12:00:22.040Z"
+      "lastUpdated": "2026-12-11T05:32:10.948Z"
     },
     {
       "id": "evt-2cba1296fd72a66d",
@@ -43,7 +64,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-10T12:00:22.040Z"
+      "lastUpdated": "2026-12-11T05:32:10.948Z"
     },
     {
       "id": "evt-cf6e073acb59676e",
@@ -63,7 +84,7 @@
       "sourceUrl": "https://www.soompi.com/article/1892744wpp/xlov-announces-dates-and-cities-for-2027-tour-lov-or-x",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-10T12:00:22.040Z"
+      "lastUpdated": "2026-12-11T05:32:10.948Z"
     },
     {
       "id": "evt-6f24e98450b4c936",
@@ -83,7 +104,7 @@
       "sourceUrl": "https://www.soompi.com/article/1891251wpp/super-junior-de-announces-2027-live-tour-destival-the-15-15",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-10T12:00:22.040Z"
+      "lastUpdated": "2026-12-11T05:32:10.948Z"
     }
   ]
 }
