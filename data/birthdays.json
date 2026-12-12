@@ -130,7 +130,7 @@
   {
     "id": "q29876894",
     "name": "Arin",
-    "group": "Oh My Girl",
+    "group": "Oh My Girl Banhana",
     "birthday": "1999-06-18",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/arin-q29876894.webp",
     "wikidataId": "Q29876894"
@@ -138,7 +138,7 @@
   {
     "id": "q30014943",
     "name": "Aron",
-    "group": "NU'EST",
+    "group": "NU'EST-M",
     "birthday": "1993-05-21",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/aron-q30014943.webp",
     "wikidataId": "Q30014943"
@@ -258,7 +258,7 @@
   {
     "id": "q30014972",
     "name": "Baekho",
-    "group": "NU'EST",
+    "group": "NU'EST-M",
     "birthday": "1995-07-21",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/baekho-q30014972.webp",
     "wikidataId": "Q30014972"
@@ -442,7 +442,7 @@
   {
     "id": "q25190568",
     "name": "Buffy",
-    "group": "Pro C",
+    "group": "Madtown",
     "birthday": "1995-06-15",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/buffy-q25190568.webp",
     "wikidataId": "Q25190568"
@@ -586,7 +586,7 @@
   {
     "id": "q61100669",
     "name": "Changbin",
-    "group": "Stray Kids",
+    "group": "3RACHA",
     "birthday": "1999-08-11",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/changbin-q61100669.webp",
     "wikidataId": "Q61100669"
@@ -786,7 +786,7 @@
   {
     "id": "q47672191",
     "name": "Choi Moon-hee",
-    "group": "Bonus Baby",
+    "group": "MyB",
     "birthday": "1997-04-25",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/choi-moon-hee-q47672191.webp",
     "wikidataId": "Q47672191"
@@ -1010,7 +1010,7 @@
   {
     "id": "q12582742",
     "name": "Dalpalan",
-    "group": "Sinawe",
+    "group": "Pippi band",
     "birthday": "1966-07-16",
     "image": "",
     "wikidataId": "Q12582742"
@@ -1066,7 +1066,7 @@
   {
     "id": "q42101185",
     "name": "Dawn",
-    "group": "Pentagon",
+    "group": "Triple H",
     "birthday": "1994-06-01",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/dawn-q42101185.webp",
     "wikidataId": "Q42101185"
@@ -1226,7 +1226,7 @@
   {
     "id": "q60873617",
     "name": "ELLA",
-    "group": "PIXY",
+    "group": "Cherry Bullet",
     "birthday": "1998-03-26",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/ella-q60873617.webp",
     "wikidataId": "Q60873617"
@@ -1290,7 +1290,7 @@
   {
     "id": "q21710247",
     "name": "Eunha",
-    "group": "Viviz",
+    "group": "GFriend",
     "birthday": "1997-05-30",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/eunha-q21710247.webp",
     "wikidataId": "Q21710247"
@@ -1362,7 +1362,7 @@
   {
     "id": "q17189438",
     "name": "Gabin",
-    "group": "2NB",
+    "group": "Blady",
     "birthday": "1989-09-18",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/gabin-q17189438.webp",
     "wikidataId": "Q17189438"
@@ -1420,7 +1420,7 @@
     "name": "Geonil",
     "group": "Supernova",
     "birthday": "1987-11-05",
-    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/geonil-q493566.webp",
+    "image": "",
     "wikidataId": "Q493566"
   },
   {
@@ -1548,7 +1548,7 @@
     "name": "Gyeongree",
     "group": "Nine Muses",
     "birthday": "1990-07-05",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/gyeongree-q16080053.webp",
     "wikidataId": "Q16080053"
   },
   {
@@ -1570,7 +1570,7 @@
   {
     "id": "q12622410",
     "name": "Ha Dong-kyun",
-    "group": "Wanted",
+    "group": "7Dayz",
     "birthday": "1980-06-28",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/ha-dong-kyun-q12622410.webp",
     "wikidataId": "Q12622410"
@@ -1610,7 +1610,7 @@
   {
     "id": "q30313948",
     "name": "Ha Sung-woon",
-    "group": "Hotshot",
+    "group": "Wanna One",
     "birthday": "1994-03-22",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/ha-sung-woon-q30313948.webp",
     "wikidataId": "Q30313948"
@@ -1692,13 +1692,13 @@
     "name": "Ham Seung-jin",
     "group": "A-Jax",
     "birthday": "1994-10-15",
-    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/ham-seung-jin-q66629482.webp",
+    "image": "",
     "wikidataId": "Q66629482"
   },
   {
     "id": "q60994278",
     "name": "Han",
-    "group": "Stray Kids",
+    "group": "3RACHA",
     "birthday": "2000-09-14",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/han-q60994278.webp",
     "wikidataId": "Q60994278"
@@ -1770,7 +1770,7 @@
   {
     "id": "q84324502",
     "name": "Hana (ALDL)",
-    "group": "ALDL",
+    "group": "Cignature",
     "birthday": "2000-02-07",
     "image": "",
     "wikidataId": "Q84324502"
@@ -1986,7 +1986,7 @@
   {
     "id": "q30014912",
     "name": "Hwang Min-hyun",
-    "group": "NU'EST",
+    "group": "Wanna One",
     "birthday": "1995-08-09",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/hwang-min-hyun-q30014912.webp",
     "wikidataId": "Q30014912"
@@ -2410,7 +2410,7 @@
   {
     "id": "q56476186",
     "name": "Jang Won-young",
-    "group": "Iz*One",
+    "group": "Ive",
     "birthday": "2004-08-31",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/jang-won-young-q56476186.webp",
     "wikidataId": "Q56476186"
@@ -2450,7 +2450,7 @@
   {
     "id": "q123157317",
     "name": "Jay Chang",
-    "group": "One Pact",
+    "group": "B.D.U",
     "birthday": "2001-03-08",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/jay-chang-q123157317.webp",
     "wikidataId": "Q123157317"
@@ -2618,7 +2618,7 @@
   {
     "id": "q61770150",
     "name": "Jeong Yoon-hye",
-    "group": "Flavor",
+    "group": "Fanatics",
     "birthday": "2001-10-04",
     "image": "",
     "wikidataId": "Q61770150"
@@ -2738,7 +2738,7 @@
   {
     "id": "q84324505",
     "name": "Jin Hyeon-ju",
-    "group": "Unis",
+    "group": "Cignature",
     "birthday": "2001-11-03",
     "image": "",
     "wikidataId": "Q84324505"
@@ -3034,7 +3034,7 @@
   {
     "id": "q27952338",
     "name": "Jung Eun-woo",
-    "group": "HINAPIA",
+    "group": "Pristin V",
     "birthday": "1998-07-01",
     "image": "",
     "wikidataId": "Q27952338"
@@ -3234,7 +3234,7 @@
   {
     "id": "q56690774",
     "name": "Kang Hoo",
-    "group": "JnC",
+    "group": "Click-B",
     "birthday": "1981-03-19",
     "image": "",
     "wikidataId": "Q56690774"
@@ -3290,7 +3290,7 @@
   {
     "id": "q27953985",
     "name": "Kang Kyung-won",
-    "group": "HINAPIA",
+    "group": "Pristin",
     "birthday": "1997-11-05",
     "image": "",
     "wikidataId": "Q27953985"
@@ -3354,7 +3354,7 @@
   {
     "id": "q27953986",
     "name": "Kang Yae-bin",
-    "group": "HINAPIA",
+    "group": "Pristin V",
     "birthday": "1998-10-19",
     "image": "",
     "wikidataId": "Q27953986"
@@ -3402,7 +3402,7 @@
   {
     "id": "q482847",
     "name": "Kangta",
-    "group": "S",
+    "group": "H.O.T.",
     "birthday": "1979-10-10",
     "image": "",
     "wikidataId": "Q482847"
@@ -3448,20 +3448,20 @@
     "wikidataId": "Q85882698"
   },
   {
-    "id": "q11704112",
-    "name": "Kevin",
-    "group": "ZE:A",
-    "birthday": "1988-02-23",
-    "image": "",
-    "wikidataId": "Q11704112"
-  },
-  {
     "id": "q107109809",
     "name": "Kevin",
     "group": "TFN",
     "birthday": "2001-04-08",
     "image": "",
     "wikidataId": "Q107109809"
+  },
+  {
+    "id": "q11704112",
+    "name": "Kevin",
+    "group": "ZE:A",
+    "birthday": "1988-02-23",
+    "image": "",
+    "wikidataId": "Q11704112"
   },
   {
     "id": "q61750304",
@@ -3506,7 +3506,7 @@
   {
     "id": "q54553939",
     "name": "Kim A-in",
-    "group": "TST",
+    "group": "N.O.M",
     "birthday": "1994-02-15",
     "image": "",
     "wikidataId": "Q54553939"
@@ -3658,7 +3658,7 @@
   {
     "id": "q122349180",
     "name": "Kim Daeyoung",
-    "group": "NCT",
+    "group": "NCT Wish",
     "birthday": "2005-06-21",
     "image": "",
     "wikidataId": "Q122349180"
@@ -3682,7 +3682,7 @@
   {
     "id": "q61770153",
     "name": "Kim Do-ah",
-    "group": "Flavor",
+    "group": "Fanatics",
     "birthday": "2003-12-04",
     "image": "",
     "wikidataId": "Q61770153"
@@ -3738,7 +3738,7 @@
   {
     "id": "q26689987",
     "name": "Kim Doyoung",
-    "group": "NCT DoJaeJung",
+    "group": "NCT",
     "birthday": "1996-02-01",
     "image": "",
     "wikidataId": "Q26689987"
@@ -3866,7 +3866,7 @@
   {
     "id": "q60993016",
     "name": "Kim Jae-han",
-    "group": "Spectrum",
+    "group": "Omega X",
     "birthday": "1995-07-01",
     "image": "",
     "wikidataId": "Q60993016"
@@ -3946,7 +3946,7 @@
   {
     "id": "q115933814",
     "name": "Kim Ji-woong",
-    "group": "INX",
+    "group": "Zerobaseone",
     "birthday": "1998-12-14",
     "image": "",
     "wikidataId": "Q115933814"
@@ -3994,7 +3994,7 @@
   {
     "id": "q27951585",
     "name": "Kim Jong Hyun",
-    "group": "NU'EST",
+    "group": "NU'EST-M",
     "birthday": "1995-06-08",
     "image": "",
     "wikidataId": "Q27951585"
@@ -4058,7 +4058,7 @@
   {
     "id": "q104723606",
     "name": "Kim Jun-seo",
-    "group": "WEi",
+    "group": "Alpha Drive One",
     "birthday": "2001-11-20",
     "image": "",
     "wikidataId": "Q104723606"
@@ -4088,20 +4088,20 @@
     "wikidataId": "Q16181611"
   },
   {
+    "id": "q60831979",
+    "name": "Kim Jungwoo",
+    "group": "NCT U",
+    "birthday": "1998-02-19",
+    "image": "",
+    "wikidataId": "Q60831979"
+  },
+  {
     "id": "q16233274",
     "name": "Kim Jungwoo",
     "group": "Speed",
     "birthday": "1990-05-09",
     "image": "",
     "wikidataId": "Q16233274"
-  },
-  {
-    "id": "q60831979",
-    "name": "Kim Jungwoo",
-    "group": "NCT",
-    "birthday": "1998-02-19",
-    "image": "",
-    "wikidataId": "Q60831979"
   },
   {
     "id": "q112022592",
@@ -4130,7 +4130,7 @@
   {
     "id": "q66711922",
     "name": "Kim Kook-heon",
-    "group": "B.O.Y",
+    "group": "Myteen",
     "birthday": "1997-04-15",
     "image": "",
     "wikidataId": "Q66711922"
@@ -4210,7 +4210,7 @@
   {
     "id": "q27953983",
     "name": "Kim Minkyeung",
-    "group": "HINAPIA",
+    "group": "Pristin V",
     "birthday": "1997-07-29",
     "image": "",
     "wikidataId": "Q27953983"
@@ -4410,7 +4410,7 @@
   {
     "id": "q62984007",
     "name": "Kim Si-on",
-    "group": "Saturday",
+    "group": "LIPBUBBLE",
     "birthday": "1998-12-17",
     "image": "",
     "wikidataId": "Q62984007"
@@ -4666,7 +4666,7 @@
   {
     "id": "q17500887",
     "name": "Kim Yu-gyeom",
-    "group": "Got7",
+    "group": "Jus2",
     "birthday": "1997-11-17",
     "image": "",
     "wikidataId": "Q17500887"
@@ -4834,7 +4834,7 @@
   {
     "id": "q107109453",
     "name": "Kwon Yong-hyeon",
-    "group": "XEED",
+    "group": "TST",
     "birthday": "1996-12-18",
     "image": "",
     "wikidataId": "Q107109453"
@@ -5004,7 +5004,7 @@
     "name": "Lee Eun",
     "group": "Chakra",
     "birthday": "1984-09-30",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/lee-eun-q12612328.webp",
     "wikidataId": "Q12612328"
   },
   {
@@ -5018,7 +5018,7 @@
   {
     "id": "q60668946",
     "name": "Lee Eun-ju",
-    "group": "WANNA.B",
+    "group": "Hot Place",
     "birthday": "1994-09-23",
     "image": "",
     "wikidataId": "Q60668946"
@@ -5042,7 +5042,7 @@
   {
     "id": "q12610817",
     "name": "Lee Gai",
-    "group": "Settorae",
+    "group": "Baby V.O.X.",
     "birthday": "1968-07-19",
     "image": "",
     "wikidataId": "Q12610817"
@@ -5202,7 +5202,7 @@
   {
     "id": "q28741579",
     "name": "Lee Je-no",
-    "group": "NCT Dream",
+    "group": "NCT",
     "birthday": "2000-04-23",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/lee-je-no-q28741579.webp",
     "wikidataId": "Q28741579"
@@ -5626,7 +5626,7 @@
   {
     "id": "q16097622",
     "name": "Lee Soo",
-    "group": "M.C The Max",
+    "group": "Moonchild",
     "birthday": "1981-04-22",
     "image": "",
     "wikidataId": "Q16097622"
@@ -5682,7 +5682,7 @@
   {
     "id": "q494222",
     "name": "Lee Sungmin",
-    "group": "Super Junior",
+    "group": "Super Junior-T",
     "birthday": "1986-01-01",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/lee-sungmin-q494222.webp",
     "wikidataId": "Q494222"
@@ -5730,7 +5730,7 @@
   {
     "id": "q26459163",
     "name": "Lee Tae-yong",
-    "group": "SuperM",
+    "group": "NCT",
     "birthday": "1995-07-01",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/lee-tae-yong-q26459163.webp",
     "wikidataId": "Q26459163"
@@ -5738,7 +5738,7 @@
   {
     "id": "q153597",
     "name": "Lee Taemin",
-    "group": "SuperM",
+    "group": "SHINee",
     "birthday": "1993-07-18",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/lee-taemin-q153597.webp",
     "wikidataId": "Q153597"
@@ -5780,7 +5780,7 @@
     "name": "Lee Young Hyun",
     "group": "Big Mama",
     "birthday": "1981-12-25",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/lee-young-hyun-q16091016.webp",
     "wikidataId": "Q16091016"
   },
   {
@@ -5922,7 +5922,7 @@
   {
     "id": "q24832146",
     "name": "Lim Na-young",
-    "group": "Pristin",
+    "group": "I.O.I",
     "birthday": "1995-12-18",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/lim-na-young-q24832146.webp",
     "wikidataId": "Q24832146"
@@ -5956,7 +5956,7 @@
     "name": "Lua",
     "group": "Weki Meki",
     "birthday": "2000-10-06",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/lua-q47669568.webp",
     "wikidataId": "Q47669568"
   },
   {
@@ -5994,7 +5994,7 @@
   {
     "id": "q26689986",
     "name": "Mark Lee",
-    "group": "SuperM",
+    "group": "NCT",
     "birthday": "1999-08-02",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/mark-lee-q26689986.webp",
     "wikidataId": "Q26689986"
@@ -6218,7 +6218,7 @@
   {
     "id": "q23779926",
     "name": "Momo",
-    "group": "MiSaMo",
+    "group": "Twice",
     "birthday": "1996-11-09",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/momo-q23779926.webp",
     "wikidataId": "Q23779926"
@@ -6242,7 +6242,7 @@
   {
     "id": "q19794442",
     "name": "Moon Hyun-ah",
-    "group": "House Rulez",
+    "group": "Nine Muses",
     "birthday": "1987-01-19",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/moon-hyun-ah-q19794442.webp",
     "wikidataId": "Q19794442"
@@ -6274,7 +6274,7 @@
   {
     "id": "q28653640",
     "name": "Moon Tae-il",
-    "group": "NCT 127",
+    "group": "NCT",
     "birthday": "1994-06-14",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/moon-tae-il-q28653640.webp",
     "wikidataId": "Q28653640"
@@ -6298,7 +6298,7 @@
   {
     "id": "q110970032",
     "name": "Myung Hyung-seo",
-    "group": "CLASS:y",
+    "group": "Busters",
     "birthday": "2001-06-25",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/myung-hyung-seo-q110970032.webp",
     "wikidataId": "Q110970032"
@@ -6322,9 +6322,9 @@
   {
     "id": "q27431345",
     "name": "Na Jaemin",
-    "group": "NCT JNJM",
+    "group": "NCT",
     "birthday": "2000-08-13",
-    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/na-jaemin-q27431345.webp",
+    "image": "",
     "wikidataId": "Q27431345"
   },
   {
@@ -6436,7 +6436,7 @@
     "name": "No Min-hyuk",
     "group": "Click-B",
     "birthday": "1983-12-24",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/no-min-hyuk-q16160713.webp",
     "wikidataId": "Q16160713"
   },
   {
@@ -6666,7 +6666,7 @@
   {
     "id": "q7137681",
     "name": "Park Chan-yeol",
-    "group": "Exo-K",
+    "group": "Exo",
     "birthday": "1992-11-27",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/park-chan-yeol-q7137681.webp",
     "wikidataId": "Q7137681"
@@ -6794,7 +6794,7 @@
   {
     "id": "q27477017",
     "name": "Park Ji-sung",
-    "group": "NCT Dream",
+    "group": "NCT",
     "birthday": "2002-02-05",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/park-ji-sung-q27477017.webp",
     "wikidataId": "Q27477017"
@@ -6836,7 +6836,7 @@
     "name": "Park Jung-min",
     "group": "SS501",
     "birthday": "1987-04-03",
-    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/park-jung-min-q484843.webp",
+    "image": "",
     "wikidataId": "Q484843"
   },
   {
@@ -6970,7 +6970,7 @@
   {
     "id": "q30311706",
     "name": "Park Woojin",
-    "group": "AB6IX",
+    "group": "Wanna One",
     "birthday": "1999-11-02",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/park-woojin-q30311706.webp",
     "wikidataId": "Q30311706"
@@ -7002,7 +7002,7 @@
   {
     "id": "q73799496",
     "name": "Park Yu-rim",
-    "group": "3YE",
+    "group": "Apple.B",
     "birthday": "1998-04-13",
     "image": "",
     "wikidataId": "Q73799496"
@@ -7098,7 +7098,7 @@
   {
     "id": "q16156921",
     "name": "Ren",
-    "group": "NU'EST-M",
+    "group": "NU'EST",
     "birthday": "1995-11-03",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/ren-q16156921.webp",
     "wikidataId": "Q16156921"
@@ -7132,7 +7132,7 @@
     "name": "Riko",
     "group": "RANIA",
     "birthday": "1989-03-10",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/riko-q22973730.webp",
     "wikidataId": "Q22973730"
   },
   {
@@ -7236,7 +7236,7 @@
     "name": "Ryu Hyo-young",
     "group": "Coed School",
     "birthday": "1993-04-22",
-    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/ryu-hyo-young-q486594.webp",
+    "image": "",
     "wikidataId": "Q486594"
   },
   {
@@ -7858,7 +7858,7 @@
   {
     "id": "q21709909",
     "name": "SinB",
-    "group": "Viviz",
+    "group": "GFriend",
     "birthday": "1998-06-03",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/sinb-q21709909.webp",
     "wikidataId": "Q21709909"
@@ -7890,7 +7890,7 @@
   {
     "id": "q59313326",
     "name": "Siyeon",
-    "group": "Dreamcatcher",
+    "group": "Minx",
     "birthday": "1995-10-01",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/siyeon-q59313326.webp",
     "wikidataId": "Q59313326"
@@ -8042,7 +8042,7 @@
   {
     "id": "q24855847",
     "name": "Song Yu-bin",
-    "group": "B.O.Y",
+    "group": "Myteen",
     "birthday": "1998-04-28",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/song-yu-bin-q24855847.webp",
     "wikidataId": "Q24855847"
@@ -8130,7 +8130,7 @@
   {
     "id": "q59313270",
     "name": "SuA",
-    "group": "Dreamcatcher",
+    "group": "Minx",
     "birthday": "1994-08-10",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/sua-q59313270.webp",
     "wikidataId": "Q59313270"
@@ -8394,7 +8394,7 @@
   {
     "id": "q1193049",
     "name": "Towa Tei",
-    "group": "Metafive",
+    "group": "Deee-Lite",
     "birthday": "1964-09-07",
     "image": "",
     "wikidataId": "Q1193049"
@@ -8418,7 +8418,7 @@
   {
     "id": "q24572927",
     "name": "Umji",
-    "group": "Viviz",
+    "group": "GFriend",
     "birthday": "1998-08-19",
     "image": "",
     "wikidataId": "Q24572927"
@@ -8930,7 +8930,7 @@
   {
     "id": "q59313479",
     "name": "Yoohyeon",
-    "group": "Dreamcatcher",
+    "group": "Minx",
     "birthday": "1997-01-07",
     "image": "",
     "wikidataId": "Q59313479"
@@ -8962,7 +8962,7 @@
   {
     "id": "q2495400",
     "name": "Yoon Bo-mi",
-    "group": "Apink BnN",
+    "group": "Apink",
     "birthday": "1993-08-13",
     "image": "",
     "wikidataId": "Q2495400"
@@ -9130,7 +9130,7 @@
   {
     "id": "q21577062",
     "name": "Yubin",
-    "group": "Oh My Girl Banhana",
+    "group": "Oh My Girl",
     "birthday": "1997-09-09",
     "image": "",
     "wikidataId": "Q21577062"
@@ -9192,20 +9192,20 @@
     "wikidataId": "Q495352"
   },
   {
-    "id": "q130539361",
-    "name": "Yunmin",
-    "group": "Touched",
-    "birthday": "1996-09-13",
-    "image": "",
-    "wikidataId": "Q130539361"
-  },
-  {
     "id": "q121537762",
     "name": "Yunmin",
     "group": "Newkidd",
     "birthday": "2001-02-26",
     "image": "",
     "wikidataId": "Q121537762"
+  },
+  {
+    "id": "q130539361",
+    "name": "Yunmin",
+    "group": "Touched",
+    "birthday": "1996-09-13",
+    "image": "",
+    "wikidataId": "Q130539361"
   },
   {
     "id": "q12609731",
@@ -9306,7 +9306,7 @@
   {
     "id": "q24663999",
     "name": "강미나",
-    "group": "Gugudan SeMiNa",
+    "group": "Gugudan 5959",
     "birthday": "1999-12-04",
     "image": "",
     "wikidataId": "Q24663999"
@@ -9658,7 +9658,7 @@
   {
     "id": "q485511",
     "name": "권소현",
-    "group": "4Minute",
+    "group": "Chamsonyeo",
     "birthday": "1994-08-30",
     "image": "",
     "wikidataId": "Q485511"
@@ -9786,7 +9786,7 @@
   {
     "id": "q488400",
     "name": "김규종",
-    "group": "SS501",
+    "group": "Double S 301",
     "birthday": "1987-02-24",
     "image": "",
     "wikidataId": "Q488400"
@@ -9794,7 +9794,7 @@
   {
     "id": "q625732",
     "name": "김기범",
-    "group": "XING (band)",
+    "group": "U-KISS",
     "birthday": "1990-12-29",
     "image": "",
     "wikidataId": "Q625732"
@@ -9810,7 +9810,7 @@
   {
     "id": "q4460516",
     "name": "김남주",
-    "group": "Apink BnN",
+    "group": "Apink",
     "birthday": "1995-04-15",
     "image": "",
     "wikidataId": "Q4460516"
@@ -9866,7 +9866,7 @@
   {
     "id": "q42650401",
     "name": "김동한",
-    "group": "JBJ",
+    "group": "WEi",
     "birthday": "1998-07-03",
     "image": "",
     "wikidataId": "Q42650401"
@@ -9954,7 +9954,7 @@
   {
     "id": "q59313184",
     "name": "김민지",
-    "group": "Dreamcatcher",
+    "group": "Minx",
     "birthday": "1994-05-17",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q59313184.webp",
     "wikidataId": "Q59313184"
@@ -10042,7 +10042,7 @@
   {
     "id": "q22911780",
     "name": "김세정",
-    "group": "Gugudan",
+    "group": "I.O.I",
     "birthday": "1996-08-28",
     "image": "",
     "wikidataId": "Q22911780"
@@ -10058,7 +10058,7 @@
   {
     "id": "q26260697",
     "name": "김소희",
-    "group": "I.B.I",
+    "group": "C.I.V.A",
     "birthday": "1995-01-20",
     "image": "",
     "wikidataId": "Q26260697"
@@ -10202,7 +10202,7 @@
   {
     "id": "q28698246",
     "name": "김우석",
-    "group": "Up10tion",
+    "group": "X1",
     "birthday": "1996-10-27",
     "image": "",
     "wikidataId": "Q28698246"
@@ -10298,7 +10298,7 @@
   {
     "id": "q6408847",
     "name": "김재덕",
-    "group": "Sechs Kies",
+    "group": "J-Walk",
     "birthday": "1979-08-17",
     "image": "",
     "wikidataId": "Q6408847"
@@ -10330,7 +10330,7 @@
   {
     "id": "q12588546",
     "name": "김정모",
-    "group": "TRAX",
+    "group": "M&D",
     "birthday": "1985-03-26",
     "image": "",
     "wikidataId": "Q12588546"
@@ -10426,7 +10426,7 @@
   {
     "id": "q56816551",
     "name": "김지우",
-    "group": "Loona",
+    "group": "Loona yyxy",
     "birthday": "1999-10-20",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q56816551.webp",
     "wikidataId": "Q56816551"
@@ -10834,7 +10834,7 @@
   {
     "id": "q34441900",
     "name": "노태현",
-    "group": "JBJ",
+    "group": "Hotshot",
     "birthday": "1993-10-15",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q34441900.webp",
     "wikidataId": "Q34441900"
@@ -10996,7 +10996,7 @@
     "name": "문수아",
     "group": "Billlie",
     "birthday": "1999-09-09",
-    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q22773742.webp",
+    "image": "",
     "wikidataId": "Q22773742"
   },
   {
@@ -11306,7 +11306,7 @@
   {
     "id": "q489838",
     "name": "박정수",
-    "group": "Super Junior",
+    "group": "Super Junior-T",
     "birthday": "1983-07-01",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q489838.webp",
     "wikidataId": "Q489838"
@@ -11562,7 +11562,7 @@
   {
     "id": "q30313912",
     "name": "배진영",
-    "group": "CIX",
+    "group": "Wanna One",
     "birthday": "2000-05-10",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q30313912.webp",
     "wikidataId": "Q30313912"
@@ -11594,7 +11594,7 @@
   {
     "id": "q4688701",
     "name": "변백현",
-    "group": "Exo-CBX",
+    "group": "SuperM",
     "birthday": "1992-05-06",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q4688701.webp",
     "wikidataId": "Q4688701"
@@ -11700,7 +11700,7 @@
     "name": "서지유",
     "group": "KiiiKiii",
     "birthday": "2006-05-14",
-    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q133828174.webp",
+    "image": "",
     "wikidataId": "Q133828174"
   },
   {
@@ -11780,7 +11780,7 @@
     "name": "세웅",
     "group": "Myteen",
     "birthday": "1996-01-22",
-    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q104665815.webp",
+    "image": "",
     "wikidataId": "Q104665815"
   },
   {
@@ -11810,7 +11810,7 @@
   {
     "id": "q66737978",
     "name": "손동표",
-    "group": "Mirae",
+    "group": "X1",
     "birthday": "2002-09-09",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q66737978.webp",
     "wikidataId": "Q66737978"
@@ -11858,7 +11858,7 @@
   {
     "id": "q58825825",
     "name": "손혜주",
-    "group": "Loona",
+    "group": "Loona yyxy",
     "birthday": "2001-11-13",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q58825825.webp",
     "wikidataId": "Q58825825"
@@ -11986,7 +11986,7 @@
   {
     "id": "q10834841",
     "name": "시우민",
-    "group": "Exo",
+    "group": "EXO-M",
     "birthday": "1990-03-26",
     "image": "",
     "wikidataId": "Q10834841"
@@ -12170,7 +12170,7 @@
   {
     "id": "q55694622",
     "name": "안유진",
-    "group": "Iz*One",
+    "group": "Ive",
     "birthday": "2003-09-01",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q55694622.webp",
     "wikidataId": "Q55694622"
@@ -12346,7 +12346,7 @@
   {
     "id": "q10802388",
     "name": "오세훈",
-    "group": "Exo",
+    "group": "Exo-K",
     "birthday": "1994-04-12",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q10802388.webp",
     "wikidataId": "Q10802388"
@@ -12546,7 +12546,7 @@
   {
     "id": "q26710986",
     "name": "유연정",
-    "group": "I.O.I",
+    "group": "WJSN",
     "birthday": "1999-08-03",
     "image": "",
     "wikidataId": "Q26710986"
@@ -12690,7 +12690,7 @@
   {
     "id": "q54348",
     "name": "윤종신",
-    "group": "015B",
+    "group": "Shinchireem",
     "birthday": "1969-10-15",
     "image": "",
     "wikidataId": "Q54348"
@@ -12722,7 +12722,7 @@
   {
     "id": "q24859531",
     "name": "윤채경",
-    "group": "I.B.I",
+    "group": "C.I.V.A",
     "birthday": "1996-07-07",
     "image": "",
     "wikidataId": "Q24859531"
@@ -12866,7 +12866,7 @@
   {
     "id": "q30311778",
     "name": "이대휘",
-    "group": "AB6IX",
+    "group": "Wanna One",
     "birthday": "2001-01-29",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q30311778.webp",
     "wikidataId": "Q30311778"
@@ -12890,7 +12890,7 @@
   {
     "id": "q52504841",
     "name": "이루다",
-    "group": "WJSN",
+    "group": "WJMK",
     "birthday": "1997-02-06",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q52504841.webp",
     "wikidataId": "Q52504841"
@@ -13194,7 +13194,7 @@
   {
     "id": "q59313527",
     "name": "이유빈",
-    "group": "Dreamcatcher",
+    "group": "Minx",
     "birthday": "1997-03-07",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q59313527.webp",
     "wikidataId": "Q59313527"
@@ -13458,7 +13458,7 @@
   {
     "id": "q6781593",
     "name": "이창민",
-    "group": "Homme",
+    "group": "2AM",
     "birthday": "1986-05-01",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q6781593.webp",
     "wikidataId": "Q6781593"
@@ -13570,7 +13570,7 @@
   {
     "id": "q3228878",
     "name": "이호원",
-    "group": "Infinite H",
+    "group": "INFINITE",
     "birthday": "1991-03-28",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q3228878.webp",
     "wikidataId": "Q3228878"
@@ -13586,7 +13586,7 @@
   {
     "id": "q43089418",
     "name": "이회택",
-    "group": "Pentagon",
+    "group": "Triple H",
     "birthday": "1993-08-28",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q43089418.webp",
     "wikidataId": "Q43089418"
@@ -13794,7 +13794,7 @@
   {
     "id": "q625566",
     "name": "장수원",
-    "group": "Sechs Kies",
+    "group": "J-Walk",
     "birthday": "1980-07-16",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q625566.webp",
     "wikidataId": "Q625566"
@@ -13876,7 +13876,7 @@
     "name": "전지윤",
     "group": "4Minute",
     "birthday": "1990-10-15",
-    "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q491612.webp",
+    "image": "",
     "wikidataId": "Q491612"
   },
   {
@@ -14146,7 +14146,7 @@
   {
     "id": "q24959134",
     "name": "정채연",
-    "group": "I.O.I",
+    "group": "DIA",
     "birthday": "1997-12-01",
     "image": "",
     "wikidataId": "Q24959134"
@@ -14234,7 +14234,7 @@
   {
     "id": "q56259927",
     "name": "조미연",
-    "group": "K/DA",
+    "group": "I-dle",
     "birthday": "1997-01-31",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q56259927.webp",
     "wikidataId": "Q56259927"
@@ -14338,7 +14338,7 @@
   {
     "id": "q27748797",
     "name": "조혜연",
-    "group": "Gugudan",
+    "group": "Gugudan 5959",
     "birthday": "2000-08-05",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q27748797.webp",
     "wikidataId": "Q27748797"
@@ -14434,7 +14434,7 @@
   {
     "id": "q2366171",
     "name": "진보라",
-    "group": "The Grace",
+    "group": "Dana & Sunday",
     "birthday": "1987-01-12",
     "image": "",
     "wikidataId": "Q2366171"
@@ -14738,7 +14738,7 @@
   {
     "id": "q22975425",
     "name": "최효정",
-    "group": "Oh My Girl Banhana",
+    "group": "Oh My Girl",
     "birthday": "1994-07-28",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q22975425.webp",
     "wikidataId": "Q22975425"
@@ -14746,7 +14746,7 @@
   {
     "id": "q97575718",
     "name": "추혁진",
-    "group": "A.cian",
+    "group": "Super Five",
     "birthday": "1992-02-28",
     "image": "",
     "wikidataId": "Q97575718"
@@ -14754,7 +14754,7 @@
   {
     "id": "q10775090",
     "name": "카이",
-    "group": "Exo",
+    "group": "SuperM",
     "birthday": "1994-01-14",
     "image": "",
     "wikidataId": "Q10775090"
@@ -14786,7 +14786,7 @@
   {
     "id": "q58825704",
     "name": "하수영",
-    "group": "Loona",
+    "group": "Loona yyxy",
     "birthday": "1997-05-24",
     "image": "",
     "wikidataId": "Q58825704"
@@ -14914,7 +14914,7 @@
   {
     "id": "q12624382",
     "name": "한희정",
-    "group": "Bluedawn",
+    "group": "TheThe",
     "birthday": "1979-06-03",
     "image": "",
     "wikidataId": "Q12624382"
@@ -15066,7 +15066,7 @@
   {
     "id": "q461117",
     "name": "홍성미",
-    "group": "Dana & Sunday",
+    "group": "The Grace",
     "birthday": "1986-07-17",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q461117.webp",
     "wikidataId": "Q461117"
@@ -15162,7 +15162,7 @@
   {
     "id": "q111785716",
     "name": "희선",
-    "group": "Pink Fantasy",
+    "group": "CutieL",
     "birthday": "2005-01-25",
     "image": "https://raw.githubusercontent.com/i4drmz/sarcastic-magic-8ball/main/data/images/artist-q111785716.webp",
     "wikidataId": "Q111785716"
