@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-12T09:48:32.735Z",
+  "generatedAt": "2026-12-13T04:44:18.510Z",
   "count": 50,
   "songs": [
+    {
+      "title": "ME TO ME",
+      "artist": "향(HYANG)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/98/968/15398968_20261211155103_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277403"
+    },
+    {
+      "title": "This Christmas is ruined, too.",
+      "artist": "윗공아공",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/98/565/15398565_20261211154128_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277126"
+    },
+    {
+      "title": "Prod. hayawn",
+      "artist": "이을 (E.ul)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/98/993/15398993_20261211155136_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277420"
+    },
+    {
+      "title": "Dupamo Merry Christmas Carol",
+      "artist": "듀파모",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/99/041/15399041_20261211155253_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277455"
+    },
+    {
+      "title": "Because the only thing I can't bear is parting.",
+      "artist": "이윤희",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/449/15393449_20261211124819_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604275534"
+    },
+    {
+      "title": "Nevertheless, we see the sea.",
+      "artist": "블랭킷 소울",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/481/15393481_20261211125240_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604275604"
+    },
     {
       "title": "You to me",
       "artist": "이소라",
@@ -15,6 +51,36 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604277006"
     },
     {
+      "title": "Gwaenchana",
+      "artist": "윤준",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/98/770/15398770_20261211154557_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277228"
+    },
+    {
+      "title": "3 kg",
+      "artist": "정원영",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/98/706/15398706_20261211154433_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277193"
+    },
+    {
+      "title": "One Christmas",
+      "artist": "미정 (Me.Me)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/97/440/15397440_20261211151836_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604276397"
+    },
+    {
+      "title": "Silent Night",
+      "artist": "DALL(달)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/52/919/15352919_20261210103846_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604260520"
+    },
+    {
+      "title": "Be",
+      "artist": "앤어하임",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/99/085/15399085_20261211155400_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277490"
+    },
+    {
       "title": "Because I won't become your memory.",
       "artist": "양지은",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/98/249/15398249_20261211153438_500.jpg",
@@ -25,6 +91,24 @@
       "artist": "야삐(YABBI)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/98/429/15398429_20261211153851_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604277084"
+    },
+    {
+      "title": "SPLASH",
+      "artist": "D1PSOWNIK (딥소닉)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/99/004/15399004_20261211155145_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277427"
+    },
+    {
+      "title": "Snow",
+      "artist": "아이닐 (iNEAL)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/32/922/15232922_20261202152740_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604165203"
+    },
+    {
+      "title": "I'll hug you.",
+      "artist": "손태진",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/154/01/012/15401012_20261211163839_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604278429"
     },
     {
       "title": "BLAH BLAH",
@@ -99,7 +183,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604263266"
     },
     {
-      "title": "Dating Partner",
+      "title": "Dating prospect",
       "artist": "딘딘 (DINDIN)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/04/762/15304762_20261209153837_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604249459"
@@ -147,7 +231,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604265937"
     },
     {
-      "title": "No, I'm already forty-six?",
+      "title": "No, am I already forty-six?",
       "artist": "쿨케이 (Cool K)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/52/769/15352769_20261210103600_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604260508"
@@ -217,90 +301,6 @@
       "artist": "더 파란",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/59/786/15359786_20261210160407_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604263226"
-    },
-    {
-      "title": "Holy Happy Day",
-      "artist": "이대열",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/52/685/15352685_20261210103356_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604260506"
-    },
-    {
-      "title": "Prod. hayan",
-      "artist": "Para",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/90/936/15290936_20261209124444_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604248172"
-    },
-    {
-      "title": "Funny Life",
-      "artist": "니브 (NIve)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/60/656/15360656_20261210165218_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604264123"
-    },
-    {
-      "title": "Feat. Khakii",
-      "artist": "M1NU",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/50/408/15250408_20261207170138_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604218440"
-    },
-    {
-      "title": "We who are left with memories",
-      "artist": "시호",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/59/812/15359812_20261210160533_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604263253"
-    },
-    {
-      "title": "You are already me.",
-      "artist": "봉제인간",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/04/493/15304493_20261209153543_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604249454"
-    },
-    {
-      "title": "On the way back",
-      "artist": "허찬미",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/60/356/15360356_20261210163424_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604263746"
-    },
-    {
-      "title": "open up",
-      "artist": "기원 (Giwon)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/83/570/15283570_20261209095755_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604245280"
-    },
-    {
-      "title": "ㅌㅌ",
-      "artist": "MODO (모도)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/59/351/15359351_20261210154310_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604262899"
-    },
-    {
-      "title": "Lie",
-      "artist": "SOTK",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/59/613/15359613_20261210155509_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604263145"
-    },
-    {
-      "title": "Dried flowers",
-      "artist": "굿굿",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/59/643/15359643_20261210155623_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604263166"
-    },
-    {
-      "title": "NO F**KERY (Feat. Yang Hong-won, Ara-heun)",
-      "artist": "식케이 (Sik-K)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/06/567/15306567_20261209155939_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604249841"
-    },
-    {
-      "title": "Helelleh",
-      "artist": "민규",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/51/365/15351365_20261210101054_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604260323"
-    },
-    {
-      "title": "DUNK",
-      "artist": "TRADE L (트레이드 엘)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/57/117/15257117_20261208173222_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604235972"
     }
   ]
 }
