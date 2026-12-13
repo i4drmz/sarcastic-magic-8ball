@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-12-13T04:44:18.510Z",
+  "generatedAt": "2026-12-13T21:59:43.936Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Steps",
+      "artist": "육성재",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/99/142/15399142_20261211155530_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277513"
+    },
+    {
+      "title": "It was one day, and that was all.",
+      "artist": "린(LYn)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/99/099/15399099_20261211155431_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277509"
+    },
+    {
+      "title": "Don’t Be Afraid",
+      "artist": "동현 (KickFlip)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/99/261/15399261_20261211155749_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277605"
+    },
+    {
+      "title": "It's frozen.",
+      "artist": "homezone",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/99/254/15399254_20261211155732_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277581"
+    },
+    {
+      "title": "as is",
+      "artist": "DK(디셈버)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/99/209/15399209_20261211155652_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277578"
+    },
+    {
+      "title": "Light",
+      "artist": "산보",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/97/417/15397417_20261211151756_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604276391"
+    },
+    {
+      "title": "Snowy",
+      "artist": "ISHA (이샤)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/205/15393205_20261211120732_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604275151"
+    },
+    {
+      "title": "Manly",
+      "artist": "제이세라",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/684/15393684_20261211131006_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604275779"
+    },
+    {
+      "title": "The City of Circles",
+      "artist": "연어초밥",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/444/15393444_20261211124700_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604275533"
+    },
+    {
+      "title": "Smiling face",
+      "artist": "다인",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/413/15393413_20261211124243_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604275432"
+    },
+    {
+      "title": "Localizing",
+      "artist": "호미들",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/90/080/15290080_20261209114319_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604246763"
+    },
     {
       "title": "ME TO ME",
       "artist": "향(HYANG)",
@@ -19,6 +85,12 @@
       "artist": "이을 (E.ul)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/98/993/15398993_20261211155136_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604277420"
+    },
+    {
+      "title": "disorder me",
+      "artist": "32Disorder",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/476/15393476_20261211125201_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604275592"
     },
     {
       "title": "Dupamo Merry Christmas Carol",
@@ -229,78 +301,6 @@
       "artist": "진진경 (真真敬)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/63/442/15363442_20261210202351_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604265937"
-    },
-    {
-      "title": "No, am I already forty-six?",
-      "artist": "쿨케이 (Cool K)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/52/769/15352769_20261210103600_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604260508"
-    },
-    {
-      "title": "It's snowing.",
-      "artist": "floryy",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/97/162/15397162_20261211151157_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604276067"
-    },
-    {
-      "title": "Silence of Sheeps",
-      "artist": "Hammering",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/97/201/15397201_20261211151236_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604276073"
-    },
-    {
-      "title": "HOLD ME",
-      "artist": "BaeE (배이)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/154/00/742/15400742_20261211163301_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604278247"
-    },
-    {
-      "title": "99%",
-      "artist": "juyam",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/491/15393491_20261211125430_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604275646"
-    },
-    {
-      "title": "Dive",
-      "artist": "엔분의일",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/04/852/15304852_20261209153932_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604249461"
-    },
-    {
-      "title": "Smile Smile",
-      "artist": "MW:MEU (뮤)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/83/615/15283615_20261209095824_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604245295"
-    },
-    {
-      "title": "Korean Ver.",
-      "artist": "A2O",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/61/983/15361983_20261210185838_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604265410"
-    },
-    {
-      "title": "Black and white photo",
-      "artist": "포시즈(FORCES)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/59/118/15359118_20261210153202_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604262735"
-    },
-    {
-      "title": "All",
-      "artist": "전우성 (노을)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/90/051/15290051_20261209114007_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604246667"
-    },
-    {
-      "title": "Wetty (Feat. Heo Seong-hyun (rosy))",
-      "artist": "Red House",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/04/403/15304403_20261209153444_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604249452"
-    },
-    {
-      "title": "HOLLOW",
-      "artist": "더 파란",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/59/786/15359786_20261210160407_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604263226"
     }
   ]
 }
