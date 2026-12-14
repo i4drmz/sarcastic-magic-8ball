@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-13T07:12:20.263Z",
+  "ranAt": "2026-12-14T02:54:03.565Z",
   "success": false,
-  "apiRequests": 20,
+  "apiRequests": 19,
   "providersRegistered": [
     "rss"
   ],
@@ -21,12 +21,12 @@
       "ok": true,
       "httpStatus": 200,
       "items": 60,
-      "eventRelated": 2,
-      "extracted": 2,
-      "discarded": 58,
+      "eventRelated": 3,
+      "extracted": 3,
+      "discarded": 57,
       "discardReasons": {
-        "no_event_signal": 48,
-        "not_event_announcement": 10
+        "no_event_signal": 42,
+        "not_event_announcement": 15
       }
     },
     {
@@ -36,12 +36,12 @@
       "ok": true,
       "httpStatus": 200,
       "items": 60,
-      "eventRelated": 5,
+      "eventRelated": 6,
       "extracted": 3,
-      "discarded": 55,
+      "discarded": 54,
       "discardReasons": {
-        "no_event_signal": 36,
-        "not_event_announcement": 19
+        "not_event_announcement": 21,
+        "no_event_signal": 33
       }
     },
     {
@@ -51,11 +51,11 @@
       "ok": true,
       "httpStatus": 200,
       "items": 40,
-      "eventRelated": 3,
-      "extracted": 3,
-      "discarded": 37,
+      "eventRelated": 1,
+      "extracted": 1,
+      "discarded": 39,
       "discardReasons": {
-        "no_event_signal": 32,
+        "no_event_signal": 34,
         "not_event_announcement": 5
       }
     },
@@ -84,8 +84,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 9,
-        "not_event_announcement": 1
+        "no_event_signal": 8,
+        "not_event_announcement": 2
       }
     },
     {
@@ -99,8 +99,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 9,
-        "not_event_announcement": 1
+        "no_event_signal": 8,
+        "not_event_announcement": 2
       }
     },
     {
@@ -114,7 +114,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 10
+        "no_event_signal": 9,
+        "not_event_announcement": 1
       }
     },
     {
@@ -128,7 +129,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 10
+        "no_event_signal": 9,
+        "not_event_announcement": 1
       }
     },
     {
@@ -142,8 +144,7 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 9,
-        "not_event_announcement": 1
+        "no_event_signal": 10
       }
     },
     {
@@ -172,8 +173,8 @@
       "extracted": 0,
       "discarded": 6,
       "discardReasons": {
-        "no_event_signal": 5,
-        "not_event_announcement": 1
+        "no_event_signal": 4,
+        "not_event_announcement": 2
       }
     },
     {
@@ -187,27 +188,27 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "not_event_announcement": 5,
-        "no_event_signal": 5
+        "not_event_announcement": 6,
+        "no_event_signal": 4
       }
     }
   ],
-  "rawEvents": 8,
-  "afterDedupe": 8,
-  "afterUpcomingFilter": 8,
+  "rawEvents": 7,
+  "afterDedupe": 7,
+  "afterUpcomingFilter": 7,
   "totalItems": 246,
   "totalEventRelated": 10,
-  "totalExtracted": 8,
+  "totalExtracted": 7,
   "totalDiscarded": 236,
-  "extractionAccuracyPct": 80,
-  "previousCount": 5,
-  "writtenCount": 8,
+  "extractionAccuracyPct": 70,
+  "previousCount": 8,
+  "writtenCount": 7,
   "changed": true,
   "published": false,
   "notes": [
-    "rss:soompi: items=60 related=2 extracted=2 discarded=58",
-    "rss:soompi-music: items=60 related=5 extracted=3 discarded=55",
-    "rss:allkpop: items=40 related=3 extracted=3 discarded=37",
+    "rss:soompi: items=60 related=3 extracted=3 discarded=57",
+    "rss:soompi-music: items=60 related=6 extracted=3 discarded=54",
+    "rss:allkpop: items=40 related=1 extracted=1 discarded=39",
     "rss:koreaboo: items=10 related=0 extracted=0 discarded=10",
     "rss:billboard: items=10 related=0 extracted=0 discarded=10",
     "rss:billboard-music: items=10 related=0 extracted=0 discarded=10",
@@ -217,6 +218,6 @@
     "rss:rollingstone-music: items=10 related=0 extracted=0 discarded=10",
     "rss:hellokpop: items=6 related=0 extracted=0 discarded=6",
     "rss:biaslist: items=10 related=0 extracted=0 discarded=10",
-    "rss:images resolved from articles=5/8"
+    "rss:images resolved from articles=6/7"
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T07:12:20.263Z",
-  "lastUpdated": "2026-12-13T07:12:20.263Z",
+  "generatedAt": "2026-12-14T02:54:03.565Z",
+  "lastUpdated": "2026-12-14T02:54:03.565Z",
   "sourceSummary": [
     "soompi",
     "soompi-music",
@@ -8,31 +8,51 @@
   ],
   "events": [
     {
-      "id": "evt-fab0ba6d7b363f5a",
-      "type": "Concert",
-      "title": "Europe Fan Concert",
-      "artist": "HYBE",
-      "group": "HYBE",
-      "date": "2026-12-13",
+      "id": "evt-7dcf52a69cdfd632",
+      "type": "Festival",
+      "title": "Festival",
+      "artist": "BOYNEXTDOOR",
+      "group": "BOYNEXTDOOR",
+      "date": "2026-12-14",
       "time": null,
       "venue": "TBA",
       "city": "TBA",
       "country": "XX",
       "latitude": null,
       "longitude": null,
-      "image": null,
-      "shortDescription": "HYBE EUROPE FAN CONCERT COMING UP",
-      "sourceUrl": "https://www.allkpop.com/article/2026/12/hybes-santos-bravos-to-hold-latin-america-and-europe-fan-concert-tour-in-2027",
+      "image": "https://0.soompi.io/wp-content/uploads/2026/12/14095051/2026-MBC-Music-Festival.jpg",
+      "shortDescription": "BOYNEXTDOOR FESTIVAL COMING UP",
+      "sourceUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
       "ticketUrl": null,
-      "source": "rss:allkpop",
-      "lastUpdated": "2026-12-13T07:12:20.263Z"
+      "source": "rss:soompi",
+      "lastUpdated": "2026-12-14T02:54:03.565Z"
     },
     {
-      "id": "evt-90f5234753eba676",
+      "id": "evt-87d3346b85a49676",
       "type": "Concert",
-      "title": "Solo Concert",
-      "artist": "SHINee",
-      "group": "SHINee",
+      "title": "Tour “s National Stadium as”",
+      "artist": "BTS",
+      "group": "BTS",
+      "date": "2026-12-14",
+      "time": null,
+      "venue": "TBA",
+      "city": "Tokyo",
+      "country": "JP",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "shortDescription": "BTS TOUR COMING UP",
+      "sourceUrl": "https://www.allkpop.com/article/2026/12/bts-to-hold-record-7-shows-at-japans-national-stadium-as-arirang-tour-finale",
+      "ticketUrl": null,
+      "source": "rss:allkpop",
+      "lastUpdated": "2026-12-14T02:54:03.565Z"
+    },
+    {
+      "id": "evt-e5ee38b1aa22da46",
+      "type": "Concert",
+      "title": "Anniversary Tour “LV5 : LEGACY OF VOWS”",
+      "artist": "INFINITE",
+      "group": "INFINITE",
       "date": "2026-12-13",
       "time": null,
       "venue": "TBA",
@@ -40,52 +60,12 @@
       "country": "KR",
       "latitude": null,
       "longitude": null,
-      "image": null,
-      "shortDescription": "SHINEE SOLO CONCERT COMING UP",
-      "sourceUrl": "https://www.allkpop.com/article/2026/12/shinees-onew-announces-2027-solo-concert-tour-and-new-album",
-      "ticketUrl": null,
-      "source": "rss:allkpop",
-      "lastUpdated": "2026-12-13T07:12:20.263Z"
-    },
-    {
-      "id": "evt-0adc05409c4502b0",
-      "type": "Fan Meeting",
-      "title": "Fan Meeting",
-      "artist": "ALPHA DRIVE ONE",
-      "group": "ALPHA DRIVE ONE",
-      "date": "2026-12-12",
-      "time": null,
-      "venue": "TBA",
-      "city": "TBA",
-      "country": "XX",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "shortDescription": "ALPHA DRIVE ONE FAN MEETING COMING UP",
-      "sourceUrl": "https://www.allkpop.com/article/2026/12/alpha-drive-one-announces-special-fan-meeting-to-commemorate-their-first-debut-anniversary",
-      "ticketUrl": null,
-      "source": "rss:allkpop",
-      "lastUpdated": "2026-12-13T07:12:20.263Z"
-    },
-    {
-      "id": "evt-5e28af32d8f48ee2",
-      "type": "Concert",
-      "title": "Watch: IU Previews New Music With Live Broadcast + Announces “Unknown Person” Comeback Date",
-      "artist": null,
-      "group": null,
-      "date": "2026-12-12",
-      "time": null,
-      "venue": "TBA",
-      "city": "TBA",
-      "country": "XX",
-      "latitude": null,
-      "longitude": null,
-      "image": "https://0.soompi.io/wp-content/uploads/2026/12/13010106/iu.jpeg",
-      "shortDescription": "IU is gearing up to release a new album! On December 12, IU held a surprise live broadcast on Instagram. During the broadcast, she did not speak at all but shared instrumental previews of her new music. Afterward, it was revealed that “U…",
-      "sourceUrl": "https://www.soompi.com/article/1896548wpp/watch-iu-previews-new-music-with-live-broadcast-announces-unknown-person-comeback-date",
+      "image": "https://0.soompi.io/wp-content/uploads/2026/12/14025841/Kim-Sungkyu.jpeg",
+      "shortDescription": "INFINITE ANNIVERSARY TOUR COMING UP",
+      "sourceUrl": "https://www.soompi.com/article/1896821wpp/infinites-kim-sungkyu-announces-dates-and-cities-for-lv5-legacy-of-vows-tour",
       "ticketUrl": null,
       "source": "rss:soompi",
-      "lastUpdated": "2026-12-13T07:12:20.263Z"
+      "lastUpdated": "2026-12-14T02:54:03.565Z"
     },
     {
       "id": "evt-927ac4641d992059",
@@ -105,7 +85,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
       "ticketUrl": null,
       "source": "rss:soompi",
-      "lastUpdated": "2026-12-13T07:12:20.263Z"
+      "lastUpdated": "2026-12-14T02:54:03.565Z"
     },
     {
       "id": "evt-6280aaf01b87b408",
@@ -125,7 +105,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893335wpp/zerobaseone-announces-stops-for-2027-world-tour-into-the-v",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-13T07:12:20.263Z"
+      "lastUpdated": "2026-12-14T02:54:03.565Z"
     },
     {
       "id": "evt-2cba1296fd72a66d",
@@ -145,7 +125,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-13T07:12:20.263Z"
+      "lastUpdated": "2026-12-14T02:54:03.565Z"
     },
     {
       "id": "evt-cf6e073acb59676e",
@@ -165,7 +145,7 @@
       "sourceUrl": "https://www.soompi.com/article/1892744wpp/xlov-announces-dates-and-cities-for-2027-tour-lov-or-x",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-13T07:12:20.263Z"
+      "lastUpdated": "2026-12-14T02:54:03.565Z"
     }
   ]
 }
