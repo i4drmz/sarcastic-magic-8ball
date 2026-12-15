@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-14T23:53:03.688Z",
-  "lastUpdated": "2026-12-14T23:53:03.688Z",
+  "generatedAt": "2026-12-15T17:36:05.815Z",
+  "lastUpdated": "2026-12-15T17:36:05.815Z",
   "sourceSummary": [
     "soompi",
     "soompi-music",
     "allkpop",
-    "hellokpop"
+    "nme"
   ],
   "events": [
     {
-      "id": "evt-aaffdb9306df9482",
+      "id": "evt-273c50c7ff37726b",
       "type": "Concert",
-      "title": "“2026 Korea Herald Gala — Year-End Healing Concert” Set to Feature Diverse Korean Musicians",
-      "artist": null,
-      "group": null,
-      "date": "2026-12-14",
+      "title": "Tour",
+      "artist": "Stellar",
+      "group": "Stellar",
+      "date": "2026-12-15",
       "time": null,
       "venue": "TBA",
-      "city": "Seoul",
-      "country": "KR",
+      "city": "London",
+      "country": "GB",
       "latitude": null,
       "longitude": null,
-      "image": "https://www.hellokpop.com/wp-content/uploads/2026/12/news-371764.jpg",
-      "shortDescription": "The 2026 Korea Herald Gala — Year-End Healing Concert on December 21 in Seoul will showcase musicians Kim Jae-hee, Yang Seung-ho, Seo Jin-kyung, and Jang Ha-eun performing across genres to share messages of gratitude and healing. The eve…",
-      "sourceUrl": "https://www.hellokpop.com/news/2026-korea-herald-gala-year-end-healing-concert-set-to-feature-diverse-korean-musicians/",
+      "image": "https://www.nme.com/wp-content/uploads/2026/03/Garbage-at-Teenage-Cancer-Trust-at-the-Royal-Albert-Hall-CREDIT-John-Stead_Teenage-Cancer-Trust-7J0A4106_main.jpg",
+      "shortDescription": "STELLAR TOUR COMING UP",
+      "sourceUrl": "https://www.nme.com/news/music/garbage-announce-2027-uk-headline-tour-around-foo-fighters-support-dates-3978944",
       "ticketUrl": null,
-      "source": "rss:hellokpop",
-      "lastUpdated": "2026-12-14T23:53:03.688Z"
+      "source": "rss:nme",
+      "lastUpdated": "2026-12-15T17:36:05.815Z"
     },
     {
       "id": "evt-7dcf52a69cdfd632",
@@ -46,7 +46,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
       "ticketUrl": null,
       "source": "rss:soompi",
-      "lastUpdated": "2026-12-14T23:53:03.688Z"
+      "lastUpdated": "2026-12-15T17:36:05.815Z"
     },
     {
       "id": "evt-1f3ff6537541dac3",
@@ -66,7 +66,7 @@
       "sourceUrl": "https://www.soompi.com/article/1897034wpp/kickflip-announces-stops-for-first-tour-kick-off-the-wall",
       "ticketUrl": null,
       "source": "rss:soompi",
-      "lastUpdated": "2026-12-14T23:53:03.688Z"
+      "lastUpdated": "2026-12-15T17:36:05.815Z"
     },
     {
       "id": "evt-bbb538c5ca5abb92",
@@ -86,27 +86,7 @@
       "sourceUrl": "https://www.allkpop.com/article/2026/12/kickflip-announce-first-tour-kick-off-the-wall-with-8-shows-in-6-cities",
       "ticketUrl": null,
       "source": "rss:allkpop",
-      "lastUpdated": "2026-12-14T23:53:03.688Z"
-    },
-    {
-      "id": "evt-87d3346b85a49676",
-      "type": "Concert",
-      "title": "Tour “s National Stadium as”",
-      "artist": "BTS",
-      "group": "BTS",
-      "date": "2026-12-14",
-      "time": null,
-      "venue": "TBA",
-      "city": "Tokyo",
-      "country": "JP",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "shortDescription": "BTS TOUR COMING UP",
-      "sourceUrl": "https://www.allkpop.com/article/2026/12/bts-to-hold-record-7-shows-at-japans-national-stadium-as-arirang-tour-finale",
-      "ticketUrl": null,
-      "source": "rss:allkpop",
-      "lastUpdated": "2026-12-14T23:53:03.688Z"
+      "lastUpdated": "2026-12-15T17:36:05.815Z"
     },
     {
       "id": "evt-e5ee38b1aa22da46",
@@ -126,7 +106,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896821wpp/infinites-kim-sungkyu-announces-dates-and-cities-for-lv5-legacy-of-vows-tour",
       "ticketUrl": null,
       "source": "rss:soompi",
-      "lastUpdated": "2026-12-14T23:53:03.688Z"
+      "lastUpdated": "2026-12-15T17:36:05.815Z"
     },
     {
       "id": "evt-927ac4641d992059",
@@ -146,7 +126,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-14T23:53:03.688Z"
+      "lastUpdated": "2026-12-15T17:36:05.815Z"
     },
     {
       "id": "evt-6280aaf01b87b408",
@@ -166,7 +146,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893335wpp/zerobaseone-announces-stops-for-2027-world-tour-into-the-v",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-14T23:53:03.688Z"
+      "lastUpdated": "2026-12-15T17:36:05.815Z"
     },
     {
       "id": "evt-2cba1296fd72a66d",
@@ -186,7 +166,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-14T23:53:03.688Z"
+      "lastUpdated": "2026-12-15T17:36:05.815Z"
     }
   ]
 }
