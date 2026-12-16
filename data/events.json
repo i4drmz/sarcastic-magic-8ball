@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-15T17:36:05.815Z",
-  "lastUpdated": "2026-12-15T17:36:05.815Z",
+  "generatedAt": "2026-12-16T08:15:39.763Z",
+  "lastUpdated": "2026-12-16T08:15:39.763Z",
   "sourceSummary": [
     "soompi",
     "soompi-music",
-    "allkpop",
-    "nme"
+    "nme-music"
   ],
   "events": [
     {
@@ -25,8 +24,8 @@
       "shortDescription": "STELLAR TOUR COMING UP",
       "sourceUrl": "https://www.nme.com/news/music/garbage-announce-2027-uk-headline-tour-around-foo-fighters-support-dates-3978944",
       "ticketUrl": null,
-      "source": "rss:nme",
-      "lastUpdated": "2026-12-15T17:36:05.815Z"
+      "source": "rss:nme-music",
+      "lastUpdated": "2026-12-16T08:15:39.763Z"
     },
     {
       "id": "evt-7dcf52a69cdfd632",
@@ -46,7 +45,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
       "ticketUrl": null,
       "source": "rss:soompi",
-      "lastUpdated": "2026-12-15T17:36:05.815Z"
+      "lastUpdated": "2026-12-16T08:15:39.763Z"
     },
     {
       "id": "evt-1f3ff6537541dac3",
@@ -66,27 +65,7 @@
       "sourceUrl": "https://www.soompi.com/article/1897034wpp/kickflip-announces-stops-for-first-tour-kick-off-the-wall",
       "ticketUrl": null,
       "source": "rss:soompi",
-      "lastUpdated": "2026-12-15T17:36:05.815Z"
-    },
-    {
-      "id": "evt-bbb538c5ca5abb92",
-      "type": "Concert",
-      "title": "First Tour “KICK OFF THE WALL”",
-      "artist": "KickFlip",
-      "group": "KickFlip",
-      "date": "2026-12-14",
-      "time": null,
-      "venue": "TBA",
-      "city": "TBA",
-      "country": "XX",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "shortDescription": "KICKFLIP FIRST TOUR COMING UP",
-      "sourceUrl": "https://www.allkpop.com/article/2026/12/kickflip-announce-first-tour-kick-off-the-wall-with-8-shows-in-6-cities",
-      "ticketUrl": null,
-      "source": "rss:allkpop",
-      "lastUpdated": "2026-12-15T17:36:05.815Z"
+      "lastUpdated": "2026-12-16T08:15:39.763Z"
     },
     {
       "id": "evt-e5ee38b1aa22da46",
@@ -105,8 +84,8 @@
       "shortDescription": "INFINITE ANNIVERSARY TOUR COMING UP",
       "sourceUrl": "https://www.soompi.com/article/1896821wpp/infinites-kim-sungkyu-announces-dates-and-cities-for-lv5-legacy-of-vows-tour",
       "ticketUrl": null,
-      "source": "rss:soompi",
-      "lastUpdated": "2026-12-15T17:36:05.815Z"
+      "source": "rss:soompi-music",
+      "lastUpdated": "2026-12-16T08:15:39.763Z"
     },
     {
       "id": "evt-927ac4641d992059",
@@ -126,7 +105,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-15T17:36:05.815Z"
+      "lastUpdated": "2026-12-16T08:15:39.763Z"
     },
     {
       "id": "evt-6280aaf01b87b408",
@@ -146,7 +125,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893335wpp/zerobaseone-announces-stops-for-2027-world-tour-into-the-v",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-15T17:36:05.815Z"
+      "lastUpdated": "2026-12-16T08:15:39.763Z"
     },
     {
       "id": "evt-2cba1296fd72a66d",
@@ -166,7 +145,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-15T17:36:05.815Z"
+      "lastUpdated": "2026-12-16T08:15:39.763Z"
     }
   ]
 }
