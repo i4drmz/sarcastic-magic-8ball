@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-16T08:44:23.345Z",
+  "generatedAt": "2026-12-16T21:16:41.124Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Feat. ASH ISLAND",
+      "artist": "BE'O (비오)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/28/234/15628234_20261215153525_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604322643"
+    },
+    {
+      "title": "with chan",
+      "artist": "죠지",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/705/15617705_20261215114217_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320517"
+    },
+    {
+      "title": "Lovesick",
+      "artist": "김연우",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/68/949/15568949_20261214150034_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299959"
+    },
+    {
+      "title": "Snowflower",
+      "artist": "최충현 (화곡동 청개구리)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/28/167/15628167_20261215153410_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604322632"
+    },
+    {
+      "title": "Feat. HOON, TRADE L, Leellamarz",
+      "artist": "Gist",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/28/766/15628766_20261215154405_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604322750"
+    },
+    {
+      "title": "Just a little more",
+      "artist": "이병찬",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/26/094/15626094_20261215145938_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604322324"
+    },
+    {
+      "title": "Even if you can't speak,",
+      "artist": "ONE PACT (원팩트)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/15/821/15615821_20261215103428_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604319091"
+    },
+    {
+      "title": "Living in That Day (with Song Ha-ye)",
+      "artist": "양정승",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/661/15617661_20261215113643_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320432"
+    },
+    {
+      "title": "Passage Home",
+      "artist": "손예지",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/21/202/15621202_20261215133730_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604321036"
+    },
+    {
+      "title": "Feat. DaNTe'",
+      "artist": "Sad Diminish",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/74/924/15574924_20261214173753_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604302774"
+    },
+    {
+      "title": "Gospel Ver.",
+      "artist": "임현정",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/672/15617672_20261215113747_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320450"
+    },
+    {
+      "title": "LOOK AT ME",
+      "artist": "VANTHR",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/30/710/15630710_20261215161832_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604323016"
+    },
     {
       "title": "Door to the Heart",
       "artist": "김종국",
@@ -15,7 +87,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604319215"
     },
     {
-      "title": "Yeosu Port in the Fog",
+      "title": "Yeosu Port in the fog",
       "artist": "문연주",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/27/973/15627973_20261215153053_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604322599"
@@ -81,7 +153,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604320388"
     },
     {
-      "title": "Why Happiness Is Scary",
+      "title": "Why We're Afraid of Happiness",
       "artist": "유시은(YOU Sieun)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/650/15617650_20261215113547_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604320403"
@@ -129,7 +201,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604321173"
     },
     {
-      "title": "Sol-Fa-Mi-Re-Do-Ti-La-Sol",
+      "title": "Sol Fa Mi Re Do Ti La Sol",
       "artist": "김건모",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/66/764/15566764_20261214141229_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604299278"
@@ -207,7 +279,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604299792"
     },
     {
-      "title": "Because I love you even though I hate you.",
+      "title": "Because I love you even if I hate you.",
       "artist": "정소연 (Jung Soyeon)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/66/619/15566619_20261214140931_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604299264"
@@ -229,78 +301,6 @@
       "artist": "박서로",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/73/192/15573192_20261214164126_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604301870"
-    },
-    {
-      "title": "Even in a dream",
-      "artist": "주예인",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/66/455/15566455_20261214140641_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604299227"
-    },
-    {
-      "title": "Twilight",
-      "artist": "김솔 (Kim Sol)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/62/890/15562890_20261214122102_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604298774"
-    },
-    {
-      "title": "I can hear your voice.",
-      "artist": "원필 (DAY6)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/212/15393212_20261211120929_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604275153"
-    },
-    {
-      "title": "Snowball",
-      "artist": "엔플라잉 (N.Flying)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/698/15393698_20261211131100_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604275781"
-    },
-    {
-      "title": "i can't trust anyone but i love you",
-      "artist": "듀 (DEW)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/59/899/15559899_20261214102334_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604298150"
-    },
-    {
-      "title": "2026",
-      "artist": "올드 잉글리쉬 쉽독",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/66/688/15566688_20261214141101_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604299272"
-    },
-    {
-      "title": "When you close your eyes,",
-      "artist": "남예지",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/213/15393213_20261211120930_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604275155"
-    },
-    {
-      "title": "Brim",
-      "artist": "박지우",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/67/824/15567824_20261214143651_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604299543"
-    },
-    {
-      "title": "ON AND ON",
-      "artist": "제리온",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/60/699/15560699_20261214104141_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604298202"
-    },
-    {
-      "title": "May your seasons be warm in every season.",
-      "artist": "이정권",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/67/447/15567447_20261214142831_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604299511"
-    },
-    {
-      "title": "A quiet night when I think of you",
-      "artist": "숙희",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/66/622/15566622_20261214140932_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604299266"
-    },
-    {
-      "title": "NOISE",
-      "artist": "김지웅 (ZEROBASEONE)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/60/477/15560477_20261214103615_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604298180"
     }
   ]
 }
