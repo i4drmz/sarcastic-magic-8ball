@@ -1,5 +1,306 @@
 {
-  "generatedAt": "2026-12-15T14:13:31.212Z",
-  "count": 0,
-  "songs": []
+  "generatedAt": "2026-12-16T08:44:23.345Z",
+  "count": 50,
+  "songs": [
+    {
+      "title": "Door to the Heart",
+      "artist": "김종국",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/746/15617746_20261215114631_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320526"
+    },
+    {
+      "title": "Kids These Days Are Rude (feat. Taekwon Lee)",
+      "artist": "015B",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/16/110/15616110_20261215104106_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604319215"
+    },
+    {
+      "title": "Yeosu Port in the Fog",
+      "artist": "문연주",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/27/973/15627973_20261215153053_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604322599"
+    },
+    {
+      "title": "Nightday",
+      "artist": "한채민",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/28/092/15628092_20261215153246_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604322626"
+    },
+    {
+      "title": "Merry Trotmas",
+      "artist": "주현미",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/68/917/15568917_20261214145932_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299913"
+    },
+    {
+      "title": "It's okay to be happy.",
+      "artist": "권진원",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/21/220/15621220_20261215133744_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604321042"
+    },
+    {
+      "title": "Snowman",
+      "artist": "정동원 (JD1)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/73/326/15573326_20261214164421_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604301882"
+    },
+    {
+      "title": "ft. HANNAH",
+      "artist": "YUNB",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/21/409/15621409_20261215134034_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604321045"
+    },
+    {
+      "title": "The remaining days will be happy.",
+      "artist": "문원 (MoonOne)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/24/201/15624201_20261215142730_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604321667"
+    },
+    {
+      "title": "Sleeping in",
+      "artist": "Sondia",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/642/15617642_20261215113534_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320394"
+    },
+    {
+      "title": "Don't call it love.",
+      "artist": "위즈(WIZ)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/497/15617497_20261215112751_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320283"
+    },
+    {
+      "title": "Victim Syndrome",
+      "artist": "도비비(Dovlvl)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/788/15617788_20261215115000_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320542"
+    },
+    {
+      "title": "Owol-ae",
+      "artist": "구윤회",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/624/15617624_20261215113458_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320388"
+    },
+    {
+      "title": "Why Happiness Is Scary",
+      "artist": "유시은(YOU Sieun)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/650/15617650_20261215113547_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320403"
+    },
+    {
+      "title": "To Call It Love (Prod. by Geun-tae Park)",
+      "artist": "밤결",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/15/698/15615698_20261215103108_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604318939"
+    },
+    {
+      "title": "Numb face",
+      "artist": "heyden",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/69/015/15569015_20261214150222_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604300020"
+    },
+    {
+      "title": "Oh, dear.",
+      "artist": "솔지",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/67/774/15567774_20261214143556_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299536"
+    },
+    {
+      "title": "When I hold you tightly in my arms,",
+      "artist": "프로젝트 석촌호수",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/74/902/15574902_20261214173638_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604302771"
+    },
+    {
+      "title": "Illusion",
+      "artist": "Vahn",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/316/15618316_20261215122437_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320714"
+    },
+    {
+      "title": "Christmas Plan B",
+      "artist": "음유시인(吟遊詩人)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/406/15618406_20261215122925_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320762"
+    },
+    {
+      "title": "Mr.Nutcracker",
+      "artist": "나빌레라 (NAVILLERA)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/21/933/15621933_20261215134930_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604321173"
+    },
+    {
+      "title": "Sol-Fa-Mi-Re-Do-Ti-La-Sol",
+      "artist": "김건모",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/66/764/15566764_20261214141229_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299278"
+    },
+    {
+      "title": "A Beautiful Farewell",
+      "artist": "slowly(슬로울리)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/73/396/15573396_20261214164541_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604301890"
+    },
+    {
+      "title": "White Winter",
+      "artist": "HEART OF WOMAN (하트오브우먼)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/74/468/15574468_20261214171016_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604301977"
+    },
+    {
+      "title": "Doctor",
+      "artist": "ILHOON",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/154/00/383/15400383_20261211162549_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604278169"
+    },
+    {
+      "title": "TAYLOR SWYFT",
+      "artist": "YF",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/73/496/15573496_20261214164746_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604301930"
+    },
+    {
+      "title": "Spark",
+      "artist": "EKATOR",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/60/875/15560875_20261214104541_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604298234"
+    },
+    {
+      "title": "Winter in Seongsu-dong",
+      "artist": "이준호",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/154/03/263/15403263_20261211175430_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604280872"
+    },
+    {
+      "title": "TO MY STAR",
+      "artist": "스코시즘",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/60/657/15560657_20261214104049_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604298198"
+    },
+    {
+      "title": "Mini Fish-Shaped Pastry",
+      "artist": "이짜나 (ZZANA)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/224/15393224_20261211121105_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604275199"
+    },
+    {
+      "title": "Love Pop",
+      "artist": "제이시즌",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/67/688/15567688_20261214143356_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299532"
+    },
+    {
+      "title": "Love Revolution (feat. Chae Yi-seo)",
+      "artist": "진우성",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/68/461/15568461_20261214144959_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299804"
+    },
+    {
+      "title": "Incomplete",
+      "artist": "꿈의음",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/62/901/15562901_20261214122121_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604298775"
+    },
+    {
+      "title": "feat. SoldOut",
+      "artist": "ruletheworldboi",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/68/449/15568449_20261214144941_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299792"
+    },
+    {
+      "title": "Because I love you even though I hate you.",
+      "artist": "정소연 (Jung Soyeon)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/66/619/15566619_20261214140931_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299264"
+    },
+    {
+      "title": "Feat. Nosun",
+      "artist": "키츠요지 (kitsyojii)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/66/461/15566461_20261214140648_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299237"
+    },
+    {
+      "title": "Seong-ho Kim's Recollections",
+      "artist": "임바다",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/73/099/15573099_20261214163925_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604301822"
+    },
+    {
+      "title": "ECHOES",
+      "artist": "박서로",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/73/192/15573192_20261214164126_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604301870"
+    },
+    {
+      "title": "Even in a dream",
+      "artist": "주예인",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/66/455/15566455_20261214140641_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299227"
+    },
+    {
+      "title": "Twilight",
+      "artist": "김솔 (Kim Sol)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/62/890/15562890_20261214122102_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604298774"
+    },
+    {
+      "title": "I can hear your voice.",
+      "artist": "원필 (DAY6)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/212/15393212_20261211120929_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604275153"
+    },
+    {
+      "title": "Snowball",
+      "artist": "엔플라잉 (N.Flying)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/698/15393698_20261211131100_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604275781"
+    },
+    {
+      "title": "i can't trust anyone but i love you",
+      "artist": "듀 (DEW)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/59/899/15559899_20261214102334_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604298150"
+    },
+    {
+      "title": "2026",
+      "artist": "올드 잉글리쉬 쉽독",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/66/688/15566688_20261214141101_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299272"
+    },
+    {
+      "title": "When you close your eyes,",
+      "artist": "남예지",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/213/15393213_20261211120930_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604275155"
+    },
+    {
+      "title": "Brim",
+      "artist": "박지우",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/67/824/15567824_20261214143651_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299543"
+    },
+    {
+      "title": "ON AND ON",
+      "artist": "제리온",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/60/699/15560699_20261214104141_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604298202"
+    },
+    {
+      "title": "May your seasons be warm in every season.",
+      "artist": "이정권",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/67/447/15567447_20261214142831_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299511"
+    },
+    {
+      "title": "A quiet night when I think of you",
+      "artist": "숙희",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/66/622/15566622_20261214140932_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299266"
+    },
+    {
+      "title": "NOISE",
+      "artist": "김지웅 (ZEROBASEONE)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/60/477/15560477_20261214103615_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604298180"
+    }
+  ]
 }
