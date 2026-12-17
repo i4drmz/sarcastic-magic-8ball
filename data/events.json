@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T12:04:04.237Z",
-  "lastUpdated": "2026-12-17T12:04:04.237Z",
+  "generatedAt": "2026-12-17T21:37:09.906Z",
+  "lastUpdated": "2026-12-17T21:37:09.906Z",
   "sourceSummary": [
     "soompi",
     "soompi-music",
@@ -25,7 +25,27 @@
       "sourceUrl": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
       "ticketUrl": null,
       "source": "rss:soompi",
-      "lastUpdated": "2026-12-17T12:04:04.237Z"
+      "lastUpdated": "2026-12-17T21:37:09.906Z"
+    },
+    {
+      "id": "evt-ffba6fe40a433b79",
+      "type": "Concert",
+      "title": "Solo Tour “TY TRACK II - PA:JANG”",
+      "artist": "NCT",
+      "group": "NCT",
+      "date": "2026-12-17",
+      "time": null,
+      "venue": "TBA",
+      "city": "Seoul",
+      "country": "KR",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "shortDescription": "NCT SOLO TOUR COMING UP",
+      "sourceUrl": "https://www.allkpop.com/article/2026/12/ncts-taeyong-announces-nine-show-2027-asia-solo-tour-ty-track-ii-pajang",
+      "ticketUrl": null,
+      "source": "rss:allkpop",
+      "lastUpdated": "2026-12-17T21:37:09.906Z"
     },
     {
       "id": "evt-541b5f72997e6d30",
@@ -45,7 +65,7 @@
       "sourceUrl": "https://www.allkpop.com/article/2026/12/i-dles-miyeon-to-hold-her-first-ever-solo-fan-concert-on-her-birthday",
       "ticketUrl": null,
       "source": "rss:allkpop",
-      "lastUpdated": "2026-12-17T12:04:04.237Z"
+      "lastUpdated": "2026-12-17T21:37:09.906Z"
     },
     {
       "id": "evt-7dcf52a69cdfd632",
@@ -65,7 +85,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-17T12:04:04.237Z"
+      "lastUpdated": "2026-12-17T21:37:09.906Z"
     },
     {
       "id": "evt-1f3ff6537541dac3",
@@ -85,7 +105,7 @@
       "sourceUrl": "https://www.soompi.com/article/1897034wpp/kickflip-announces-stops-for-first-tour-kick-off-the-wall",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-17T12:04:04.237Z"
+      "lastUpdated": "2026-12-17T21:37:09.906Z"
     },
     {
       "id": "evt-e5ee38b1aa22da46",
@@ -105,7 +125,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896821wpp/infinites-kim-sungkyu-announces-dates-and-cities-for-lv5-legacy-of-vows-tour",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-17T12:04:04.237Z"
+      "lastUpdated": "2026-12-17T21:37:09.906Z"
     },
     {
       "id": "evt-927ac4641d992059",
@@ -125,7 +145,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-17T12:04:04.237Z"
+      "lastUpdated": "2026-12-17T21:37:09.906Z"
     },
     {
       "id": "evt-6280aaf01b87b408",
@@ -145,7 +165,7 @@
       "sourceUrl": "https://www.soompi.com/article/1893335wpp/zerobaseone-announces-stops-for-2027-world-tour-into-the-v",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-17T12:04:04.237Z"
+      "lastUpdated": "2026-12-17T21:37:09.906Z"
     }
   ]
 }
