@@ -1,5 +1,306 @@
 {
-  "generatedAt": "2026-12-17T06:14:35.829Z",
-  "count": 0,
-  "songs": []
+  "generatedAt": "2026-12-17T13:32:54.519Z",
+  "count": 50,
+  "songs": [
+    {
+      "title": "feat. Tabber, Rad Museum",
+      "artist": "DEAN",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/983/15677983_20261216121246_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604337549"
+    },
+    {
+      "title": "Irreplaceable",
+      "artist": "Stray Kids (스트레이 키즈)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/75/595/15675595_20261216103643_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604335419"
+    },
+    {
+      "title": "Break The Silence",
+      "artist": "김성규",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/93/137/15693137_20261216174122_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604341455"
+    },
+    {
+      "title": "I think it's love.",
+      "artist": "육성재",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/104/15618104_20261215121221_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320651"
+    },
+    {
+      "title": "To me, who can't fall asleep",
+      "artist": "진민호",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/88/836/15688836_20261216160441_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604339291"
+    },
+    {
+      "title": "Happy Christmas",
+      "artist": "민영 (BBGIRLS)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/99/239/15399239_20261211155719_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604277580"
+    },
+    {
+      "title": "Goguma Remix",
+      "artist": "WE GO-6",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/92/073/15692073_20261216170430_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604340481"
+    },
+    {
+      "title": "It'll Be Alright (feat. Mad Clown, Dindin)",
+      "artist": "제이켠 (J'Kyun)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/073/15618073_20261215121044_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320642"
+    },
+    {
+      "title": "Re: Tim",
+      "artist": "팀(Tim)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/90/725/15690725_20261216163941_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604339748"
+    },
+    {
+      "title": "Wet Regret",
+      "artist": "겸 (GYE0M)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/730/15677730_20261216115018_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604336637"
+    },
+    {
+      "title": "Boiler",
+      "artist": "DOC",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/387/15683387_20261216142657_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604338783"
+    },
+    {
+      "title": "Direction",
+      "artist": "오왠 (O.WHEN)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/145/65/221/14565221_20261216120553_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604336081"
+    },
+    {
+      "title": "feat. HWARANG",
+      "artist": "104 (백사)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/84/522/15684522_20261216144706_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604338927"
+    },
+    {
+      "title": "white",
+      "artist": "0WAVE",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/31/243/15631243_20261215162919_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604323175"
+    },
+    {
+      "title": "What it means to become an adult",
+      "artist": "조선힙합_official",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/90/036/15690036_20261216162627_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604339539"
+    },
+    {
+      "title": "Bluff",
+      "artist": "COII",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/15/980/15615980_20261215103743_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604319183"
+    },
+    {
+      "title": "Night for Hope",
+      "artist": "VERIVERY",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/22/536/15622536_20261215135942_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604321229"
+    },
+    {
+      "title": "I want to hold you.",
+      "artist": "안솔희",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/88/702/15688702_20261216160224_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604339285"
+    },
+    {
+      "title": "don't",
+      "artist": "청바지 (Youth is Now)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/88/680/15688680_20261216160152_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604339270"
+    },
+    {
+      "title": "Still Me",
+      "artist": "양요섭",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/495/15237495_20261203161535_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604179138"
+    },
+    {
+      "title": "Feat. MilliMax, Skinny Brown",
+      "artist": "KOREANGROOVE",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/899/15617899_20261215120152_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320618"
+    },
+    {
+      "title": "You!",
+      "artist": "이야",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/84/290/15684290_20261216144304_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604338926"
+    },
+    {
+      "title": "with. JL Sounds",
+      "artist": "노민재",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/22/122/15622122_20261215135249_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604321226"
+    },
+    {
+      "title": "Feat. ASH ISLAND",
+      "artist": "BE'O (비오)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/28/234/15628234_20261215153525_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604322643"
+    },
+    {
+      "title": "BLUE HOUR",
+      "artist": "김뮤지엄 (KIMMUSEUM)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/949/15677949_20261216120952_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604337414"
+    },
+    {
+      "title": "Even in my dreams",
+      "artist": "안재우",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/032/15618032_20261215120744_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320635"
+    },
+    {
+      "title": "6mg (feat. Yang Hong-won)",
+      "artist": "JIN (하진수)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/76/848/15676848_20261216110120_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604335512"
+    },
+    {
+      "title": "Love Story",
+      "artist": "존 노",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/036/15618036_20261215120834_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320636"
+    },
+    {
+      "title": "A Very Merry Christmas",
+      "artist": "이츠허밍",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/042/15618042_20261215120845_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320637"
+    },
+    {
+      "title": "Will you tell me?",
+      "artist": "비하트 (B.HEART)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/973/15677973_20261216121123_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604337480"
+    },
+    {
+      "title": "with chan",
+      "artist": "죠지",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/705/15617705_20261215114217_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320517"
+    },
+    {
+      "title": "I live in Ho Chi Minh City.",
+      "artist": "DJ Hanmin",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/33/226/15633226_20261215172036_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604324887"
+    },
+    {
+      "title": "To my yesterday self",
+      "artist": "노블레스",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/23/789/15623789_20261215142047_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604321571"
+    },
+    {
+      "title": "When winter finally comes, I think of you.",
+      "artist": "우이경 (Woo Yi Kyung)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/514/15677514_20261216113233_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604336146"
+    },
+    {
+      "title": "All My Seasons",
+      "artist": "0018",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/891/15677891_20261216120447_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604337181"
+    },
+    {
+      "title": "Feat. livininyourdream",
+      "artist": "한설",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/74/195/15674195_20261216100901_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604335330"
+    },
+    {
+      "title": "Bitter Winter",
+      "artist": "엠비오(AmbiO)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/066/15618066_20261215121011_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320640"
+    },
+    {
+      "title": "white night",
+      "artist": "다인 (Dain)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/23/860/15623860_20261215142150_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604321600"
+    },
+    {
+      "title": "Lovesick",
+      "artist": "김연우",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/68/949/15568949_20261214150034_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604299959"
+    },
+    {
+      "title": "Snowflower",
+      "artist": "최충현 (화곡동 청개구리)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/28/167/15628167_20261215153410_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604322632"
+    },
+    {
+      "title": "Feat. HOON, TRADE L, Leellamarz",
+      "artist": "Gist",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/28/766/15628766_20261215154405_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604322750"
+    },
+    {
+      "title": "Just a little more",
+      "artist": "이병찬",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/26/094/15626094_20261215145938_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604322324"
+    },
+    {
+      "title": "Even if you can't speak,",
+      "artist": "ONE PACT (원팩트)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/15/821/15615821_20261215103428_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604319091"
+    },
+    {
+      "title": "Living in That Day (with Song Ha-ye)",
+      "artist": "양정승",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/661/15617661_20261215113643_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320432"
+    },
+    {
+      "title": "Passage Home",
+      "artist": "손예지",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/21/202/15621202_20261215133730_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604321036"
+    },
+    {
+      "title": "Feat. DaNTe'",
+      "artist": "Sad Diminish",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/74/924/15574924_20261214173753_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604302774"
+    },
+    {
+      "title": "Gospel Ver.",
+      "artist": "임현정",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/672/15617672_20261215113747_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320450"
+    },
+    {
+      "title": "LOOK AT ME",
+      "artist": "VANTHR",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/30/710/15630710_20261215161832_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604323016"
+    },
+    {
+      "title": "Door to the Heart",
+      "artist": "김종국",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/746/15617746_20261215114631_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604320526"
+    },
+    {
+      "title": "Kids These Days Are Rude (feat. Taekwon Lee)",
+      "artist": "015B",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/16/110/15616110_20261215104106_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604319215"
+    }
+  ]
 }
