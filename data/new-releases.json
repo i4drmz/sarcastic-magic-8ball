@@ -1,18 +1,102 @@
 {
-  "generatedAt": "2026-12-18T05:40:40.269Z",
+  "generatedAt": "2026-12-18T13:06:13.464Z",
   "count": 50,
   "songs": [
     {
-      "title": "Baby, can't you see? (feat. George)",
-      "artist": "Chan (찬)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/46/111/15746111_20261217144119_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604356772"
+      "title": "Photographer",
+      "artist": "주우재",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/50/515/15750515_20261217160835_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604359964"
+    },
+    {
+      "title": "It's just love.",
+      "artist": "이소라",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/297/15683297_20261216142506_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604338779"
+    },
+    {
+      "title": "If we",
+      "artist": "OSUN (권오선)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/92/972/15392972_20261211113221_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604275085"
+    },
+    {
+      "title": "The life of a celebrity",
+      "artist": "Omega Sapien",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/546/15683546_20261216143003_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604338825"
+    },
+    {
+      "title": "Stranger",
+      "artist": "Gwyn Dorado",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/33/915/15633915_20261215180939_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604326119"
+    },
+    {
+      "title": "Very Good",
+      "artist": "H//PE Princess (하입프린세스)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/82/021/15682021_20261216140244_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604338608"
+    },
+    {
+      "title": "Feat. Danny Chung",
+      "artist": "GooseBumps",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/50/413/15750413_20261217160701_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604359958"
+    },
+    {
+      "title": "alone",
+      "artist": "R3D",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/39/538/15739538_20261217105126_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604353460"
     },
     {
       "title": "Crater in My Heart",
       "artist": "WAYF BOYS",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/53/965/15753965_20261217173443_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604361596"
+    },
+    {
+      "title": "Hazy Love",
+      "artist": "니브 (NIve)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/758/15677758_20261216115436_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604336753"
+    },
+    {
+      "title": "GAMERS (Feat. Papuri, Iomong, Neo, Bae Joo-han, Haebom, Joodoongi, Kongshi, Kwon Root, Wangkeulsejong)",
+      "artist": "정혜일 (Hale In Ocean)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/47/407/15747407_20261217150751_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604358106"
+    },
+    {
+      "title": "A night waiting for you",
+      "artist": "연시아",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/46/541/15746541_20261217145012_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604357297"
+    },
+    {
+      "title": "Honey",
+      "artist": "DOKO (도코)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/33/895/15633895_20261215180834_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604326105"
+    },
+    {
+      "title": "At the End",
+      "artist": "이한올 (Hanol)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/978/15677978_20261216121142_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604337493"
+    },
+    {
+      "title": "Love, Don't Love",
+      "artist": "진엘 (브라더스)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/33/891/15633891_20261215180829_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604326100"
+    },
+    {
+      "title": "Baby, can't you see? (feat. George)",
+      "artist": "Chan (찬)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/46/111/15746111_20261217144119_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604356772"
     },
     {
       "title": "Like the stars in my heart",
@@ -87,13 +171,13 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604338929"
     },
     {
-      "title": "Like snow accumulated in the middle of summer, our relationship has also melted away.",
+      "title": "Like snow accumulated in midsummer, our relationship has also melted away.",
       "artist": "BEGRITZ(비그릿츠)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/40/508/15740508_20261217112247_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604353799"
     },
     {
-      "title": "Will tomorrow be a little different?",
+      "title": "Will things be a little different tomorrow?",
       "artist": "이태후",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/39/573/15739573_20261217105221_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604353485"
@@ -165,7 +249,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604339748"
     },
     {
-      "title": "Wet Regret",
+      "title": "Wet regret",
       "artist": "겸 (GYE0M)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/730/15677730_20261216115018_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604336637"
@@ -217,90 +301,6 @@
       "artist": "안솔희",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/88/702/15688702_20261216160224_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604339285"
-    },
-    {
-      "title": "don't",
-      "artist": "청바지 (Youth is Now)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/88/680/15688680_20261216160152_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604339270"
-    },
-    {
-      "title": "Still Me",
-      "artist": "양요섭",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/495/15237495_20261203161535_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604179138"
-    },
-    {
-      "title": "Feat. MilliMax, Skinny Brown",
-      "artist": "KOREANGROOVE",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/899/15617899_20261215120152_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604320618"
-    },
-    {
-      "title": "You!",
-      "artist": "이야",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/84/290/15684290_20261216144304_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604338926"
-    },
-    {
-      "title": "with. JL Sounds",
-      "artist": "노민재",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/22/122/15622122_20261215135249_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604321226"
-    },
-    {
-      "title": "Feat. ASH ISLAND",
-      "artist": "BE'O (비오)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/28/234/15628234_20261215153525_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604322643"
-    },
-    {
-      "title": "BLUE HOUR",
-      "artist": "김뮤지엄 (KIMMUSEUM)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/949/15677949_20261216120952_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604337414"
-    },
-    {
-      "title": "Even in my dreams",
-      "artist": "안재우",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/032/15618032_20261215120744_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604320635"
-    },
-    {
-      "title": "6mg (feat. Yang Hong-won)",
-      "artist": "JIN (하진수)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/76/848/15676848_20261216110120_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604335512"
-    },
-    {
-      "title": "Love Story",
-      "artist": "존 노",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/036/15618036_20261215120834_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604320636"
-    },
-    {
-      "title": "A Very Merry Christmas",
-      "artist": "이츠허밍",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/042/15618042_20261215120845_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604320637"
-    },
-    {
-      "title": "Will you tell me?",
-      "artist": "비하트 (B.HEART)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/973/15677973_20261216121123_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604337480"
-    },
-    {
-      "title": "with chan",
-      "artist": "죠지",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/705/15617705_20261215114217_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604320517"
-    },
-    {
-      "title": "I live in Ho Chi Minh City.",
-      "artist": "DJ Hanmin",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/33/226/15633226_20261215172036_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604324887"
     }
   ]
 }
