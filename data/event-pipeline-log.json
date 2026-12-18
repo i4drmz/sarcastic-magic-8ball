@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-18T17:05:18.299Z",
+  "ranAt": "2026-12-18T21:25:46.530Z",
   "success": false,
-  "apiRequests": 18,
+  "apiRequests": 17,
   "providersRegistered": [
     "rss"
   ],
@@ -36,11 +36,11 @@
       "ok": true,
       "httpStatus": 200,
       "items": 60,
-      "eventRelated": 6,
-      "extracted": 5,
-      "discarded": 54,
+      "eventRelated": 5,
+      "extracted": 4,
+      "discarded": 55,
       "discardReasons": {
-        "no_event_signal": 32,
+        "no_event_signal": 33,
         "not_event_announcement": 22
       }
     },
@@ -55,8 +55,8 @@
       "extracted": 0,
       "discarded": 40,
       "discardReasons": {
-        "no_event_signal": 35,
-        "not_event_announcement": 5
+        "no_event_signal": 36,
+        "not_event_announcement": 4
       }
     },
     {
@@ -98,8 +98,7 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 9,
-        "not_event_announcement": 1
+        "no_event_signal": 10
       }
     },
     {
@@ -188,21 +187,21 @@
       }
     }
   ],
-  "rawEvents": 6,
-  "afterDedupe": 6,
-  "afterUpcomingFilter": 6,
+  "rawEvents": 5,
+  "afterDedupe": 5,
+  "afterUpcomingFilter": 5,
   "totalItems": 240,
-  "totalEventRelated": 8,
-  "totalExtracted": 6,
-  "totalDiscarded": 233,
-  "extractionAccuracyPct": 75,
-  "previousCount": 7,
-  "writtenCount": 6,
+  "totalEventRelated": 7,
+  "totalExtracted": 5,
+  "totalDiscarded": 234,
+  "extractionAccuracyPct": 71.4,
+  "previousCount": 6,
+  "writtenCount": 5,
   "changed": true,
   "published": false,
   "notes": [
     "rss:soompi: items=60 related=1 extracted=1 discarded=59",
-    "rss:soompi-music: items=60 related=6 extracted=5 discarded=54",
+    "rss:soompi-music: items=60 related=5 extracted=4 discarded=55",
     "rss:allkpop: items=40 related=0 extracted=0 discarded=40",
     "rss:koreaboo: items=10 related=0 extracted=0 discarded=10",
     "rss:billboard: items=10 related=0 extracted=0 discarded=10",
@@ -213,6 +212,6 @@
     "rss:rollingstone-music: items=10 related=1 extracted=0 discarded=10",
     "rss:hellokpop: not RSS/Atom",
     "rss:biaslist: items=10 related=0 extracted=0 discarded=10",
-    "rss:images resolved from articles=6/6"
+    "rss:images resolved from articles=5/5"
   ]
 }
