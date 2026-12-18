@@ -1,18 +1,60 @@
 {
-  "generatedAt": "2026-12-17T22:18:49.725Z",
+  "generatedAt": "2026-12-18T05:40:40.269Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Baby, can't you see? (feat. George)",
+      "artist": "Chan (찬)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/46/111/15746111_20261217144119_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604356772"
+    },
+    {
+      "title": "Crater in My Heart",
+      "artist": "WAYF BOYS",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/53/965/15753965_20261217173443_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604361596"
+    },
+    {
+      "title": "Like the stars in my heart",
+      "artist": "이원빈",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/49/544/15749544_20261217155032_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604359667"
+    },
+    {
+      "title": "Ode to Love + Arirang",
+      "artist": "바다 (BADA)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/51/111/15751111_20261217161940_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604360139"
+    },
+    {
+      "title": "Nonstop",
+      "artist": "SEUNGHOO (승후)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/286/15677286_20261216111935_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604335751"
+    },
+    {
+      "title": "CANDY BODY",
+      "artist": "해리준 (DKB)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/33/883/15633883_20261215180727_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604326074"
+    },
+    {
+      "title": "Pop",
+      "artist": "아일릿(ILLIT)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/44/158/15744158_20261217133901_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604354680"
+    },
+    {
+      "title": "Ai",
+      "artist": "큐영",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/33/828/15633828_20261215180403_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604326011"
+    },
     {
       "title": "feat. Tabber, Rad Museum",
       "artist": "DEAN",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/983/15677983_20261216121246_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604337549"
-    },
-    {
-      "title": "Irreplaceable",
-      "artist": "Stray Kids (스트레이 키즈)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/75/595/15675595_20261216103643_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604335419"
     },
     {
       "title": "Break The Silence",
@@ -21,10 +63,70 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604341455"
     },
     {
+      "title": "After time stops",
+      "artist": "웨더보트",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/40/701/15740701_20261217113430_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604353925"
+    },
+    {
+      "title": "Following the clouds under the starlight",
+      "artist": "김창열",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/93/347/15693347_20261216175850_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604341782"
+    },
+    {
       "title": "I think it's love.",
       "artist": "육성재",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/104/15618104_20261215121221_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604320651"
+    },
+    {
+      "title": "Bz 2",
+      "artist": "dsel",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/84/666/15684666_20261216144934_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604338929"
+    },
+    {
+      "title": "Like snow accumulated in the middle of summer, our relationship has also melted away.",
+      "artist": "BEGRITZ(비그릿츠)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/40/508/15740508_20261217112247_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604353799"
+    },
+    {
+      "title": "Will tomorrow be a little different?",
+      "artist": "이태후",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/39/573/15739573_20261217105221_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604353485"
+    },
+    {
+      "title": "Playlist Pt.2 (Feat. Jamez)",
+      "artist": "Yyul (율)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/78/034/15678034_20261216121707_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604337723"
+    },
+    {
+      "title": "I want to express my feelings.",
+      "artist": "모닝커피 (Morning Coffee)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/256/15677256_20261216111704_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604335708"
+    },
+    {
+      "title": "It's just ancient history.",
+      "artist": "이하린",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/88/999/15688999_20261216160729_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604339307"
+    },
+    {
+      "title": "Headspin",
+      "artist": "Garzón Robie (가르종 로비에)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/797/15677797_20261216115841_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604336870"
+    },
+    {
+      "title": "A Little Snow, A Little Glow",
+      "artist": "정재하",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/40/518/15740518_20261217112344_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604353836"
     },
     {
       "title": "For me, who can't fall asleep",
@@ -45,6 +147,12 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604340481"
     },
     {
+      "title": "Irreplaceable",
+      "artist": "Stray Kids (스트레이 키즈)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/75/595/15675595_20261216103643_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604335419"
+    },
+    {
       "title": "It'll Be Alright (feat. Mad Clown, Dindin)",
       "artist": "제이켠 (J'Kyun)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/073/15618073_20261215121044_500.jpg",
@@ -57,7 +165,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604339748"
     },
     {
-      "title": "Wet regret",
+      "title": "Wet Regret",
       "artist": "겸 (GYE0M)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/730/15677730_20261216115018_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604336637"
@@ -193,114 +301,6 @@
       "artist": "DJ Hanmin",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/33/226/15633226_20261215172036_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604324887"
-    },
-    {
-      "title": "To my yesterday self",
-      "artist": "노블레스",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/23/789/15623789_20261215142047_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604321571"
-    },
-    {
-      "title": "When winter finally comes, I think of you.",
-      "artist": "우이경 (Woo Yi Kyung)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/514/15677514_20261216113233_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604336146"
-    },
-    {
-      "title": "All My Seasons",
-      "artist": "0018",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/891/15677891_20261216120447_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604337181"
-    },
-    {
-      "title": "Feat. livininyourdream",
-      "artist": "한설",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/74/195/15674195_20261216100901_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604335330"
-    },
-    {
-      "title": "Bitter Winter",
-      "artist": "엠비오(AmbiO)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/066/15618066_20261215121011_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604320640"
-    },
-    {
-      "title": "white night",
-      "artist": "다인 (Dain)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/23/860/15623860_20261215142150_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604321600"
-    },
-    {
-      "title": "Lovesick",
-      "artist": "김연우",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/68/949/15568949_20261214150034_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604299959"
-    },
-    {
-      "title": "Snowflower",
-      "artist": "최충현 (화곡동 청개구리)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/28/167/15628167_20261215153410_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604322632"
-    },
-    {
-      "title": "Feat. HOON, TRADE L, Leellamarz",
-      "artist": "Gist",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/28/766/15628766_20261215154405_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604322750"
-    },
-    {
-      "title": "Just a little more",
-      "artist": "이병찬",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/26/094/15626094_20261215145938_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604322324"
-    },
-    {
-      "title": "Even if you can't speak,",
-      "artist": "ONE PACT (원팩트)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/15/821/15615821_20261215103428_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604319091"
-    },
-    {
-      "title": "Living in That Day (with Song Ha-ye)",
-      "artist": "양정승",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/661/15617661_20261215113643_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604320432"
-    },
-    {
-      "title": "Passage Home",
-      "artist": "손예지",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/21/202/15621202_20261215133730_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604321036"
-    },
-    {
-      "title": "Feat. DaNTe'",
-      "artist": "Sad Diminish",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/74/924/15574924_20261214173753_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604302774"
-    },
-    {
-      "title": "Gospel Ver.",
-      "artist": "임현정",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/672/15617672_20261215113747_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604320450"
-    },
-    {
-      "title": "LOOK AT ME",
-      "artist": "VANTHR",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/30/710/15630710_20261215161832_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604323016"
-    },
-    {
-      "title": "The Door to the Heart",
-      "artist": "김종국",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/17/746/15617746_20261215114631_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604320526"
-    },
-    {
-      "title": "Kids These Days Are Rude (feat. Taekwon Lee)",
-      "artist": "015B",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/16/110/15616110_20261215104106_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604319215"
     }
   ]
 }
