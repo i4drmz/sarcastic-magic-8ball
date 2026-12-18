@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-18T03:10:16.752Z",
+  "ranAt": "2026-12-18T11:45:39.379Z",
   "success": false,
   "apiRequests": 19,
   "providersRegistered": [
@@ -25,8 +25,8 @@
       "extracted": 1,
       "discarded": 59,
       "discardReasons": {
-        "no_event_signal": 47,
-        "not_event_announcement": 12
+        "no_event_signal": 49,
+        "not_event_announcement": 10
       }
     },
     {
@@ -40,8 +40,8 @@
       "extracted": 5,
       "discarded": 54,
       "discardReasons": {
-        "not_event_announcement": 23,
-        "no_event_signal": 31
+        "no_event_signal": 31,
+        "not_event_announcement": 23
       }
     },
     {
@@ -51,27 +51,26 @@
       "ok": true,
       "httpStatus": 200,
       "items": 40,
-      "eventRelated": 1,
-      "extracted": 1,
-      "discarded": 39,
+      "eventRelated": 0,
+      "extracted": 0,
+      "discarded": 40,
       "discardReasons": {
-        "not_event_announcement": 8,
-        "no_event_signal": 31
+        "no_event_signal": 32,
+        "not_event_announcement": 8
       }
     },
     {
       "id": "koreaboo",
       "label": "Koreaboo",
       "url": "https://www.koreaboo.com/feed",
-      "ok": true,
-      "httpStatus": 200,
-      "items": 10,
+      "ok": false,
+      "httpStatus": 0,
+      "items": 0,
       "eventRelated": 0,
       "extracted": 0,
-      "discarded": 10,
-      "discardReasons": {
-        "no_event_signal": 10
-      }
+      "discarded": 0,
+      "discardReasons": {},
+      "error": "fetch failed"
     },
     {
       "id": "billboard",
@@ -84,8 +83,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 9,
-        "not_event_announcement": 1
+        "not_event_announcement": 1,
+        "no_event_signal": 9
       }
     },
     {
@@ -99,8 +98,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 9,
-        "not_event_announcement": 1
+        "not_event_announcement": 2,
+        "no_event_signal": 8
       }
     },
     {
@@ -114,8 +113,7 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 8,
-        "not_event_announcement": 2
+        "no_event_signal": 10
       }
     },
     {
@@ -129,8 +127,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "not_event_announcement": 1,
-        "no_event_signal": 9
+        "no_event_signal": 9,
+        "not_event_announcement": 1
       }
     },
     {
@@ -140,12 +138,11 @@
       "ok": true,
       "httpStatus": 200,
       "items": 10,
-      "eventRelated": 2,
+      "eventRelated": 0,
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 8,
-        "not_kpop": 2
+        "no_event_signal": 10
       }
     },
     {
@@ -170,12 +167,12 @@
       "ok": true,
       "httpStatus": 200,
       "items": 6,
-      "eventRelated": 0,
-      "extracted": 0,
-      "discarded": 6,
+      "eventRelated": 1,
+      "extracted": 1,
+      "discarded": 5,
       "discardReasons": {
-        "no_event_signal": 5,
-        "not_event_announcement": 1
+        "not_event_announcement": 2,
+        "no_event_signal": 3
       }
     },
     {
@@ -197,28 +194,29 @@
   "rawEvents": 7,
   "afterDedupe": 7,
   "afterUpcomingFilter": 7,
-  "totalItems": 246,
-  "totalEventRelated": 11,
+  "totalItems": 236,
+  "totalEventRelated": 9,
   "totalExtracted": 7,
-  "totalDiscarded": 238,
-  "extractionAccuracyPct": 63.6,
-  "previousCount": 8,
+  "totalDiscarded": 228,
+  "extractionAccuracyPct": 77.8,
+  "previousCount": 7,
   "writtenCount": 7,
   "changed": true,
   "published": false,
   "notes": [
     "rss:soompi: items=60 related=1 extracted=1 discarded=59",
     "rss:soompi-music: items=60 related=6 extracted=5 discarded=54",
-    "rss:allkpop: items=40 related=1 extracted=1 discarded=39",
-    "rss:koreaboo: items=10 related=0 extracted=0 discarded=10",
+    "rss:allkpop: items=40 related=0 extracted=0 discarded=40",
+    "rss:koreaboo: fetch failed",
+    "rss:koreaboo: items=0 related=0 extracted=0 discarded=0",
     "rss:billboard: items=10 related=0 extracted=0 discarded=10",
     "rss:billboard-music: items=10 related=0 extracted=0 discarded=10",
     "rss:nme: items=10 related=0 extracted=0 discarded=10",
     "rss:nme-music: items=10 related=0 extracted=0 discarded=10",
-    "rss:rollingstone: items=10 related=2 extracted=0 discarded=10",
+    "rss:rollingstone: items=10 related=0 extracted=0 discarded=10",
     "rss:rollingstone-music: items=10 related=1 extracted=0 discarded=10",
-    "rss:hellokpop: items=6 related=0 extracted=0 discarded=6",
+    "rss:hellokpop: items=6 related=1 extracted=1 discarded=5",
     "rss:biaslist: items=10 related=0 extracted=0 discarded=10",
-    "rss:images resolved from articles=6/7"
+    "rss:images resolved from articles=7/7"
   ]
 }
