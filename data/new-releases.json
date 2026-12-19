@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-12-19T05:30:24.850Z",
+  "generatedAt": "2026-12-19T12:36:07.139Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Look at me.",
+      "artist": "도훈",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/10/889/15810889_20261218161616_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604375374"
+    },
+    {
+      "title": "Gaze",
+      "artist": "장재인",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/11/340/15811340_20261218162442_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604375392"
+    },
+    {
+      "title": "What's up with you",
+      "artist": "n.SSign(엔싸인)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/44/500/15744500_20261217134531_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604354749"
+    },
+    {
+      "title": "I don't want happiness.",
+      "artist": "스트레이 (The Stray)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/439/15800439_20261218114630_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373384"
+    },
+    {
+      "title": "Bring your sorrows.",
+      "artist": "윤원",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/493/15800493_20261218115214_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373420"
+    },
+    {
+      "title": "Love... A heartfelt song of spring sung in winter",
+      "artist": "하루",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/060/15799060_20261218105426_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373152"
+    },
+    {
+      "title": "In December, we",
+      "artist": "MY:RAKL (미라클)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/462/15799462_20261218110224_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373190"
+    },
+    {
+      "title": "Christmas day all night long with you",
+      "artist": "하은",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/335/15677335_20261216112254_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604335810"
+    },
+    {
+      "title": "Stalker",
+      "artist": "전진혁",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/974/15677974_20261216121124_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604337483"
+    },
+    {
+      "title": "Julia's Travelogue",
+      "artist": "영센",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/47/147/15747147_20261217150309_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604357987"
+    },
+    {
+      "title": "SHWOO",
+      "artist": "P. Cassady (피캐시디)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/697/15799697_20261218110700_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373228"
+    },
     {
       "title": "The First Noel",
       "artist": "김오키",
@@ -15,7 +81,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604299863"
     },
     {
-      "title": "Love at Mallipo",
+      "title": "Love for Mangnip-o Beach",
       "artist": "김용빈",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/430/15800430_20261218114529_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373371"
@@ -33,7 +99,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604354712"
     },
     {
-      "title": "In my eyes, in my eyes",
+      "title": "In the snow, in my eyes",
       "artist": "서현준",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/486/15800486_20261218115108_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373417"
@@ -141,7 +207,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604336753"
     },
     {
-      "title": "GAMERS (Feat. Papuri, Iomong, Neo, Bae Joo-han, Haebom, Joodoong-i, Kongshi, Kwon Root, Wangkeul Sejong)",
+      "title": "GAMERS (Feat. Papuri, Iomong, Neo, Bae Joo-han, Haebom, Joodoong-i, Kkongs-i, Kwon Root, Wangkeul Sejong)",
       "artist": "정혜일 (Hale In Ocean)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/47/407/15747407_20261217150751_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604358106"
@@ -165,7 +231,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604337493"
     },
     {
-      "title": "I love you, I don't love you",
+      "title": "Love, Don't Love",
       "artist": "진엘 (브라더스)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/33/891/15633891_20261215180829_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604326100"
@@ -235,72 +301,6 @@
       "artist": "김창열",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/93/347/15693347_20261216175850_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604341782"
-    },
-    {
-      "title": "I think it's love.",
-      "artist": "육성재",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/18/104/15618104_20261215121221_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604320651"
-    },
-    {
-      "title": "Bz 2",
-      "artist": "dsel",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/84/666/15684666_20261216144934_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604338929"
-    },
-    {
-      "title": "Like snow accumulated in midsummer, our relationship has also melted away.",
-      "artist": "BEGRITZ(비그릿츠)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/40/508/15740508_20261217112247_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604353799"
-    },
-    {
-      "title": "Will things be a little different tomorrow?",
-      "artist": "이태후",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/39/573/15739573_20261217105221_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604353485"
-    },
-    {
-      "title": "Playlist Pt.2 (Feat. Jamez)",
-      "artist": "Yyul (율)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/78/034/15678034_20261216121707_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604337723"
-    },
-    {
-      "title": "I want to express my feelings.",
-      "artist": "모닝커피 (Morning Coffee)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/256/15677256_20261216111704_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604335708"
-    },
-    {
-      "title": "It's just ancient history.",
-      "artist": "이하린",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/88/999/15688999_20261216160729_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604339307"
-    },
-    {
-      "title": "Headspin",
-      "artist": "Garzón Robie (가르종 로비에)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/797/15677797_20261216115841_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604336870"
-    },
-    {
-      "title": "A Little Snow, A Little Glow",
-      "artist": "정재하",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/40/518/15740518_20261217112344_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604353836"
-    },
-    {
-      "title": "For me, who can't fall asleep",
-      "artist": "진민호",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/88/836/15688836_20261216160441_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604339291"
-    },
-    {
-      "title": "Happy Christmas",
-      "artist": "민영 (BBGIRLS)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/99/239/15399239_20261211155719_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604277580"
     }
   ]
 }
