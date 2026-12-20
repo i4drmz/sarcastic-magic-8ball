@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:42:16.061Z",
+  "generatedAt": "2026-12-20T21:48:44.956Z",
   "count": 50,
   "songs": [
     {
@@ -25,6 +25,12 @@
       "artist": "slowly(슬로울리)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/759/15683759_20261216143352_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604338875"
+    },
+    {
+      "title": "FANFARE!",
+      "artist": "스텔라이브",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/951/15799951_20261218111543_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373252"
     },
     {
       "title": "Don't get sick.",
@@ -141,13 +147,13 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604354749"
     },
     {
-      "title": "I don't wish for happiness.",
+      "title": "I don't want happiness.",
       "artist": "스트레이 (The Stray)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/439/15800439_20261218114630_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373384"
     },
     {
-      "title": "Bring your sorrows.",
+      "title": "Bring your sorrow.",
       "artist": "윤원",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/493/15800493_20261218115214_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373420"
@@ -225,7 +231,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604299863"
     },
     {
-      "title": "Love at Mallipo",
+      "title": "Love for Mangnip-o Beach",
       "artist": "김용빈",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/430/15800430_20261218114529_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373371"
@@ -295,12 +301,6 @@
       "artist": "Gwyn Dorado",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/33/915/15633915_20261215180939_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604326119"
-    },
-    {
-      "title": "Very Good",
-      "artist": "H//PE Princess (하입프린세스)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/82/021/15682021_20261216140244_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604338608"
     }
   ]
 }
