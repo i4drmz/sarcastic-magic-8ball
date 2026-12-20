@@ -1,7 +1,67 @@
 {
-  "generatedAt": "2026-12-20T05:24:08.259Z",
+  "generatedAt": "2026-12-20T12:42:16.061Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Green barley",
+      "artist": "장범준",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/06/224/15806224_20261218144930_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374376"
+    },
+    {
+      "title": "feat. ri",
+      "artist": "Paul Blanco",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/06/358/15806358_20261218145143_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374402"
+    },
+    {
+      "title": "Maybe",
+      "artist": "하동균",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/480/15800480_20261218115107_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373415"
+    },
+    {
+      "title": "Give me a hug.",
+      "artist": "slowly(슬로울리)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/759/15683759_20261216143352_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604338875"
+    },
+    {
+      "title": "Don't get sick.",
+      "artist": "이병찬",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/469/15800469_20261218115003_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373411"
+    },
+    {
+      "title": "Happy Together (Christmas)",
+      "artist": "순순희",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/44/671/15744671_20261217134849_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604354835"
+    },
+    {
+      "title": "On that day, I",
+      "artist": "박연",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/05/077/15805077_20261218142738_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374226"
+    },
+    {
+      "title": "Maisan",
+      "artist": "김다현",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/419/15799419_20261218110132_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373169"
+    },
+    {
+      "title": "Can't we love each other?",
+      "artist": "정이한 (더 넛츠)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/026/15799026_20261218105352_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373149"
+    },
+    {
+      "title": "Until my last breath",
+      "artist": "임윤성",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/06/749/15806749_20261218145853_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374416"
+    },
     {
       "title": "feat. PLZY",
       "artist": "수우 (soowoo)",
@@ -9,7 +69,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604373071"
     },
     {
-      "title": "Kkumui Nagwon",
+      "title": "Paradise of Dreams",
       "artist": "김혜림",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/706/15683706_20261216143300_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604338874"
@@ -21,31 +81,43 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604373398"
     },
     {
-      "title": "Jeo Jom Mot Bon Cheok Haejuseyo",
+      "title": "I'll come to see you.",
+      "artist": "김선형",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/51/164/15751164_20261217162044_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604360144"
+    },
+    {
+      "title": "SQE.",
+      "artist": "김아연",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/612/15799612_20261218110525_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373221"
+    },
+    {
+      "title": "Please pretend you didn't see me.",
       "artist": "송희란",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/44/624/15744624_20261217134800_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604354809"
     },
     {
-      "title": "Naeireun Urireul Moreunda",
+      "title": "Tomorrow doesn't know us.",
       "artist": "치아크",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/816/15799816_20261218111016_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373234"
     },
     {
-      "title": "Nunsaram",
+      "title": "Snowman",
       "artist": "Takey",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/488/15800488_20261218115210_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373418"
     },
     {
-      "title": "Nareul Dorabwa",
+      "title": "Look at me.",
       "artist": "도훈",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/10/889/15810889_20261218161616_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604375374"
     },
     {
-      "title": "Nunbit",
+      "title": "Gaze",
       "artist": "장재인",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/11/340/15811340_20261218162442_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604375392"
@@ -57,7 +129,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604354777"
     },
     {
-      "title": "Nun Ondago Jeonhwahan Geo Aniya",
+      "title": "I didn't call you to tell you it's snowing.",
       "artist": "김유빈",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/112/15799112_20261218105523_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373155"
@@ -69,37 +141,37 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604354749"
     },
     {
-      "title": "Haengbogeul Baraji Ana",
+      "title": "I don't wish for happiness.",
       "artist": "스트레이 (The Stray)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/439/15800439_20261218114630_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373384"
     },
     {
-      "title": "Geudaeui Seulpeumeul Gajyeowayo",
+      "title": "Bring your sorrows.",
       "artist": "윤원",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/493/15800493_20261218115214_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373420"
     },
     {
-      "title": "Nae Sarangeun Neoege Maeumkkeot Siganeul Nangbihaneun Geot (feat. Byeonhaeun)",
+      "title": "My love is wasting all my time on you (feat. Byeon Ha-eun)",
       "artist": "가호",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/89/000/15689000_20261216160729_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604339309"
     },
     {
-      "title": "Nunmureun Eopsseo",
+      "title": "There are no tears.",
       "artist": "이시안",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/95/783/15795783_20261218095526_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604372906"
     },
     {
-      "title": "Sarang... Gyeoure Bureuneun Aejeolhan Bomui Norae",
+      "title": "Love... A heartfelt song of spring sung in winter",
       "artist": "하루",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/060/15799060_20261218105426_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373152"
     },
     {
-      "title": "Maedeupdarui Urineun",
+      "title": "In December, we",
       "artist": "MY:RAKL (미라클)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/462/15799462_20261218110224_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373190"
@@ -111,7 +183,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604337086"
     },
     {
-      "title": "Yeppeun Saram",
+      "title": "A beautiful person",
       "artist": "아이브라운",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/522/15800522_20261218115647_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373466"
@@ -129,7 +201,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604337483"
     },
     {
-      "title": "Jullia Yeohaenggi",
+      "title": "Julia's Travelogue",
       "artist": "영센",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/47/147/15747147_20261217150309_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604357987"
@@ -141,7 +213,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604373228"
     },
     {
-      "title": "Peoseuteu Noel",
+      "title": "The First Noel",
       "artist": "김오키",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/752/15677752_20261216115332_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604336722"
@@ -153,7 +225,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604299863"
     },
     {
-      "title": "Mallipo Sarang",
+      "title": "Love at Mallipo",
       "artist": "김용빈",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/430/15800430_20261218114529_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373371"
@@ -165,37 +237,37 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604338786"
     },
     {
-      "title": "Jeonbu",
+      "title": "all, everything",
       "artist": "누니",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/44/434/15744434_20261217134401_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604354712"
     },
     {
-      "title": "Nun Soge Nae Nun Soge",
+      "title": "In the snow, in my eyes",
       "artist": "서현준",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/486/15800486_20261218115108_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373417"
     },
     {
-      "title": "Sajinsa",
+      "title": "Photographer",
       "artist": "주우재",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/50/515/15750515_20261217160835_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604359964"
     },
     {
-      "title": "Sarangnilppunnya",
+      "title": "It's just love.",
       "artist": "이소라",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/297/15683297_20261216142506_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604338779"
     },
     {
-      "title": "Kkotboda Deo Gwihan Neo",
+      "title": "You, who are more precious than flowers",
       "artist": "진진경 (真真敬)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/98/801/15798801_20261218104930_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373122"
     },
     {
-      "title": "Nae Maeumsok Geuneul Ane Seoseo",
+      "title": "Standing in the shadow of my heart",
       "artist": "재경",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/320/15677320_20261216112148_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604335784"
@@ -207,13 +279,13 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604339302"
     },
     {
-      "title": "Uriga Mannyak",
+      "title": "If we",
       "artist": "OSUN (권오선)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/92/972/15392972_20261211113221_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604275085"
     },
     {
-      "title": "Yeonnyeinui Sam",
+      "title": "The life of a celebrity",
       "artist": "Omega Sapien",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/546/15683546_20261216143003_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604338825"
@@ -229,78 +301,6 @@
       "artist": "H//PE Princess (하입프린세스)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/82/021/15682021_20261216140244_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604338608"
-    },
-    {
-      "title": "Feat. Danny Chung",
-      "artist": "GooseBumps",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/50/413/15750413_20261217160701_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604359958"
-    },
-    {
-      "title": "Haru Kkeute (Feat. Seoseo (seoseo), Xion) (Prod. Kwonyul (gwonnyul))",
-      "artist": "Dowhaji (도화지)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/37/687/15737687_20261217101205_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604352161"
-    },
-    {
-      "title": "Neoreul Gidarin Jari",
-      "artist": "T.S.R (Triple Seaming Rim)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/95/740/15795740_20261218095443_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604372900"
-    },
-    {
-      "title": "Feat. Bruno Champman",
-      "artist": "노아주다 (noahjooda)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/432/15683432_20261216142746_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604338785"
-    },
-    {
-      "title": "Gojeuneokan Eoneu Bam",
-      "artist": "구공공",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/39/118/15739118_20261217104323_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604353325"
-    },
-    {
-      "title": "alone",
-      "artist": "R3D",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/39/538/15739538_20261217105126_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604353460"
-    },
-    {
-      "title": "Crater in My Heart",
-      "artist": "WAYF BOYS",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/53/965/15753965_20261217173443_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604361596"
-    },
-    {
-      "title": "Hazy Love",
-      "artist": "니브 (NIve)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/758/15677758_20261216115436_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604336753"
-    },
-    {
-      "title": "GAMERS (Feat. Pappuri, Iomong, Neo, Baejuhan, Haebom, Judungi, Kkongsi, Gwolluteu, Wangkeulsejong)",
-      "artist": "정혜일 (Hale In Ocean)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/47/407/15747407_20261217150751_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604358106"
-    },
-    {
-      "title": "Neoreul Gidarineun Bam",
-      "artist": "연시아",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/46/541/15746541_20261217145012_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604357297"
-    },
-    {
-      "title": "Honey",
-      "artist": "DOKO (도코)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/33/895/15633895_20261215180834_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604326105"
-    },
-    {
-      "title": "At the End",
-      "artist": "이한올 (Hanol)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/978/15677978_20261216121142_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604337493"
     }
   ]
 }
