@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-20T21:48:44.956Z",
+  "generatedAt": "2026-12-21T05:57:44.487Z",
   "count": 50,
   "songs": [
+    {
+      "title": "DANG",
+      "artist": "현진 (Stray Kids)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/567/15799567_20261218110433_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373214"
+    },
+    {
+      "title": "FANFARE!",
+      "artist": "스텔라이브",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/951/15799951_20261218111543_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373252"
+    },
+    {
+      "title": "Meteor shower",
+      "artist": "NUGU AJ",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/06/973/15806973_20261218150251_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374430"
+    },
+    {
+      "title": "Red Socks Are Missing",
+      "artist": "김수아(SuaKim)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/510/15800510_20261218115521_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373443"
+    },
+    {
+      "title": "Merry Christmas To You",
+      "artist": "김규종",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/40/372/15740372_20261217111439_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604353701"
+    },
+    {
+      "title": "it's on me, it's on you",
+      "artist": "OuiOui (위위)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/463/15799463_20261218110225_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373191"
+    },
     {
       "title": "Green barley",
       "artist": "장범준",
@@ -9,10 +45,82 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604374376"
     },
     {
+      "title": "Is anyone there?",
+      "artist": "하와이안삽살개",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/44/933/15944933_20261221111748_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604395663"
+    },
+    {
+      "title": "On My Way",
+      "artist": "Horim (호림)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/07/033/15807033_20261218150410_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374436"
+    },
+    {
+      "title": "One-Night Stand",
+      "artist": "SHIRT",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/581/15799581_20261218110442_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373220"
+    },
+    {
+      "title": "Honeycomb",
+      "artist": "DAUL",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/44/664/15744664_20261217134844_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604354824"
+    },
+    {
+      "title": "Don't let go.",
+      "artist": "강민희",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/921/15677921_20261216120632_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604337277"
+    },
+    {
+      "title": "How Could I",
+      "artist": "YOONYOUNG (윤영)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/921/15799921_20261218111331_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373242"
+    },
+    {
+      "title": "Live",
+      "artist": "이희문",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/13/214/15813214_20261218165827_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604375555"
+    },
+    {
       "title": "feat. ri",
       "artist": "Paul Blanco",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/06/358/15806358_20261218145143_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604374402"
+    },
+    {
+      "title": "I love only you.",
+      "artist": "비비안 (BBAHN)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/643/15799643_20261218110605_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373225"
+    },
+    {
+      "title": "Neoraseo",
+      "artist": "정서린",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/04/995/15804995_20261218142540_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374216"
+    },
+    {
+      "title": "Feat. Sean Kollin",
+      "artist": "Jxxn (진)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/563/15800563_20261218120116_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373485"
+    },
+    {
+      "title": "Today will be a good day too.",
+      "artist": "태유",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/07/369/15807369_20261218151130_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374573"
+    },
+    {
+      "title": "I think of you whenever this season comes.",
+      "artist": "주현민",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/40/986/15740986_20261217120020_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604354129"
     },
     {
       "title": "Maybe",
@@ -25,12 +133,6 @@
       "artist": "slowly(슬로울리)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/759/15683759_20261216143352_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604338875"
-    },
-    {
-      "title": "FANFARE!",
-      "artist": "스텔라이브",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/951/15799951_20261218111543_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373252"
     },
     {
       "title": "Don't get sick.",
@@ -199,108 +301,6 @@
       "artist": "하은",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/335/15677335_20261216112254_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604335810"
-    },
-    {
-      "title": "Stalker",
-      "artist": "전진혁",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/974/15677974_20261216121124_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604337483"
-    },
-    {
-      "title": "Julia's Travelogue",
-      "artist": "영센",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/47/147/15747147_20261217150309_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604357987"
-    },
-    {
-      "title": "SHWOO",
-      "artist": "P. Cassady (피캐시디)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/697/15799697_20261218110700_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373228"
-    },
-    {
-      "title": "The First Noel",
-      "artist": "김오키",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/752/15677752_20261216115332_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604336722"
-    },
-    {
-      "title": "My Universe",
-      "artist": "BLUHWA (블루화)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/68/690/15568690_20261214145501_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604299863"
-    },
-    {
-      "title": "Love for Mangnip-o Beach",
-      "artist": "김용빈",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/430/15800430_20261218114529_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373371"
-    },
-    {
-      "title": "Cold Night",
-      "artist": "krnb",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/513/15683513_20261216142909_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604338786"
-    },
-    {
-      "title": "all, everything",
-      "artist": "누니",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/44/434/15744434_20261217134401_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604354712"
-    },
-    {
-      "title": "In the snow, in my eyes",
-      "artist": "서현준",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/486/15800486_20261218115108_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373417"
-    },
-    {
-      "title": "Photographer",
-      "artist": "주우재",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/50/515/15750515_20261217160835_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604359964"
-    },
-    {
-      "title": "It's just love.",
-      "artist": "이소라",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/297/15683297_20261216142506_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604338779"
-    },
-    {
-      "title": "You, who are more precious than flowers",
-      "artist": "진진경 (真真敬)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/98/801/15798801_20261218104930_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373122"
-    },
-    {
-      "title": "Standing in the shadow of my heart",
-      "artist": "재경",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/320/15677320_20261216112148_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604335784"
-    },
-    {
-      "title": "Leave",
-      "artist": "하다 (HADA)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/88/970/15688970_20261216160654_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604339302"
-    },
-    {
-      "title": "If we",
-      "artist": "OSUN (권오선)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/153/92/972/15392972_20261211113221_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604275085"
-    },
-    {
-      "title": "The life of a celebrity",
-      "artist": "Omega Sapien",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/83/546/15683546_20261216143003_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604338825"
-    },
-    {
-      "title": "Stranger",
-      "artist": "Gwyn Dorado",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/33/915/15633915_20261215180939_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604326119"
     }
   ]
 }
