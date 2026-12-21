@@ -1,12 +1,84 @@
 {
-  "generatedAt": "2026-12-21T05:57:44.487Z",
+  "generatedAt": "2026-12-21T15:52:55.254Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Surviving the Winter",
+      "artist": "엠씨더맥스 (M.C the MAX)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/12/986/15812986_20261218165411_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604375540"
+    },
+    {
+      "title": "Me back then",
+      "artist": "나얼",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/969/15799969_20261218111649_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373256"
+    },
+    {
+      "title": "HERO",
+      "artist": "윤도현",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/530/15800530_20261218115753_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373474"
+    },
+    {
+      "title": "Feat. Gist, Giwon",
+      "artist": "JAEHA (재하)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/08/618/15808618_20261218153421_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374942"
+    },
+    {
+      "title": "Land",
+      "artist": "다섯 (DASUTT)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/13/875/15813875_20261218171017_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604375601"
+    },
+    {
+      "title": "Don’t Leave Me Alone",
+      "artist": "지케이 (GK)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/13/817/15813817_20261218170911_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604375588"
+    },
+    {
+      "title": "Great job.",
+      "artist": "홍진영",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/517/15800517_20261218115645_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373463"
+    },
     {
       "title": "DANG",
       "artist": "현진 (Stray Kids)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/567/15799567_20261218110433_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373214"
+    },
+    {
+      "title": "Don't cry.",
+      "artist": "Kkuek",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/54/109/15754109_20261217174831_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604361810"
+    },
+    {
+      "title": "In the end, it was you.",
+      "artist": "박제업",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/044/15800044_20261218112029_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373268"
+    },
+    {
+      "title": "Kevin, I Still Like You (Vocals by Jeon Su-han)",
+      "artist": "그네",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/08/947/15808947_20261218154009_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374963"
+    },
+    {
+      "title": "Burning Line (feat. Yuzha Riko & Sakihane Fuya) - Eternal Return Supermasters Season 13, 14 Theme Song",
+      "artist": "Eternal Return",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/380/15800380_20261218114006_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373349"
+    },
+    {
+      "title": "with-clo",
+      "artist": "어리바리",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/999/15799999_20261218111910_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373261"
     },
     {
       "title": "FANFARE!",
@@ -37,6 +109,12 @@
       "artist": "OuiOui (위위)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/463/15799463_20261218110225_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373191"
+    },
+    {
+      "title": "SAY!",
+      "artist": "DORO.",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/53/909/15753909_20261217173029_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604361421"
     },
     {
       "title": "Green barley",
@@ -223,84 +301,6 @@
       "artist": "도훈",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/10/889/15810889_20261218161616_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604375374"
-    },
-    {
-      "title": "Gaze",
-      "artist": "장재인",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/11/340/15811340_20261218162442_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604375392"
-    },
-    {
-      "title": "Hotel December",
-      "artist": "GEMBIT (잼빗)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/44/569/15744569_20261217134640_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604354777"
-    },
-    {
-      "title": "I didn't call you to tell you it's snowing.",
-      "artist": "김유빈",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/112/15799112_20261218105523_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373155"
-    },
-    {
-      "title": "What's up with you",
-      "artist": "n.SSign(엔싸인)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/44/500/15744500_20261217134531_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604354749"
-    },
-    {
-      "title": "I don't want happiness.",
-      "artist": "스트레이 (The Stray)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/439/15800439_20261218114630_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373384"
-    },
-    {
-      "title": "Bring your sorrow.",
-      "artist": "윤원",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/493/15800493_20261218115214_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373420"
-    },
-    {
-      "title": "My love is wasting all my time on you (feat. Byeon Ha-eun)",
-      "artist": "가호",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/89/000/15689000_20261216160729_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604339309"
-    },
-    {
-      "title": "There are no tears.",
-      "artist": "이시안",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/95/783/15795783_20261218095526_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604372906"
-    },
-    {
-      "title": "Love... A heartfelt song of spring sung in winter",
-      "artist": "하루",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/060/15799060_20261218105426_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373152"
-    },
-    {
-      "title": "In December, we",
-      "artist": "MY:RAKL (미라클)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/462/15799462_20261218110224_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373190"
-    },
-    {
-      "title": "Beautiful Days",
-      "artist": "지서",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/851/15677851_20261216120234_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604337086"
-    },
-    {
-      "title": "A beautiful person",
-      "artist": "아이브라운",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/522/15800522_20261218115647_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373466"
-    },
-    {
-      "title": "Christmas day all night long with you",
-      "artist": "하은",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/335/15677335_20261216112254_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604335810"
     }
   ]
 }
