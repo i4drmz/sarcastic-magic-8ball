@@ -1,5 +1,306 @@
 {
-  "generatedAt": "2026-12-22T00:52:22.870Z",
-  "count": 0,
-  "songs": []
+  "generatedAt": "2026-12-22T14:25:38.576Z",
+  "count": 50,
+  "songs": [
+    {
+      "title": "Our Winter",
+      "artist": "문별 (마마무)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/544/15945544_20261221171518_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604398239"
+    },
+    {
+      "title": "Bameul Geonneonda",
+      "artist": "나상현씨밴드",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/452/15945452_20261221154340_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397716"
+    },
+    {
+      "title": "Uri Dasi",
+      "artist": "뮤지",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/15/001/15815001_20261218182414_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604377027"
+    },
+    {
+      "title": "Geowiui Kkum",
+      "artist": "Gwyn Dorado",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/531/15945531_20261221170751_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604398202"
+    },
+    {
+      "title": "2027",
+      "artist": "이예은",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/453/15945453_20261221154451_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397717"
+    },
+    {
+      "title": "NALLY",
+      "artist": "PULL UP 22",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/106/15945106_20261221121346_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604396379"
+    },
+    {
+      "title": "xandeath",
+      "artist": "LEY",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/238/15945238_20261221151023_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397063"
+    },
+    {
+      "title": "Jeulgeoura",
+      "artist": "진동욱",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/443/15800443_20261218114635_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373391"
+    },
+    {
+      "title": "Onyuwol",
+      "artist": "알레프 (ALEPH)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/448/15945448_20261221154252_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397692"
+    },
+    {
+      "title": "Teullimeopssi Ppajimeopssi Neo!neo!neo!",
+      "artist": "밴드기린(BandKirin)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/14/581/15814581_20261218175249_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604376030"
+    },
+    {
+      "title": "Gaegeunsang (Feat. Noacha)",
+      "artist": "DJ KNDRX",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/54/012/15754012_20261217173810_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604361704"
+    },
+    {
+      "title": "Korean Ver.",
+      "artist": "ASH DA HERO",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/14/654/15814654_20261218180053_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604376199"
+    },
+    {
+      "title": "Heogi",
+      "artist": "카덴차",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/844/15800844_20261218122436_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373724"
+    },
+    {
+      "title": "boybenearthesun",
+      "artist": "규린 (Kyurin)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/217/15945217_20261221142040_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604396995"
+    },
+    {
+      "title": "From Mars",
+      "artist": "Holynn (홀린)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/440/15945440_20261221153653_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397661"
+    },
+    {
+      "title": "Bring 2 Life",
+      "artist": "2Spade",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/486/15945486_20261221160850_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604398036"
+    },
+    {
+      "title": "Olhaeneun Yeogikkaji",
+      "artist": "그리드웨이",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/44/952/15944952_20261221105439_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604395740"
+    },
+    {
+      "title": "Carol Remix",
+      "artist": "LNGSHOT",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/482/15945482_20261221160434_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604398019"
+    },
+    {
+      "title": "Gyeoullagi",
+      "artist": "엠씨더맥스 (M.C the MAX)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/12/986/15812986_20261218165411_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604375540"
+    },
+    {
+      "title": "Geuttaeui Na",
+      "artist": "나얼",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/969/15799969_20261218111649_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373256"
+    },
+    {
+      "title": "HERO",
+      "artist": "윤도현",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/530/15800530_20261218115753_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373474"
+    },
+    {
+      "title": "Huimangui Deot",
+      "artist": "hemming",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/447/15945447_20261221154128_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397689"
+    },
+    {
+      "title": "Callin’",
+      "artist": "지훈",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/823/15800823_20261218122242_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373718"
+    },
+    {
+      "title": "I'M NOT (Feat. Keolli (Curlly))",
+      "artist": "로겸 (ROGYEOM)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/514/15945514_20261221164030_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604398159"
+    },
+    {
+      "title": "Sarangira Mideotdeon Geotdeureun",
+      "artist": "김소연",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/481/15945481_20261221160334_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397998"
+    },
+    {
+      "title": "I Never um um..",
+      "artist": "Brick (브릭)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/14/657/15814657_20261218180056_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604376203"
+    },
+    {
+      "title": "feat. saewool",
+      "artist": "MITSUKIYO",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/443/15945443_20261221153835_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397679"
+    },
+    {
+      "title": "Niga Inneun Haruga Joa",
+      "artist": "리디아 (Lydia)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/445/15945445_20261221154036_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397685"
+    },
+    {
+      "title": "Sigyewa Dallyeok",
+      "artist": "234",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/722/15948722_20261222094732_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604408537"
+    },
+    {
+      "title": "Sarang Naega Neol",
+      "artist": "이철규",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/048/15945048_20261221113522_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604396085"
+    },
+    {
+      "title": "My L ...",
+      "artist": "박봉순",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/446/15945446_20261221154052_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397687"
+    },
+    {
+      "title": "Feat. Gist, Giwon",
+      "artist": "JAEHA (재하)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/08/618/15808618_20261218153421_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374942"
+    },
+    {
+      "title": "Mut",
+      "artist": "다섯 (DASUTT)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/13/875/15813875_20261218171017_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604375601"
+    },
+    {
+      "title": "Don’t Leave Me Alone",
+      "artist": "지케이 (GK)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/13/817/15813817_20261218170911_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604375588"
+    },
+    {
+      "title": "Jalhaesseoyo",
+      "artist": "홍진영",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/517/15800517_20261218115645_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373463"
+    },
+    {
+      "title": "DANG",
+      "artist": "현진 (Stray Kids)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/567/15799567_20261218110433_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373214"
+    },
+    {
+      "title": "Uljima",
+      "artist": "Kkuek",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/54/109/15754109_20261217174831_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604361810"
+    },
+    {
+      "title": "Kkeunnae Neoyeotda",
+      "artist": "박제업",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/044/15800044_20261218112029_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373268"
+    },
+    {
+      "title": "Kebin, Nan Yeojeonhi Neoreul Joahae (Vocal Jeonsuhan)",
+      "artist": "그네",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/08/947/15808947_20261218154009_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374963"
+    },
+    {
+      "title": "Burning Line (feat. Yujeuha Riko & Sakihane Huya) - Iteoneol Riteon Syupeo Maseuteojeu Sijeun13, 14 Jujega",
+      "artist": "Eternal Return",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/380/15800380_20261218114006_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373349"
+    },
+    {
+      "title": "with-clo",
+      "artist": "어리바리",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/999/15799999_20261218111910_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373261"
+    },
+    {
+      "title": "FANFARE!",
+      "artist": "스텔라이브",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/951/15799951_20261218111543_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373252"
+    },
+    {
+      "title": "Yuseongu",
+      "artist": "NUGU AJ",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/06/973/15806973_20261218150251_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374430"
+    },
+    {
+      "title": "Red Socks Are Missing",
+      "artist": "김수아(SuaKim)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/510/15800510_20261218115521_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373443"
+    },
+    {
+      "title": "Merry Christmas To You",
+      "artist": "김규종",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/40/372/15740372_20261217111439_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604353701"
+    },
+    {
+      "title": "it's on me, it's on you",
+      "artist": "OuiOui (위위)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/463/15799463_20261218110225_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373191"
+    },
+    {
+      "title": "SAY!",
+      "artist": "DORO.",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/53/909/15753909_20261217173029_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604361421"
+    },
+    {
+      "title": "Cheongbori",
+      "artist": "장범준",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/06/224/15806224_20261218144930_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374376"
+    },
+    {
+      "title": "Nugueopso",
+      "artist": "하와이안삽살개",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/44/933/15944933_20261221111748_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604395663"
+    },
+    {
+      "title": "On My Way",
+      "artist": "Horim (호림)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/07/033/15807033_20261218150410_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374436"
+    }
+  ]
 }
