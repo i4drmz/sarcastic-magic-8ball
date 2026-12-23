@@ -1,7 +1,91 @@
 {
-  "generatedAt": "2026-12-23T06:19:26.436Z",
+  "generatedAt": "2026-12-23T14:06:57.630Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Deja Vu",
+      "artist": "배진영",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/933/15948933_20261222111736_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409139"
+    },
+    {
+      "title": "you know",
+      "artist": "Paul Blanco",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/03/911/15803911_20261218140330_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373982"
+    },
+    {
+      "title": "Today is different from yesterday",
+      "artist": "Peak & Pitch",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/865/15949865_20261222154321_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604411751"
+    },
+    {
+      "title": "I'm trying to say goodbye awkwardly.",
+      "artist": "전상근",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/858/15949858_20261222154241_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604411724"
+    },
+    {
+      "title": "Will you be winter?",
+      "artist": "이민혁",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/146/45/811/14645811_20261217171219_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604360356"
+    },
+    {
+      "title": "Juliet",
+      "artist": "eldon",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/109/15949109_20261222115751_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409479"
+    },
+    {
+      "title": "Love One Another",
+      "artist": "범키",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/874/15949874_20261222154440_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604411778"
+    },
+    {
+      "title": "feat. Ra.D",
+      "artist": "AVOKID (에이보키드)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/934/15948934_20261222111853_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409140"
+    },
+    {
+      "title": "feat. Kid Milli",
+      "artist": "MATTHEW",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/314/15950314_20261222172007_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604413117"
+    },
+    {
+      "title": "eonjekkajina",
+      "artist": "오뉴(Onyu)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/531/15949531_20261222150123_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604410694"
+    },
+    {
+      "title": "Where are you?",
+      "artist": "김민성",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/794/15677794_20261216115839_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604336867"
+    },
+    {
+      "title": "We shine even when we're broken.",
+      "artist": "The FunCity (펀시티)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/528/15949528_20261222145932_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604410690"
+    },
+    {
+      "title": "Merry Christmas, you and me",
+      "artist": "에리즈 (Aries)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/127/15949127_20261222120414_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409550"
+    },
+    {
+      "title": "The dark side of the moon",
+      "artist": "산조 (SANJOH)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/63/868/15563868_20261214130956_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604298929"
+    },
     {
       "title": "Tree",
       "artist": "MEENOI",
@@ -27,7 +111,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604411798"
     },
     {
-      "title": "No Comfort (Vocal by Ji-Hye Jeong)",
+      "title": "No Comfort (Vocal by Ji-hye Jeong)",
       "artist": "러블리벗 (Lovelybut)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/15/219/15815219_20261218184004_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604377152"
@@ -217,90 +301,6 @@
       "artist": "나얼",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/99/969/15799969_20261218111649_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373256"
-    },
-    {
-      "title": "HERO",
-      "artist": "윤도현",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/530/15800530_20261218115753_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373474"
-    },
-    {
-      "title": "The Trap of Hope",
-      "artist": "hemming",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/447/15945447_20261221154128_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604397689"
-    },
-    {
-      "title": "Callin’",
-      "artist": "지훈",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/00/823/15800823_20261218122242_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373718"
-    },
-    {
-      "title": "I'M NOT (feat. Curlly)",
-      "artist": "로겸 (ROGYEOM)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/514/15945514_20261221164030_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604398159"
-    },
-    {
-      "title": "The things I thought were love",
-      "artist": "김소연",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/481/15945481_20261221160334_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604397998"
-    },
-    {
-      "title": "I Never um um..",
-      "artist": "Brick (브릭)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/14/657/15814657_20261218180056_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604376203"
-    },
-    {
-      "title": "feat. saewool",
-      "artist": "MITSUKIYO",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/443/15945443_20261221153835_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604397679"
-    },
-    {
-      "title": "I like the days when you're around.",
-      "artist": "리디아 (Lydia)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/445/15945445_20261221154036_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604397685"
-    },
-    {
-      "title": "Clock and Calendar",
-      "artist": "234",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/722/15948722_20261222094732_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604408537"
-    },
-    {
-      "title": "I love you.",
-      "artist": "이철규",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/048/15945048_20261221113522_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604396085"
-    },
-    {
-      "title": "My L ...",
-      "artist": "박봉순",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/446/15945446_20261221154052_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604397687"
-    },
-    {
-      "title": "Feat. Gist, Giwon",
-      "artist": "JAEHA (재하)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/08/618/15808618_20261218153421_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604374942"
-    },
-    {
-      "title": "Land",
-      "artist": "다섯 (DASUTT)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/13/875/15813875_20261218171017_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604375601"
-    },
-    {
-      "title": "Don’t Leave Me Alone",
-      "artist": "지케이 (GK)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/13/817/15813817_20261218170911_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604375588"
     }
   ]
 }
