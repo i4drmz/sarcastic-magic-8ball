@@ -1,31 +1,10 @@
 {
-  "generatedAt": "2026-12-24T12:56:47.995Z",
-  "lastUpdated": "2026-12-24T12:56:47.995Z",
+  "generatedAt": "2026-12-24T22:19:59.761Z",
+  "lastUpdated": "2026-12-24T22:19:59.761Z",
   "sourceSummary": [
-    "soompi-music",
-    "allkpop"
+    "soompi-music"
   ],
   "events": [
-    {
-      "id": "evt-79447ea88b7b3387",
-      "type": "Fan Meeting",
-      "title": "Asia Fanmeeting “FROM YOOA, TO YOOA”",
-      "artist": "OH MY GIRL",
-      "group": "OH MY GIRL",
-      "date": "2026-12-23",
-      "time": null,
-      "venue": "TBA",
-      "city": "Seoul",
-      "country": "KR",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "shortDescription": "OH MY GIRL ASIA FANMEETING COMING UP",
-      "sourceUrl": "https://www.allkpop.com/article/2026/12/oh-my-girls-yooa-announces-first-solo-asia-fanmeeting-tour-from-yooa-to-yooa",
-      "ticketUrl": null,
-      "source": "rss:allkpop",
-      "lastUpdated": "2026-12-24T12:56:47.995Z"
-    },
     {
       "id": "evt-d7bf5aa7e39ab9ed",
       "type": "Festival",
@@ -44,7 +23,7 @@
       "sourceUrl": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-24T12:56:47.995Z"
+      "lastUpdated": "2026-12-24T22:19:59.761Z"
     },
     {
       "id": "evt-d32676a172f863e1",
@@ -64,7 +43,7 @@
       "sourceUrl": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-24T12:56:47.995Z"
+      "lastUpdated": "2026-12-24T22:19:59.761Z"
     },
     {
       "id": "evt-7dcf52a69cdfd632",
@@ -84,7 +63,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-24T12:56:47.995Z"
+      "lastUpdated": "2026-12-24T22:19:59.761Z"
     },
     {
       "id": "evt-1f3ff6537541dac3",
@@ -104,7 +83,7 @@
       "sourceUrl": "https://www.soompi.com/article/1897034wpp/kickflip-announces-stops-for-first-tour-kick-off-the-wall",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-24T12:56:47.995Z"
+      "lastUpdated": "2026-12-24T22:19:59.761Z"
     },
     {
       "id": "evt-e5ee38b1aa22da46",
@@ -124,7 +103,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896821wpp/infinites-kim-sungkyu-announces-dates-and-cities-for-lv5-legacy-of-vows-tour",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-24T12:56:47.995Z"
+      "lastUpdated": "2026-12-24T22:19:59.761Z"
     },
     {
       "id": "evt-927ac4641d992059",
@@ -144,7 +123,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-24T12:56:47.995Z"
+      "lastUpdated": "2026-12-24T22:19:59.761Z"
     }
   ]
 }
