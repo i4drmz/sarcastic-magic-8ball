@@ -1,5 +1,306 @@
 {
-  "generatedAt": "2026-12-23T23:19:25.808Z",
-  "count": 0,
-  "songs": []
+  "generatedAt": "2026-12-24T06:28:09.086Z",
+  "count": 50,
+  "songs": [
+    {
+      "title": "Babo",
+      "artist": "이한울",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/744/15954744_20261223152554_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426504"
+    },
+    {
+      "title": "End of the Year (Hopeful Version)",
+      "artist": "처리 (Churry)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/399/15954399_20261223134530_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425420"
+    },
+    {
+      "title": "From Jeonju...",
+      "artist": "최윤영",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/808/15677808_20261216115948_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604336901"
+    },
+    {
+      "title": "Why are we breaking up?",
+      "artist": "김민울",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/313/15954313_20261223122721_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425172"
+    },
+    {
+      "title": "STAY",
+      "artist": "JUSTB",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/314/15954314_20261223122723_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425174"
+    },
+    {
+      "title": "Melt me with you.",
+      "artist": "제이세라",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/383/15954383_20261223133913_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425384"
+    },
+    {
+      "title": "Deja Vu",
+      "artist": "배진영",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/933/15948933_20261222111736_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409139"
+    },
+    {
+      "title": "you know",
+      "artist": "Paul Blanco",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/03/911/15803911_20261218140330_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373982"
+    },
+    {
+      "title": "Blue pill",
+      "artist": "pshine (피샤인)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/449/15945449_20261221154256_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397710"
+    },
+    {
+      "title": "24/7",
+      "artist": "LOW (로우)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/785/15954785_20261223152852_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426628"
+    },
+    {
+      "title": "Not Love ㅠ",
+      "artist": "kursor",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/091/15949091_20261222115120_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409418"
+    },
+    {
+      "title": "Hide and Seek (Art. HARU)",
+      "artist": "Anonymous Artists(어나니머스 아티스트)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/316/15954316_20261223122830_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425177"
+    },
+    {
+      "title": "Love is changing",
+      "artist": "We;Na (위나)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/281/15950281_20261222171223_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604413067"
+    },
+    {
+      "title": "Christmas Dream",
+      "artist": "A-1000",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/950/15949950_20261222155124_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604411943"
+    },
+    {
+      "title": "What do we miss late at night?",
+      "artist": "김정현",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/984/15949984_20261222155632_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604412100"
+    },
+    {
+      "title": "diving",
+      "artist": "상하",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/994/15949994_20261222155728_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604412136"
+    },
+    {
+      "title": "Borrowing the Dawn",
+      "artist": "하카나",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/959/15949959_20261222155341_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604411963"
+    },
+    {
+      "title": "Sunshine",
+      "artist": "수마일",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/937/15948937_20261222111856_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409143"
+    },
+    {
+      "title": "Today is different from yesterday",
+      "artist": "Peak & Pitch",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/865/15949865_20261222154321_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604411751"
+    },
+    {
+      "title": "I'm trying to say goodbye awkwardly.",
+      "artist": "전상근",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/858/15949858_20261222154241_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604411724"
+    },
+    {
+      "title": "Will you be winter?",
+      "artist": "이민혁",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/146/45/811/14645811_20261217171219_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604360356"
+    },
+    {
+      "title": "Juliet",
+      "artist": "eldon",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/109/15949109_20261222115751_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409479"
+    },
+    {
+      "title": "Love One Another",
+      "artist": "범키",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/874/15949874_20261222154440_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604411778"
+    },
+    {
+      "title": "feat. Ra.D",
+      "artist": "AVOKID (에이보키드)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/934/15948934_20261222111853_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409140"
+    },
+    {
+      "title": "feat. Kid Milli",
+      "artist": "MATTHEW",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/314/15950314_20261222172007_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604413117"
+    },
+    {
+      "title": "eonjekkajina",
+      "artist": "오뉴(Onyu)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/531/15949531_20261222150123_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604410694"
+    },
+    {
+      "title": "Where are you?",
+      "artist": "김민성",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/794/15677794_20261216115839_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604336867"
+    },
+    {
+      "title": "We shine even when we're broken.",
+      "artist": "The FunCity (펀시티)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/528/15949528_20261222145932_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604410690"
+    },
+    {
+      "title": "Merry Christmas, you and me",
+      "artist": "에리즈 (Aries)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/127/15949127_20261222120414_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409550"
+    },
+    {
+      "title": "The far side of the moon",
+      "artist": "산조 (SANJOH)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/63/868/15563868_20261224121852_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604298929"
+    },
+    {
+      "title": "Tree",
+      "artist": "MEENOI",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/941/15948941_20261222112056_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409151"
+    },
+    {
+      "title": "I might quit.",
+      "artist": "세진",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/526/15949526_20261222145720_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604410687"
+    },
+    {
+      "title": "Over you",
+      "artist": "이범준",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/497/15950497_20261222180112_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604413583"
+    },
+    {
+      "title": "Take me there",
+      "artist": "n@di (나디)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/885/15949885_20261222154529_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604411798"
+    },
+    {
+      "title": "No Comfort (Vocal by Ji-Hye Jeong)",
+      "artist": "러블리벗 (Lovelybut)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/15/219/15815219_20261218184004_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604377152"
+    },
+    {
+      "title": "Feat. Oh Yun",
+      "artist": "뎁트",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/832/15948832_20261222103151_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604408833"
+    },
+    {
+      "title": "Our Winter",
+      "artist": "문별 (마마무)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/544/15945544_20261221171518_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604398239"
+    },
+    {
+      "title": "Crossing the Night",
+      "artist": "나상현씨밴드",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/452/15945452_20261221154340_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397716"
+    },
+    {
+      "title": "Carded cotton",
+      "artist": "lyli.(라일리)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/521/15949521_20261222145035_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604410680"
+    },
+    {
+      "title": "Right Now",
+      "artist": "은우주 (WZN)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/927/15948927_20261222111532_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409133"
+    },
+    {
+      "title": "Would You Like a Cup of Coffee? (feat. Blue Cloak)",
+      "artist": "초코와 바닐라",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/425/15949425_20261222141023_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604410409"
+    },
+    {
+      "title": "Let's get back together.",
+      "artist": "뮤지",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/15/001/15815001_20261218182414_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604377027"
+    },
+    {
+      "title": "The Goose's Dream",
+      "artist": "Gwyn Dorado",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/531/15945531_20261221170751_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604398202"
+    },
+    {
+      "title": "I woke up in the morning.",
+      "artist": "Liam Black (리암블랙)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/522/15949522_20261222145330_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604410681"
+    },
+    {
+      "title": "Empty field",
+      "artist": "Switcbak",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/588/15950588_20261222180738_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604413745"
+    },
+    {
+      "title": "feat. whatsaheart",
+      "artist": "Skelly",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/86/130/15686130_20261216151613_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604339171"
+    },
+    {
+      "title": "The alcohol is sweet,",
+      "artist": "NIBUY",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/78/529/15678529_20261216124904_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604338101"
+    },
+    {
+      "title": "Before the magic of Christmas fades away",
+      "artist": "iME",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/524/15949524_20261222145620_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604410683"
+    },
+    {
+      "title": "I'm still standing on that street.",
+      "artist": "안솔희",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/589/15950589_20261222180739_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604413747"
+    },
+    {
+      "title": "Feat. MADDYXP",
+      "artist": "USEDBOY",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/242/15950242_20261222165331_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604412919"
+    }
+  ]
 }
