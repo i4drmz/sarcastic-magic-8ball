@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-12-24T06:28:09.086Z",
+  "generatedAt": "2026-12-24T14:11:56.946Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Love is closer than it appears.",
+      "artist": "성시경",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/321/15954321_20261223123039_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425195"
+    },
+    {
+      "title": "Tell me your name.",
+      "artist": "지지원",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/061/15955061_20261223171319_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604427666"
+    },
+    {
+      "title": "A good person",
+      "artist": "ycs",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/451/15945451_20261221154327_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397715"
+    },
+    {
+      "title": "always",
+      "artist": "닐로(Nilo)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/319/15954319_20261223123031_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425188"
+    },
+    {
+      "title": "Feeling empty and frustrated (Subtitle: Just like everyone else)",
+      "artist": "박창근",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/323/15954323_20261223123235_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425202"
+    },
+    {
+      "title": "Calling You",
+      "artist": "옥진욱",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/439/15949439_20261222141912_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604410445"
+    },
+    {
+      "title": "Winter Mix",
+      "artist": "Tiger JK",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/324/15954324_20261223123240_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425203"
+    },
+    {
+      "title": "Phantom Hearts Christmas",
+      "artist": "윤시원(팬텀하츠)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/398/15954398_20261223134440_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425418"
+    },
     {
       "title": "Babo",
       "artist": "이한울",
@@ -19,6 +67,18 @@
       "artist": "최윤영",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/77/808/15677808_20261216115948_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604336901"
+    },
+    {
+      "title": "Constellation",
+      "artist": "I:MOND (아이몬드)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/012/15950012_20261222155848_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604412163"
+    },
+    {
+      "title": "It was definitely love.",
+      "artist": "유이설",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/021/15950021_20261222155940_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604412195"
     },
     {
       "title": "Why are we breaking up?",
@@ -177,7 +237,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604409550"
     },
     {
-      "title": "The far side of the moon",
+      "title": "The Far Side of the Moon",
       "artist": "산조 (SANJOH)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/63/868/15563868_20261224121852_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604298929"
@@ -207,7 +267,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604411798"
     },
     {
-      "title": "No Comfort (Vocal by Ji-Hye Jeong)",
+      "title": "No Comfort (Vocal by Ji-hye Jeong)",
       "artist": "러블리벗 (Lovelybut)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/15/219/15815219_20261218184004_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604377152"
@@ -241,66 +301,6 @@
       "artist": "은우주 (WZN)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/927/15948927_20261222111532_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604409133"
-    },
-    {
-      "title": "Would You Like a Cup of Coffee? (feat. Blue Cloak)",
-      "artist": "초코와 바닐라",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/425/15949425_20261222141023_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604410409"
-    },
-    {
-      "title": "Let's get back together.",
-      "artist": "뮤지",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/15/001/15815001_20261218182414_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604377027"
-    },
-    {
-      "title": "The Goose's Dream",
-      "artist": "Gwyn Dorado",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/531/15945531_20261221170751_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604398202"
-    },
-    {
-      "title": "I woke up in the morning.",
-      "artist": "Liam Black (리암블랙)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/522/15949522_20261222145330_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604410681"
-    },
-    {
-      "title": "Empty field",
-      "artist": "Switcbak",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/588/15950588_20261222180738_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604413745"
-    },
-    {
-      "title": "feat. whatsaheart",
-      "artist": "Skelly",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/86/130/15686130_20261216151613_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604339171"
-    },
-    {
-      "title": "The alcohol is sweet,",
-      "artist": "NIBUY",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/156/78/529/15678529_20261216124904_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604338101"
-    },
-    {
-      "title": "Before the magic of Christmas fades away",
-      "artist": "iME",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/524/15949524_20261222145620_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604410683"
-    },
-    {
-      "title": "I'm still standing on that street.",
-      "artist": "안솔희",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/589/15950589_20261222180739_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604413747"
-    },
-    {
-      "title": "Feat. MADDYXP",
-      "artist": "USEDBOY",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/242/15950242_20261222165331_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604412919"
     }
   ]
 }
