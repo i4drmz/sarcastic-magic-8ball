@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:11:56.946Z",
+  "generatedAt": "2026-12-24T23:07:31.779Z",
   "count": 50,
   "songs": [
     {
@@ -27,7 +27,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604425188"
     },
     {
-      "title": "Feeling empty and frustrated (Subtitle: Just like everyone else)",
+      "title": "Feeling empty and frustrated (Subtitle: Like everyone else)",
       "artist": "박창근",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/323/15954323_20261223123235_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604425202"
@@ -43,6 +43,12 @@
       "artist": "Tiger JK",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/324/15954324_20261223123240_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604425203"
+    },
+    {
+      "title": "Grasshopper",
+      "artist": "Omega Sapien",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/704/15950704_20261222181914_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604414142"
     },
     {
       "title": "Phantom Hearts Christmas",
@@ -237,7 +243,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604409550"
     },
     {
-      "title": "The Far Side of the Moon",
+      "title": "The far side of the moon",
       "artist": "산조 (SANJOH)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/155/63/868/15563868_20261224121852_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604298929"
@@ -295,12 +301,6 @@
       "artist": "lyli.(라일리)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/521/15949521_20261222145035_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604410680"
-    },
-    {
-      "title": "Right Now",
-      "artist": "은우주 (WZN)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/927/15948927_20261222111532_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604409133"
     }
   ]
 }
