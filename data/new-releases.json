@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-25T06:35:50.111Z",
+  "generatedAt": "2026-12-25T18:53:17.748Z",
   "count": 50,
   "songs": [
+    {
+      "title": "TTEOKBOKKI",
+      "artist": "호시",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/856/15958856_20261224111637_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604441062"
+    },
+    {
+      "title": "You Complete Me",
+      "artist": "소수빈",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/397/15954397_20261223134357_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425416"
+    },
     {
       "title": "Lit Pop",
       "artist": "tripleS (트리플에스)",
@@ -9,16 +21,40 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604425410"
     },
     {
+      "title": "Love Song (Narr. Gi-an84)",
+      "artist": "USPEER (유스피어)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/395/15954395_20261223134226_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425414"
+    },
+    {
+      "title": "A shooting star is falling.",
+      "artist": "민희",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/943/15948943_20261222112258_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604409156"
+    },
+    {
+      "title": "Have you ever been to a club, Mom?",
+      "artist": "분리수거밴드 (BLSG)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/904/15958904_20261224113942_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604441285"
+    },
+    {
+      "title": "To be forgotten is",
+      "artist": "젊은 동물원",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/396/15954396_20261223134330_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425415"
+    },
+    {
+      "title": "Feat. Wyatt of ONF",
+      "artist": "JISEONG (지성)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/04/021/15804021_20261218140542_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604373985"
+    },
+    {
       "title": "Prod. EsZ",
       "artist": "KozyPop",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/552/15945552_20261221171945_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604398250"
-    },
-    {
-      "title": "Love Song (Narr. Kian84)",
-      "artist": "USPEER (유스피어)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/395/15954395_20261223134226_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425414"
     },
     {
       "title": "A lonely glass",
@@ -99,7 +135,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604410445"
     },
     {
-      "title": "Bursting into tears",
+      "title": "Burst into tears",
       "artist": "마소윤(마지)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/403/15954403_20261223134716_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604425439"
@@ -265,42 +301,6 @@
       "artist": "전상근",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/858/15949858_20261222154241_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604411724"
-    },
-    {
-      "title": "Will you be winter?",
-      "artist": "이민혁",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/146/45/811/14645811_20261217171219_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604360356"
-    },
-    {
-      "title": "Juliet",
-      "artist": "eldon",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/109/15949109_20261222115751_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604409479"
-    },
-    {
-      "title": "Love One Another",
-      "artist": "범키",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/874/15949874_20261222154440_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604411778"
-    },
-    {
-      "title": "feat. Ra.D",
-      "artist": "AVOKID (에이보키드)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/934/15948934_20261222111853_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604409140"
-    },
-    {
-      "title": "feat. Kid Milli",
-      "artist": "MATTHEW",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/314/15950314_20261222172007_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604413117"
-    },
-    {
-      "title": "eonjekkajina",
-      "artist": "오뉴(Onyu)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/531/15949531_20261222150123_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604410694"
     }
   ]
 }
