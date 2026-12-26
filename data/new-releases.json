@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-25T18:53:17.748Z",
+  "generatedAt": "2026-12-26T06:20:14.010Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Shine My Way",
+      "artist": "정수민",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/795/15954795_20261223152935_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426654"
+    },
+    {
+      "title": "Fixed on you",
+      "artist": "PYMEL (파이멜)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/819/15948819_20261222102923_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604408769"
+    },
+    {
+      "title": "Thank you, life.",
+      "artist": "김용빈",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/249/15955249_20261223175347_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604428249"
+    },
+    {
+      "title": "By District",
+      "artist": "김시원",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/766/15954766_20261223152744_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426580"
+    },
+    {
+      "title": "Feat. Xion",
+      "artist": "HWAN",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/953/15955953_20261223194826_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604430465"
+    },
+    {
+      "title": "Holiday",
+      "artist": "LAVIN(래빈)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/806/15954806_20261223153041_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426666"
+    },
     {
       "title": "TTEOKBOKKI",
       "artist": "호시",
@@ -15,22 +51,46 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604425416"
     },
     {
-      "title": "Lit Pop",
-      "artist": "tripleS (트리플에스)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/392/15954392_20261223134126_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425410"
-    },
-    {
-      "title": "Love Song (Narr. Gi-an84)",
-      "artist": "USPEER (유스피어)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/395/15954395_20261223134226_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425414"
-    },
-    {
-      "title": "A shooting star is falling.",
+      "title": "A shooting star.",
       "artist": "민희",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/943/15948943_20261222112258_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604409156"
+    },
+    {
+      "title": "You've done well so far.",
+      "artist": "현식 (XODIAC)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/947/15955947_20261223194746_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604430446"
+    },
+    {
+      "title": "The most beautiful confession in the world",
+      "artist": "캐빈",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/916/15958916_20261224114340_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604441346"
+    },
+    {
+      "title": "I love you so much😍",
+      "artist": "가엘(에코비)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/704/15945704_20261221181153_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604398719"
+    },
+    {
+      "title": "Flower",
+      "artist": "ESON",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/800/15958800_20261224104527_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604440929"
+    },
+    {
+      "title": "Where could it be?",
+      "artist": "영롱",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/807/15954807_20261223153041_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426668"
+    },
+    {
+      "title": "Run To The LIght",
+      "artist": "다운헬 (Downhell)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/422/15954422_20261223135413_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425518"
     },
     {
       "title": "Have you ever been to a club, Mom?",
@@ -39,7 +99,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604441285"
     },
     {
-      "title": "To be forgotten is",
+      "title": "To be forgotten means",
       "artist": "젊은 동물원",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/396/15954396_20261223134330_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604425415"
@@ -49,6 +109,18 @@
       "artist": "JISEONG (지성)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/04/021/15804021_20261218140542_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373985"
+    },
+    {
+      "title": "Lit Pop",
+      "artist": "tripleS (트리플에스)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/392/15954392_20261223134126_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425410"
+    },
+    {
+      "title": "Love Song (Narr. Gi An84)",
+      "artist": "USPEER (유스피어)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/395/15954395_20261223134226_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604425414"
     },
     {
       "title": "Prod. EsZ",
@@ -135,7 +207,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604410445"
     },
     {
-      "title": "Burst into tears",
+      "title": "Bursting into tears",
       "artist": "마소윤(마지)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/403/15954403_20261223134716_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604425439"
@@ -229,78 +301,6 @@
       "artist": "Paul Blanco",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/03/911/15803911_20261218140330_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373982"
-    },
-    {
-      "title": "Blue pill",
-      "artist": "pshine (피샤인)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/449/15945449_20261221154256_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604397710"
-    },
-    {
-      "title": "24/7",
-      "artist": "LOW (로우)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/785/15954785_20261223152852_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604426628"
-    },
-    {
-      "title": "Not Love ㅠ",
-      "artist": "kursor",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/091/15949091_20261222115120_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604409418"
-    },
-    {
-      "title": "Hide and Seek (Art. HARU)",
-      "artist": "Anonymous Artists(어나니머스 아티스트)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/316/15954316_20261223122830_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425177"
-    },
-    {
-      "title": "Love is changing",
-      "artist": "We;Na (위나)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/281/15950281_20261222171223_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604413067"
-    },
-    {
-      "title": "Christmas Dream",
-      "artist": "A-1000",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/950/15949950_20261222155124_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604411943"
-    },
-    {
-      "title": "What do we miss late at night?",
-      "artist": "김정현",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/984/15949984_20261222155632_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604412100"
-    },
-    {
-      "title": "diving",
-      "artist": "상하",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/994/15949994_20261222155728_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604412136"
-    },
-    {
-      "title": "Borrowing the Dawn",
-      "artist": "하카나",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/959/15949959_20261222155341_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604411963"
-    },
-    {
-      "title": "Sunshine",
-      "artist": "수마일",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/937/15948937_20261222111856_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604409143"
-    },
-    {
-      "title": "Today is different from yesterday",
-      "artist": "Peak & Pitch",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/865/15949865_20261222154321_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604411751"
-    },
-    {
-      "title": "I'm trying to say goodbye awkwardly.",
-      "artist": "전상근",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/858/15949858_20261222154241_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604411724"
     }
   ]
 }
