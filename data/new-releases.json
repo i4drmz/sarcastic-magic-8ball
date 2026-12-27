@@ -1,7 +1,67 @@
 {
-  "generatedAt": "2026-12-27T06:08:13.947Z",
+  "generatedAt": "2026-12-27T13:43:46.663Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Fireworks",
+      "artist": "엔플라잉 (N.Flying)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/861/15954861_20261223154522_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426807"
+    },
+    {
+      "title": "Sorry",
+      "artist": "TRADE L (트레이드 엘)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/991/15958991_20261224121339_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604441608"
+    },
+    {
+      "title": "That Body",
+      "artist": "Blue.D",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/888/15958888_20261224113144_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604441220"
+    },
+    {
+      "title": "Becoming a cloud, becoming the wind",
+      "artist": "조째즈",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/865/15954865_20261223154625_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426813"
+    },
+    {
+      "title": "Following the Strong Wind (feat. Leeyang)",
+      "artist": "더더 (THETHE)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/860/15954860_20261223154520_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426801"
+    },
+    {
+      "title": "How do you love now?",
+      "artist": "홍승민",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/922/15958922_20261224114556_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604441387"
+    },
+    {
+      "title": "not again",
+      "artist": "나플라 (nafla)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/806/15948806_20261222102622_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604408727"
+    },
+    {
+      "title": "Home (feat. Shin-Hee)",
+      "artist": "하모 (hamo)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/590/15959590_20261224163234_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604443376"
+    },
+    {
+      "title": "Very rarely",
+      "artist": "아이보리 (Ivory)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/948/15955948_20261223194748_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604430448"
+    },
+    {
+      "title": "Friendship between people of different ages",
+      "artist": "나비드 (NAVID)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/801/15958801_20261224104632_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604440932"
+    },
     {
       "title": "Sapporo",
       "artist": "달담",
@@ -13,6 +73,12 @@
       "artist": "Austn (오스틴)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/804/15958804_20261224105130_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604440935"
+    },
+    {
+      "title": "Be Starlight",
+      "artist": "리스텔라",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/862/15954862_20261223154546_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426809"
     },
     {
       "title": "Feat. Shane",
@@ -147,7 +213,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604428249"
     },
     {
-      "title": "By Region",
+      "title": "By District",
       "artist": "김시원",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/766/15954766_20261223152744_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604426580"
@@ -225,7 +291,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604441285"
     },
     {
-      "title": "To be forgotten is",
+      "title": "To be forgotten means",
       "artist": "젊은 동물원",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/396/15954396_20261223134330_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604425415"
@@ -235,72 +301,6 @@
       "artist": "JISEONG (지성)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/04/021/15804021_20261218140542_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604373985"
-    },
-    {
-      "title": "Lit Pop",
-      "artist": "tripleS (트리플에스)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/392/15954392_20261223134126_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425410"
-    },
-    {
-      "title": "Love Song (Narr. Kian84)",
-      "artist": "USPEER (유스피어)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/395/15954395_20261223134226_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425414"
-    },
-    {
-      "title": "Prod. EsZ",
-      "artist": "KozyPop",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/552/15945552_20261221171945_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604398250"
-    },
-    {
-      "title": "A lonely glass",
-      "artist": "임찬",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/244/15955244_20261223175144_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604428233"
-    },
-    {
-      "title": "feat. Sik-K, Jvcki Wai",
-      "artist": "양홍원",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/383/15950383_20261222173841_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604413342"
-    },
-    {
-      "title": "Who u?",
-      "artist": "Keith Ape",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/96/091/15796091_20261218100051_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604372928"
-    },
-    {
-      "title": "Cricket",
-      "artist": "Omega Sapien",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/50/704/15950704_20261222181914_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604414142"
-    },
-    {
-      "title": "IRO",
-      "artist": "켄타",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/001/15959001_20261224121454_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604441668"
-    },
-    {
-      "title": "Love is closer than it appears.",
-      "artist": "성시경",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/321/15954321_20261223123039_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425195"
-    },
-    {
-      "title": "WINTER",
-      "artist": "add9",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/380/15954380_20261223133712_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425367"
-    },
-    {
-      "title": "All the seasons that have passed",
-      "artist": "다희 (dahee)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/900/15958900_20261224113841_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604441281"
     }
   ]
 }
