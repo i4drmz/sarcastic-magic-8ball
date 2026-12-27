@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-27T12:20:49.290Z",
+  "ranAt": "2026-12-27T21:40:51.918Z",
   "success": false,
-  "apiRequests": 21,
+  "apiRequests": 20,
   "providersRegistered": [
     "rss"
   ],
@@ -25,8 +25,8 @@
       "extracted": 0,
       "discarded": 60,
       "discardReasons": {
-        "no_event_signal": 50,
-        "not_event_announcement": 10
+        "not_event_announcement": 12,
+        "no_event_signal": 48
       }
     },
     {
@@ -40,8 +40,8 @@
       "extracted": 6,
       "discarded": 54,
       "discardReasons": {
-        "no_event_signal": 32,
-        "not_event_announcement": 22
+        "not_event_announcement": 22,
+        "no_event_signal": 32
       }
     },
     {
@@ -51,12 +51,12 @@
       "ok": true,
       "httpStatus": 200,
       "items": 40,
-      "eventRelated": 3,
-      "extracted": 3,
-      "discarded": 37,
+      "eventRelated": 2,
+      "extracted": 2,
+      "discarded": 38,
       "discardReasons": {
-        "not_event_announcement": 11,
-        "no_event_signal": 26
+        "no_event_signal": 28,
+        "not_event_announcement": 10
       }
     },
     {
@@ -70,8 +70,7 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 8,
-        "not_event_announcement": 2
+        "no_event_signal": 10
       }
     },
     {
@@ -85,8 +84,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 9,
-        "not_event_announcement": 1
+        "no_event_signal": 8,
+        "not_event_announcement": 2
       }
     },
     {
@@ -100,8 +99,8 @@
       "extracted": 0,
       "discarded": 10,
       "discardReasons": {
-        "no_event_signal": 9,
-        "not_event_announcement": 1
+        "not_event_announcement": 1,
+        "no_event_signal": 9
       }
     },
     {
@@ -174,7 +173,8 @@
       "extracted": 0,
       "discarded": 6,
       "discardReasons": {
-        "no_event_signal": 6
+        "not_event_announcement": 2,
+        "no_event_signal": 4
       }
     },
     {
@@ -193,22 +193,22 @@
       }
     }
   ],
-  "rawEvents": 9,
-  "afterDedupe": 9,
-  "afterUpcomingFilter": 9,
+  "rawEvents": 8,
+  "afterDedupe": 8,
+  "afterUpcomingFilter": 8,
   "totalItems": 246,
-  "totalEventRelated": 9,
-  "totalExtracted": 9,
-  "totalDiscarded": 237,
+  "totalEventRelated": 8,
+  "totalExtracted": 8,
+  "totalDiscarded": 238,
   "extractionAccuracyPct": 100,
-  "previousCount": 8,
-  "writtenCount": 9,
+  "previousCount": 9,
+  "writtenCount": 8,
   "changed": true,
   "published": false,
   "notes": [
     "rss:soompi: items=60 related=0 extracted=0 discarded=60",
     "rss:soompi-music: items=60 related=6 extracted=6 discarded=54",
-    "rss:allkpop: items=40 related=3 extracted=3 discarded=37",
+    "rss:allkpop: items=40 related=2 extracted=2 discarded=38",
     "rss:koreaboo: items=10 related=0 extracted=0 discarded=10",
     "rss:billboard: items=10 related=0 extracted=0 discarded=10",
     "rss:billboard-music: items=10 related=0 extracted=0 discarded=10",
@@ -218,6 +218,6 @@
     "rss:rollingstone-music: items=10 related=0 extracted=0 discarded=10",
     "rss:hellokpop: items=6 related=0 extracted=0 discarded=6",
     "rss:biaslist: items=10 related=0 extracted=0 discarded=10",
-    "rss:images resolved from articles=6/9"
+    "rss:images resolved from articles=6/8"
   ]
 }

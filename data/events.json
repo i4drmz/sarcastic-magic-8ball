@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T12:20:49.290Z",
-  "lastUpdated": "2026-12-27T12:20:49.290Z",
+  "generatedAt": "2026-12-27T21:40:51.918Z",
+  "lastUpdated": "2026-12-27T21:40:51.918Z",
   "sourceSummary": [
     "soompi-music",
     "allkpop"
@@ -24,7 +24,7 @@
       "sourceUrl": "https://www.allkpop.com/video/2026/12/kwon-eun-bi-unveils-a-live-cover-performance-of-ariana-grandes-snow-in-california-delivering-a-special-christmas-gift-for-fans",
       "ticketUrl": null,
       "source": "rss:allkpop",
-      "lastUpdated": "2026-12-27T12:20:49.290Z"
+      "lastUpdated": "2026-12-27T21:40:51.918Z"
     },
     {
       "id": "evt-f37395d11de07a08",
@@ -44,27 +44,7 @@
       "sourceUrl": "https://www.allkpop.com/article/2026/12/nflying-sells-out-christmas-concerts-and-announces-first-ever-kspo-dome-show",
       "ticketUrl": null,
       "source": "rss:allkpop",
-      "lastUpdated": "2026-12-27T12:20:49.290Z"
-    },
-    {
-      "id": "evt-5ac566c76caf9554",
-      "type": "Concert",
-      "title": "Concert “When Winter Comes”",
-      "artist": "MAMAMOO",
-      "group": "MAMAMOO",
-      "date": "2026-12-26",
-      "time": null,
-      "venue": "TBA",
-      "city": "TBA",
-      "country": "XX",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "shortDescription": "MAMAMOO CONCERT COMING UP",
-      "sourceUrl": "https://www.allkpop.com/video/2026/12/mamamoos-moon-byul-unveils-when-winter-comes-special-live-clip",
-      "ticketUrl": null,
-      "source": "rss:allkpop",
-      "lastUpdated": "2026-12-27T12:20:49.290Z"
+      "lastUpdated": "2026-12-27T21:40:51.918Z"
     },
     {
       "id": "evt-57e042cbf80dc855",
@@ -84,7 +64,7 @@
       "sourceUrl": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-27T12:20:49.290Z"
+      "lastUpdated": "2026-12-27T21:40:51.918Z"
     },
     {
       "id": "evt-d32676a172f863e1",
@@ -104,7 +84,7 @@
       "sourceUrl": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-27T12:20:49.290Z"
+      "lastUpdated": "2026-12-27T21:40:51.918Z"
     },
     {
       "id": "evt-7dcf52a69cdfd632",
@@ -124,7 +104,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-27T12:20:49.290Z"
+      "lastUpdated": "2026-12-27T21:40:51.918Z"
     },
     {
       "id": "evt-1f3ff6537541dac3",
@@ -144,7 +124,7 @@
       "sourceUrl": "https://www.soompi.com/article/1897034wpp/kickflip-announces-stops-for-first-tour-kick-off-the-wall",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-27T12:20:49.290Z"
+      "lastUpdated": "2026-12-27T21:40:51.918Z"
     },
     {
       "id": "evt-e5ee38b1aa22da46",
@@ -164,7 +144,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896821wpp/infinites-kim-sungkyu-announces-dates-and-cities-for-lv5-legacy-of-vows-tour",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-27T12:20:49.290Z"
+      "lastUpdated": "2026-12-27T21:40:51.918Z"
     },
     {
       "id": "evt-927ac4641d992059",
@@ -184,7 +164,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-27T12:20:49.290Z"
+      "lastUpdated": "2026-12-27T21:40:51.918Z"
     }
   ]
 }
