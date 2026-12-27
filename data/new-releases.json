@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-26T22:10:11.025Z",
+  "generatedAt": "2026-12-27T06:08:13.947Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Sapporo",
+      "artist": "달담",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/851/15954851_20261223154251_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426769"
+    },
+    {
+      "title": "REST",
+      "artist": "Austn (오스틴)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/804/15958804_20261224105130_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604440935"
+    },
+    {
+      "title": "Feat. Shane",
+      "artist": "SUDI",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/839/15954839_20261223153946_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426745"
+    },
+    {
+      "title": "Leaning without a word",
+      "artist": "손준혁",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/921/15958921_20261224114550_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604441385"
+    },
+    {
+      "title": "It's winter.",
+      "artist": "이야",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/784/15955784_20261223190144_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604429756"
+    },
+    {
+      "title": "Swoosh",
+      "artist": "one(원)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/794/15958794_20261224104327_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604440907"
+    },
     {
       "title": "Sonatine",
       "artist": "성한빈",
@@ -15,6 +51,24 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604441709"
     },
     {
+      "title": "Let's do it.",
+      "artist": "이윤희",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/843/15954843_20261223154025_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426756"
+    },
+    {
+      "title": "Instagram celebrities",
+      "artist": "NABIE (나비에)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/440/15949440_20261222142041_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604410446"
+    },
+    {
+      "title": "If we hadn't met in the first place,",
+      "artist": "디멜로(D'Melo)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/848/15954848_20261223154150_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426765"
+    },
+    {
       "title": "bye bye",
       "artist": "길병민",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/255/15955255_20261223175642_500.jpg",
@@ -25,6 +79,24 @@
       "artist": "토마스쿡 (thomascook)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/837/15954837_20261223153849_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604426742"
+    },
+    {
+      "title": "When the season that resembles you comes back,",
+      "artist": "파니니 브런치 (PANINI BRUNCH)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/783/15955783_20261223190131_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604429754"
+    },
+    {
+      "title": "Past Connections",
+      "artist": "진진경 (真真敬)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/933/15955933_20261223194347_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604430331"
+    },
+    {
+      "title": "Esc",
+      "artist": "floryy",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/847/15954847_20261223154126_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604426760"
     },
     {
       "title": "Clip-clop",
@@ -183,7 +255,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604398250"
     },
     {
-      "title": "A lonely glass of wine",
+      "title": "A lonely glass",
       "artist": "임찬",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/244/15955244_20261223175144_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604428233"
@@ -229,78 +301,6 @@
       "artist": "다희 (dahee)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/900/15958900_20261224113841_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604441281"
-    },
-    {
-      "title": "Tell me your name.",
-      "artist": "지지원",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/061/15955061_20261223171319_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604427666"
-    },
-    {
-      "title": "A good person",
-      "artist": "ycs",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/451/15945451_20261221154327_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604397715"
-    },
-    {
-      "title": "always",
-      "artist": "닐로(Nilo)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/319/15954319_20261223123031_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425188"
-    },
-    {
-      "title": "Feeling empty and frustrated (Subtitle: Like everyone else)",
-      "artist": "박창근",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/323/15954323_20261223123235_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425202"
-    },
-    {
-      "title": "Calling You",
-      "artist": "옥진욱",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/439/15949439_20261222141912_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604410445"
-    },
-    {
-      "title": "Bursting into tears",
-      "artist": "마소윤(마지)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/403/15954403_20261223134716_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425439"
-    },
-    {
-      "title": "Piano Ver.",
-      "artist": "레몬시티(Lemon City)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/408/15954408_20261223134825_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425446"
-    },
-    {
-      "title": "Lisianthus",
-      "artist": "Tella",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/384/15954384_20261223133915_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425389"
-    },
-    {
-      "title": "I'm with happy idiots",
-      "artist": "치기",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/381/15954381_20261223133820_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425374"
-    },
-    {
-      "title": "Winter Mix",
-      "artist": "Tiger JK",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/324/15954324_20261223123240_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425203"
-    },
-    {
-      "title": "Phantom Hearts Christmas",
-      "artist": "윤시원(팬텀하츠)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/398/15954398_20261223134440_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425418"
-    },
-    {
-      "title": "Babo",
-      "artist": "이한울",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/744/15954744_20261223152554_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604426504"
     }
   ]
 }
