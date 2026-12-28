@@ -1,10 +1,73 @@
 {
-  "generatedAt": "2026-12-28T03:52:33.698Z",
-  "lastUpdated": "2026-12-28T03:52:33.698Z",
+  "generatedAt": "2026-12-28T15:04:48.144Z",
+  "lastUpdated": "2026-12-28T15:04:48.144Z",
   "sourceSummary": [
-    "soompi-music"
+    "soompi",
+    "soompi-music",
+    "allkpop",
+    "hellokpop"
   ],
   "events": [
+    {
+      "id": "evt-1a2ac048d57b1e79",
+      "type": "Concert",
+      "title": "Concert",
+      "artist": "The Boyz",
+      "group": "The Boyz",
+      "date": "2026-12-28",
+      "time": null,
+      "venue": "TBA",
+      "city": "Seoul",
+      "country": "KR",
+      "latitude": null,
+      "longitude": null,
+      "image": "https://0.soompi.io/wp-content/uploads/2026/12/28142727/younghoon-1.jpg",
+      "shortDescription": "THE BOYZ CONCERT COMING UP",
+      "sourceUrl": "https://www.soompi.com/article/1900795wpp/the-boyzs-younghoon-personally-announces-military-enlistment-plans-at-concert",
+      "ticketUrl": null,
+      "source": "rss:soompi",
+      "lastUpdated": "2026-12-28T15:04:48.144Z"
+    },
+    {
+      "id": "evt-e2345df9b1319aa6",
+      "type": "Concert",
+      "title": "Concert",
+      "artist": "The Boyz",
+      "group": "The Boyz",
+      "date": "2026-12-28",
+      "time": null,
+      "venue": "TBA",
+      "city": "Seoul",
+      "country": "KR",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "shortDescription": "THE BOYZ CONCERT COMING UP",
+      "sourceUrl": "https://www.allkpop.com/article/2026/12/the-boyzs-younghoon-surprises-fans-by-announcing-february-enlistment-at-final-concert",
+      "ticketUrl": null,
+      "source": "rss:allkpop",
+      "lastUpdated": "2026-12-28T15:04:48.144Z"
+    },
+    {
+      "id": "evt-ba00b0b43ecd33ab",
+      "type": "Festival",
+      "title": "Seoul to Hold Sunset, Countdown, and Sunrise Festivals for New Year",
+      "artist": "Seoul",
+      "group": "Seoul",
+      "date": "2026-12-28",
+      "time": null,
+      "venue": "TBA",
+      "city": "Seoul",
+      "country": "KR",
+      "latitude": null,
+      "longitude": null,
+      "image": "https://www.hellokpop.com/wp-content/uploads/2026/12/news-372371.jpg",
+      "shortDescription": "Seoul plans a series of events including a sunset festival, a midnight countdown at Gwanghwamun Square, and sunrise celebrations at Mount Inwang and Mount Eungbong to welcome 2027. Seoul will celebrate the arrival of 2027 with multiple p…",
+      "sourceUrl": "https://www.hellokpop.com/news/seoul-to-hold-sunset-countdown-and-sunrise-festivals-for-new-year/",
+      "ticketUrl": null,
+      "source": "rss:hellokpop",
+      "lastUpdated": "2026-12-28T15:04:48.144Z"
+    },
     {
       "id": "evt-57e042cbf80dc855",
       "type": "Festival",
@@ -23,7 +86,7 @@
       "sourceUrl": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-28T03:52:33.698Z"
+      "lastUpdated": "2026-12-28T15:04:48.144Z"
     },
     {
       "id": "evt-d32676a172f863e1",
@@ -43,7 +106,7 @@
       "sourceUrl": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-28T03:52:33.698Z"
+      "lastUpdated": "2026-12-28T15:04:48.144Z"
     },
     {
       "id": "evt-7dcf52a69cdfd632",
@@ -63,7 +126,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-28T03:52:33.698Z"
+      "lastUpdated": "2026-12-28T15:04:48.144Z"
     },
     {
       "id": "evt-1f3ff6537541dac3",
@@ -83,7 +146,7 @@
       "sourceUrl": "https://www.soompi.com/article/1897034wpp/kickflip-announces-stops-for-first-tour-kick-off-the-wall",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-28T03:52:33.698Z"
+      "lastUpdated": "2026-12-28T15:04:48.144Z"
     },
     {
       "id": "evt-e5ee38b1aa22da46",
@@ -103,7 +166,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896821wpp/infinites-kim-sungkyu-announces-dates-and-cities-for-lv5-legacy-of-vows-tour",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-28T03:52:33.698Z"
+      "lastUpdated": "2026-12-28T15:04:48.144Z"
     },
     {
       "id": "evt-927ac4641d992059",
@@ -123,7 +186,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-28T03:52:33.698Z"
+      "lastUpdated": "2026-12-28T15:04:48.144Z"
     }
   ]
 }
