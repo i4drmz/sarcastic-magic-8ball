@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-27T22:31:09.717Z",
+  "generatedAt": "2026-12-28T07:04:03.009Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Better Man",
+      "artist": "최기덕 (9duck)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/053/15955053_20261223170250_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604427636"
+    },
+    {
+      "title": "Until I reach you",
+      "artist": "추화정",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/934/15958934_20261224115016_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604441426"
+    },
+    {
+      "title": "RUN",
+      "artist": "ROSESIA (로즈시아)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/046/15955046_20261223165743_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604427625"
+    },
+    {
+      "title": "You're my everything.",
+      "artist": "도시",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/049/15955049_20261223165944_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604427630"
+    },
+    {
+      "title": "Benny",
+      "artist": "PEEPPEEP",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/614/15959614_20261224163536_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604443439"
+    },
+    {
+      "title": "Marriage proposal",
+      "artist": "샤크라이언",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/60/071/15960071_20261224180535_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604444973"
+    },
     {
       "title": "Fireworks",
       "artist": "엔플라잉 (N.Flying)",
@@ -13,6 +49,24 @@
       "artist": "TRADE L (트레이드 엘)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/991/15958991_20261224121339_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604441608"
+    },
+    {
+      "title": "Late-blooming",
+      "artist": "Coker (코커)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/052/15955052_20261223170145_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604427635"
+    },
+    {
+      "title": "I'm lost.",
+      "artist": "다래 (Darae)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/051/15955051_20261223170048_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604427633"
+    },
+    {
+      "title": "You're the one who hid the photo album.",
+      "artist": "문종민",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/047/15955047_20261223165837_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604427626"
     },
     {
       "title": "That Body",
@@ -27,7 +81,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604426813"
     },
     {
-      "title": "Following the Strong Wind (feat. Leang-i)",
+      "title": "Following the Strong Wind (feat. Leegang-ee)",
       "artist": "더더 (THETHE)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/860/15954860_20261223154520_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604426801"
@@ -39,13 +93,43 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604441387"
     },
     {
+      "title": "feat. bren",
+      "artist": "TIMMY",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/958/15958958_20261224115950_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604441470"
+    },
+    {
+      "title": "QR (Feat. Jang Soo-bin)",
+      "artist": "MOVE ØN",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/802/15958802_20261224104733_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604440933"
+    },
+    {
+      "title": "Let It Roll",
+      "artist": "Everyday Monday",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/148/15959148_20261224135715_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604442076"
+    },
+    {
+      "title": "BlackBerry (Feat. Yechan of OMEGA X, Myunghyungseo of CLASSy)",
+      "artist": "Opius",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/243/15959243_20261224144420_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604442348"
+    },
+    {
+      "title": "Feat. FEX",
+      "artist": "FDR (에프디알)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/956/15958956_20261224115851_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604441467"
+    },
+    {
       "title": "not again",
       "artist": "나플라 (nafla)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/806/15948806_20261222102622_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604408727"
     },
     {
-      "title": "Home (feat. ShinHee)",
+      "title": "Home (feat. Shin-Hee)",
       "artist": "하모 (hamo)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/590/15959590_20261224163234_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604443376"
@@ -113,7 +197,7 @@
     {
       "title": "Blind spot",
       "artist": "설아 (우주소녀)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/010/15959010_20261224122114_500.jpg",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/010/15959010_20261228095448_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604441709"
     },
     {
@@ -183,7 +267,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604426709"
     },
     {
-      "title": "As you please",
+      "title": "As you wish",
       "artist": "김우지 (KIMUZI)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/912/15958912_20261224114239_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604441337"
@@ -217,90 +301,6 @@
       "artist": "김시원",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/766/15954766_20261223152744_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604426580"
-    },
-    {
-      "title": "Feat. Xion",
-      "artist": "HWAN",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/953/15955953_20261223194826_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604430465"
-    },
-    {
-      "title": "Holiday",
-      "artist": "LAVIN(래빈)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/806/15954806_20261223153041_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604426666"
-    },
-    {
-      "title": "TTEOKBOKKI",
-      "artist": "호시",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/856/15958856_20261224111637_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604441062"
-    },
-    {
-      "title": "You Complete Me",
-      "artist": "소수빈",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/397/15954397_20261223134357_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425416"
-    },
-    {
-      "title": "A shooting star.",
-      "artist": "민희",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/943/15948943_20261222112258_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604409156"
-    },
-    {
-      "title": "You've done well so far.",
-      "artist": "현식 (XODIAC)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/947/15955947_20261223194746_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604430446"
-    },
-    {
-      "title": "The most beautiful confession in the world",
-      "artist": "캐빈",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/916/15958916_20261224114340_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604441346"
-    },
-    {
-      "title": "I love you so much😍",
-      "artist": "가엘(에코비)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/704/15945704_20261221181153_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604398719"
-    },
-    {
-      "title": "Flower",
-      "artist": "ESON",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/800/15958800_20261224104527_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604440929"
-    },
-    {
-      "title": "Where could it be?",
-      "artist": "영롱",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/807/15954807_20261223153041_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604426668"
-    },
-    {
-      "title": "Run To The LIght",
-      "artist": "다운헬 (Downhell)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/422/15954422_20261223135413_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425518"
-    },
-    {
-      "title": "Have you ever been to a club, Mom?",
-      "artist": "분리수거밴드 (BLSG)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/904/15958904_20261224113942_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604441285"
-    },
-    {
-      "title": "To be forgotten is",
-      "artist": "젊은 동물원",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/396/15954396_20261223134330_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604425415"
-    },
-    {
-      "title": "Feat. Wyatt of ONF",
-      "artist": "JISEONG (지성)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/04/021/15804021_20261218140542_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604373985"
     }
   ]
 }
