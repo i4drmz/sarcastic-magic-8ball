@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T01:21:49.077Z",
-  "lastUpdated": "2026-12-29T01:21:49.077Z",
+  "generatedAt": "2026-12-29T14:12:33.200Z",
+  "lastUpdated": "2026-12-29T14:12:33.200Z",
   "sourceSummary": [
     "soompi",
     "soompi-music",
@@ -25,27 +25,7 @@
       "sourceUrl": "https://www.soompi.com/article/1900795wpp/the-boyzs-younghoon-personally-announces-military-enlistment-plans-at-concert",
       "ticketUrl": null,
       "source": "rss:soompi",
-      "lastUpdated": "2026-12-29T01:21:49.077Z"
-    },
-    {
-      "id": "evt-e2345df9b1319aa6",
-      "type": "Concert",
-      "title": "Concert",
-      "artist": "The Boyz",
-      "group": "The Boyz",
-      "date": "2026-12-28",
-      "time": null,
-      "venue": "TBA",
-      "city": "Seoul",
-      "country": "KR",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "shortDescription": "THE BOYZ CONCERT COMING UP",
-      "sourceUrl": "https://www.allkpop.com/article/2026/12/the-boyzs-younghoon-surprises-fans-by-announcing-february-enlistment-at-final-concert",
-      "ticketUrl": null,
-      "source": "rss:allkpop",
-      "lastUpdated": "2026-12-29T01:21:49.077Z"
+      "lastUpdated": "2026-12-29T14:12:33.200Z"
     },
     {
       "id": "evt-d6fb3391c52c0002",
@@ -65,7 +45,7 @@
       "sourceUrl": "https://www.allkpop.com/article/2026/12/iu-to-hold-historic-two-day-stadium-solo-concert-in-the-philippines-in-january",
       "ticketUrl": null,
       "source": "rss:allkpop",
-      "lastUpdated": "2026-12-29T01:21:49.077Z"
+      "lastUpdated": "2026-12-29T14:12:33.200Z"
     },
     {
       "id": "evt-57e042cbf80dc855",
@@ -85,7 +65,7 @@
       "sourceUrl": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-29T01:21:49.077Z"
+      "lastUpdated": "2026-12-29T14:12:33.200Z"
     },
     {
       "id": "evt-d32676a172f863e1",
@@ -105,7 +85,7 @@
       "sourceUrl": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-29T01:21:49.077Z"
+      "lastUpdated": "2026-12-29T14:12:33.200Z"
     },
     {
       "id": "evt-7dcf52a69cdfd632",
@@ -125,7 +105,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-29T01:21:49.077Z"
+      "lastUpdated": "2026-12-29T14:12:33.200Z"
     },
     {
       "id": "evt-1f3ff6537541dac3",
@@ -145,7 +125,7 @@
       "sourceUrl": "https://www.soompi.com/article/1897034wpp/kickflip-announces-stops-for-first-tour-kick-off-the-wall",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-29T01:21:49.077Z"
+      "lastUpdated": "2026-12-29T14:12:33.200Z"
     },
     {
       "id": "evt-e5ee38b1aa22da46",
@@ -165,7 +145,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896821wpp/infinites-kim-sungkyu-announces-dates-and-cities-for-lv5-legacy-of-vows-tour",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-29T01:21:49.077Z"
+      "lastUpdated": "2026-12-29T14:12:33.200Z"
     },
     {
       "id": "evt-927ac4641d992059",
@@ -185,7 +165,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-29T01:21:49.077Z"
+      "lastUpdated": "2026-12-29T14:12:33.200Z"
     }
   ]
 }
