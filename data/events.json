@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T13:23:26.232Z",
-  "lastUpdated": "2026-12-30T13:23:26.232Z",
+  "generatedAt": "2026-12-30T23:04:47.649Z",
+  "lastUpdated": "2026-12-30T23:04:47.649Z",
   "sourceSummary": [
     "soompi-music"
   ],
@@ -23,7 +23,7 @@
       "sourceUrl": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-30T13:23:26.232Z"
+      "lastUpdated": "2026-12-30T23:04:47.649Z"
     },
     {
       "id": "evt-d32676a172f863e1",
@@ -43,7 +43,7 @@
       "sourceUrl": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-30T13:23:26.232Z"
+      "lastUpdated": "2026-12-30T23:04:47.649Z"
     },
     {
       "id": "evt-7dcf52a69cdfd632",
@@ -63,7 +63,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-30T13:23:26.232Z"
+      "lastUpdated": "2026-12-30T23:04:47.649Z"
     },
     {
       "id": "evt-1f3ff6537541dac3",
@@ -83,7 +83,7 @@
       "sourceUrl": "https://www.soompi.com/article/1897034wpp/kickflip-announces-stops-for-first-tour-kick-off-the-wall",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-30T13:23:26.232Z"
+      "lastUpdated": "2026-12-30T23:04:47.649Z"
     },
     {
       "id": "evt-e5ee38b1aa22da46",
@@ -103,27 +103,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896821wpp/infinites-kim-sungkyu-announces-dates-and-cities-for-lv5-legacy-of-vows-tour",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-30T13:23:26.232Z"
-    },
-    {
-      "id": "evt-927ac4641d992059",
-      "type": "Local Event",
-      "title": "Billboard Reveals Top 10 Highest-Grossing K-Pop Tours Of 2026",
-      "artist": "Billboard",
-      "group": "Billboard",
-      "date": "2026-12-11",
-      "time": null,
-      "venue": "TBA",
-      "city": "TBA",
-      "country": "XX",
-      "latitude": null,
-      "longitude": null,
-      "image": "https://0.soompi.io/wp-content/uploads/2026/12/11123524/BTS-TWICE-SEVENTEEN-1.jpg",
-      "shortDescription": "Billboard, 2026 was a record year for K-pop tours! On December 10 local time, Billboard published its year-end list of the top 10 highest-grossing K-pop tours of 2026. Notably, K-pop scored a record high this year. Billboard Boxscore dat…",
-      "sourceUrl": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
-      "ticketUrl": null,
-      "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-30T13:23:26.232Z"
+      "lastUpdated": "2026-12-30T23:04:47.649Z"
     }
   ]
 }
