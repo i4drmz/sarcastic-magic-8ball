@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-29T20:14:09.076Z",
+  "generatedAt": "2026-12-30T06:55:05.973Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Present",
+      "artist": "세이수미",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/583/15974583_20261229160527_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479524"
+    },
+    {
+      "title": "Farewell gift",
+      "artist": "신서윤",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/726/15967726_20261229170242_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604462581"
+    },
+    {
+      "title": "Last winter",
+      "artist": "prr",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/652/15974652_20261229165437_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479865"
+    },
+    {
+      "title": "imy",
+      "artist": "케일라(Kayla)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/04/395/15804395_20261218141323_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604374060"
+    },
+    {
+      "title": "No.1",
+      "artist": "롤링쿼츠 (Rolling Quartz)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/599/15974599_20261229161032_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479579"
+    },
     {
       "title": "Not really.",
       "artist": "박재정",
@@ -15,10 +45,58 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604461239"
     },
     {
+      "title": "skipping chores",
+      "artist": "justinforthis",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/681/15958681_20261224095232_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604440652"
+    },
+    {
+      "title": "Soft Landing (feat. Gyeongmo)",
+      "artist": "TSLW",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/596/15974596_20261229160830_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479574"
+    },
+    {
+      "title": "honey",
+      "artist": "Kate Kim",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/598/15974598_20261229160932_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479577"
+    },
+    {
+      "title": "Are you okay?",
+      "artist": "432Hz",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/487/15968487_20261228154730_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604465078"
+    },
+    {
       "title": "STRANGE",
       "artist": "WOOAH (우아)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/040/15968040_20261228144222_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604463660"
+    },
+    {
+      "title": "Only the voice remains.",
+      "artist": "안담우",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/69/373/15969373_20261228173446_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604467309"
+    },
+    {
+      "title": "If we ever meet again someday,",
+      "artist": "란 (RAN)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/406/15973406_20261229112156_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604475985"
+    },
+    {
+      "title": "Keep Me Warm",
+      "artist": "프리멜로",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/186/15968186_20261228150535_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604464227"
+    },
+    {
+      "title": "RE",
+      "artist": "스티피 (STEEPY)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/182/15968182_20261228150525_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604464221"
     },
     {
       "title": "To you who don't love me",
@@ -31,6 +109,12 @@
       "artist": "크루셜스타 (CRUCiAL STAR)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/952/15967952_20261228143021_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604463491"
+    },
+    {
+      "title": "Feel Alone",
+      "artist": "garami",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/122/15968122_20261228145627_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604463959"
     },
     {
       "title": "Plate",
@@ -201,7 +285,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604441114"
     },
     {
-      "title": "Scumbag",
+      "title": "Scoundrel",
       "artist": "WOO:DEN (우든)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/949/15958949_20261224115546_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604441455"
@@ -217,90 +301,6 @@
       "artist": "SURFTIME (서프타임)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/013/15968013_20261228143834_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604463608"
-    },
-    {
-      "title": "feat. Baby Sitter, OXYNOVA",
-      "artist": "Yung Blesh",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/059/15955059_20261223170602_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604427655"
-    },
-    {
-      "title": "BBB",
-      "artist": "lobonabeat!",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/871/15958871_20261224112730_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604441123"
-    },
-    {
-      "title": "Spring, Summer, Then Winter Falls",
-      "artist": "Gogang (고갱)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/636/15945636_20261221175651_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604398461"
-    },
-    {
-      "title": "Gravity",
-      "artist": "LIPSTICKERZ",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/792/15958792_20261224104226_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604440890"
-    },
-    {
-      "title": "Lost in Seoul City",
-      "artist": "VOID TAG(보이드 태그)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/249/15959249_20261224144923_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604442356"
-    },
-    {
-      "title": "feat. Anandelight",
-      "artist": "키디비 (KittiB)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/246/15959246_20261224144719_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604442352"
-    },
-    {
-      "title": "Bandi",
-      "artist": "예빛",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/054/15955054_20261223170401_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604427638"
-    },
-    {
-      "title": "Better Man",
-      "artist": "최기덕 (9duck)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/053/15955053_20261223170250_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604427636"
-    },
-    {
-      "title": "Until I reach you",
-      "artist": "추화정",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/934/15958934_20261224115016_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604441426"
-    },
-    {
-      "title": "RUN",
-      "artist": "ROSESIA (로즈시아)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/046/15955046_20261223165743_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604427625"
-    },
-    {
-      "title": "You are my everything.",
-      "artist": "도시",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/049/15955049_20261223165944_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604427630"
-    },
-    {
-      "title": "Benny",
-      "artist": "PEEPPEEP",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/614/15959614_20261224163536_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604443439"
-    },
-    {
-      "title": "Marriage proposal",
-      "artist": "샤크라이언",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/60/071/15960071_20261224180535_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604444973"
-    },
-    {
-      "title": "Fireworks",
-      "artist": "엔플라잉 (N.Flying)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/54/861/15954861_20261223154522_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604426807"
     }
   ]
 }
