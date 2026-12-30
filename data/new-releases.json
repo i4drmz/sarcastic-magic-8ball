@@ -1,12 +1,90 @@
 {
-  "generatedAt": "2026-12-30T06:55:05.973Z",
+  "generatedAt": "2026-12-30T19:46:30.252Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Beyond that, we",
+      "artist": "소수빈",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/654/15974654_20261229165629_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479870"
+    },
+    {
+      "title": "Oh, Hi",
+      "artist": "다섯 (DASUTT)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/030/15974030_20261229140713_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604477679"
+    },
+    {
+      "title": "In the name of winter",
+      "artist": "MODYSSEY (모디세이)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/601/15974601_20261229161328_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479582"
+    },
+    {
+      "title": "But you…",
+      "artist": "이솔로몬",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/653/15974653_20261229165535_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479868"
+    },
+    {
+      "title": "There's a man.",
+      "artist": "김기태",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/605/15974605_20261229161434_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479667"
+    },
+    {
+      "title": "Good Morning Sun",
+      "artist": "윤종신",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/287/15973287_20261229103817_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604475398"
+    },
+    {
+      "title": "4Cuts",
+      "artist": "X:IN (엑신)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/118/15968118_20261228145526_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604463954"
+    },
+    {
+      "title": "Holiday Remix",
+      "artist": "KickFlip(킥플립)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/283/15973283_20261229103714_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604475394"
+    },
+    {
+      "title": "Alias",
+      "artist": "강민정",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/638/15968638_20261228163536_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604465897"
+    },
+    {
+      "title": "Because it was all love to me.",
+      "artist": "민하",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/488/15968488_20261228154733_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604465084"
+    },
+    {
+      "title": "Where Love Has Gone",
+      "artist": "하비(최성용)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/604/15974604_20261229161433_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479665"
+    },
     {
       "title": "Present",
       "artist": "세이수미",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/583/15974583_20261229160527_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604479524"
+    },
+    {
+      "title": "RIGHT TO REMAIN SILENT",
+      "artist": "호미들",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/115/15973115_20261229100118_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604474891"
+    },
+    {
+      "title": "Fly Muzik",
+      "artist": "100KGOLD",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/44/430/15744430_20261217134403_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604354698"
     },
     {
       "title": "Farewell gift",
@@ -51,7 +129,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604440652"
     },
     {
-      "title": "Soft Landing (feat. Gyeongmo)",
+      "title": "Soft Landing (feat. Kyung-mo)",
       "artist": "TSLW",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/596/15974596_20261229160830_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604479574"
@@ -223,84 +301,6 @@
       "artist": "로이킴",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/807/15948807_20261222102623_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604408728"
-    },
-    {
-      "title": "Becoming Like You (Prod. by Geun-tae Park)",
-      "artist": "이예성",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/200/15967200_20261228111443_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604461325"
-    },
-    {
-      "title": "Come Mucho",
-      "artist": "Hippie Kunda (히피쿤다)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/869/15958869_20261224112701_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604441115"
-    },
-    {
-      "title": "What you said...",
-      "artist": "정미애",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/500/15959500_20261224160131_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604442967"
-    },
-    {
-      "title": "SK!P !",
-      "artist": "LINA (리나)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/004/15968004_20261228143727_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463585"
-    },
-    {
-      "title": "Proust",
-      "artist": "옛그리움 (Old Yearning)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/022/15968022_20261228143929_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463621"
-    },
-    {
-      "title": "feat. ELO",
-      "artist": "PATEKO (파테코)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/59/136/15959136_20261224135317_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604442052"
-    },
-    {
-      "title": "Feat. Marrakech",
-      "artist": "황상준",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/822/15948822_20261222102942_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604408772"
-    },
-    {
-      "title": "Demo Ver.",
-      "artist": "이윤정",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/019/15968019_20261228143922_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463618"
-    },
-    {
-      "title": "more days like this",
-      "artist": "Stupinuts",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/851/15967851_20261228135320_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463022"
-    },
-    {
-      "title": "I'm walking.",
-      "artist": "INDOW",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/868/15958868_20261224112616_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604441114"
-    },
-    {
-      "title": "Scoundrel",
-      "artist": "WOO:DEN (우든)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/949/15958949_20261224115546_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604441455"
-    },
-    {
-      "title": "Twenty-Something",
-      "artist": "TOVE",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/197/15967197_20261228111438_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604461313"
-    },
-    {
-      "title": "10",
-      "artist": "SURFTIME (서프타임)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/013/15968013_20261228143834_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463608"
     }
   ]
 }
