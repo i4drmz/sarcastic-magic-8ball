@@ -1,7 +1,49 @@
 {
-  "generatedAt": "2026-12-31T06:57:27.207Z",
+  "generatedAt": "2026-12-31T20:01:33.311Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Unbelievable (snorting)",
+      "artist": "장용훈 (IDID)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/999/15974999_20261229180616_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604480997"
+    },
+    {
+      "title": "My Adulthood",
+      "artist": "Def.",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/517/15977517_20261230104327_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604487206"
+    },
+    {
+      "title": "His name is Jesus Christ",
+      "artist": "소향",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/278/15973278_20261229103118_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604475375"
+    },
+    {
+      "title": "You're my person.",
+      "artist": "유성은",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/991/15974991_20261229180410_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604480968"
+    },
+    {
+      "title": "Expensive",
+      "artist": "허성현 (rosy)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/513/15977513_20261230104129_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604487198"
+    },
+    {
+      "title": "feat. getyouapready",
+      "artist": "scene",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/461/15977461_20261230101818_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604486969"
+    },
+    {
+      "title": "WIN",
+      "artist": "유리(YURI)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/638/15977638_20261230113229_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604487564"
+    },
     {
       "title": "BAD.BOY♡",
       "artist": "b!ni (비니!)",
@@ -33,7 +75,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604410675"
     },
     {
-      "title": "I'm grateful.",
+      "title": "I appreciate it.",
       "artist": "이구이 (IGWI)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/962/15974962_20261229175444_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604480921"
@@ -75,13 +117,13 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604463079"
     },
     {
-      "title": "In the name of winter",
+      "title": "Under the name of winter",
       "artist": "MODYSSEY (모디세이)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/601/15974601_20261229161328_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604479582"
     },
     {
-      "title": "But you...",
+      "title": "But you…",
       "artist": "이솔로몬",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/653/15974653_20261229165535_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604479868"
@@ -141,7 +183,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604475394"
     },
     {
-      "title": "Tinnitus",
+      "title": "Alias",
       "artist": "강민정",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/638/15968638_20261228163536_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604465897"
@@ -201,7 +243,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604479579"
     },
     {
-      "title": "Not really.",
+      "title": "Not",
       "artist": "박재정",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/729/15968729_20261228165239_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604466110"
@@ -259,48 +301,6 @@
       "artist": "프리멜로",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/186/15968186_20261228150535_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604464227"
-    },
-    {
-      "title": "RE",
-      "artist": "스티피 (STEEPY)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/182/15968182_20261228150525_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604464221"
-    },
-    {
-      "title": "To you who don't love me",
-      "artist": "김소연",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/738/15968738_20261228165342_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604466133"
-    },
-    {
-      "title": "I can't feel you.",
-      "artist": "크루셜스타 (CRUCiAL STAR)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/952/15967952_20261228143021_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463491"
-    },
-    {
-      "title": "Feel Alone",
-      "artist": "garami",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/122/15968122_20261228145627_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463959"
-    },
-    {
-      "title": "Plate",
-      "artist": "빈센트블루",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/093/15967093_20261228101240_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604460803"
-    },
-    {
-      "title": "Lululu",
-      "artist": "숙행",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/946/15958946_20261224115542_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604441446"
-    },
-    {
-      "title": "I used to lose my mind.",
-      "artist": "김여명 (KIM YEO MYUNG)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/244/15967244_20261228114245_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604461456"
     }
   ]
 }
