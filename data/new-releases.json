@@ -1,12 +1,60 @@
 {
-  "generatedAt": "2026-12-30T19:46:30.252Z",
+  "generatedAt": "2026-12-31T06:57:27.207Z",
   "count": 50,
   "songs": [
+    {
+      "title": "BAD.BOY♡",
+      "artist": "b!ni (비니!)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/407/15977407_20261230100521_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604486788"
+    },
+    {
+      "title": "feat. DJ Vamos",
+      "artist": "Ann One",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/501/15973501_20261229115742_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604476283"
+    },
+    {
+      "title": "Sunshade",
+      "artist": "Mesani",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/986/15974986_20261229180216_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604480962"
+    },
+    {
+      "title": "I wonder if they're doing well.",
+      "artist": "나지막(NAJIMAK)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/854/15977854_20261230134850_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604488444"
+    },
+    {
+      "title": "Remaining Month",
+      "artist": "UR:L (유아렐)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/49/520/15949520_20261222145004_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604410675"
+    },
+    {
+      "title": "I'm grateful.",
+      "artist": "이구이 (IGWI)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/962/15974962_20261229175444_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604480921"
+    },
     {
       "title": "Beyond that, we",
       "artist": "소수빈",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/654/15974654_20261229165629_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604479870"
+    },
+    {
+      "title": "No Comfort (Vocal: Ji-Hye Jeong)",
+      "artist": "러블리벗 (Lovelybut)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/69/372/15969372_20261228173424_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604467304"
+    },
+    {
+      "title": "No way",
+      "artist": "레이 (Rei)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/115/15968115_20261228145425_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604463938"
     },
     {
       "title": "Oh, Hi",
@@ -15,16 +63,64 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604477679"
     },
     {
+      "title": "Major = You",
+      "artist": "!(Friendz)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/958/15974958_20261229175342_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604480915"
+    },
+    {
+      "title": "SPARK",
+      "artist": "JISU PARK",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/855/15967855_20261228135517_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604463079"
+    },
+    {
       "title": "In the name of winter",
       "artist": "MODYSSEY (모디세이)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/601/15974601_20261229161328_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604479582"
     },
     {
-      "title": "But you…",
+      "title": "But you...",
       "artist": "이솔로몬",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/653/15974653_20261229165535_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604479868"
+    },
+    {
+      "title": "For us",
+      "artist": "Mischiefers",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/982/15974982_20261229180113_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604480957"
+    },
+    {
+      "title": "LOVE PIECE",
+      "artist": "이창현 (JD)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/540/15977540_20261230110440_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604487300"
+    },
+    {
+      "title": "You Are My Reason",
+      "artist": "성이언",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/053/15968053_20261228144428_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604463701"
+    },
+    {
+      "title": "A song that puts you to sleep",
+      "artist": "Labäda Bu (라바다부)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/594/15968594_20261228161328_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604465760"
+    },
+    {
+      "title": "You are my warmest winter.",
+      "artist": "란 (RAN)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/187/15968187_20261228150536_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604464228"
+    },
+    {
+      "title": "BREATH",
+      "artist": "어린제독",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/979/15974979_20261229180012_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604480949"
     },
     {
       "title": "There's a man.",
@@ -39,19 +135,13 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604475398"
     },
     {
-      "title": "4Cuts",
-      "artist": "X:IN (엑신)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/118/15968118_20261228145526_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463954"
-    },
-    {
       "title": "Holiday Remix",
       "artist": "KickFlip(킥플립)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/283/15973283_20261229103714_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604475394"
     },
     {
-      "title": "Alias",
+      "title": "Tinnitus",
       "artist": "강민정",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/638/15968638_20261228163536_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604465897"
@@ -63,7 +153,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604465084"
     },
     {
-      "title": "Where Love Has Gone",
+      "title": "Where Love Has Passed",
       "artist": "하비(최성용)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/604/15974604_20261229161433_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604479665"
@@ -129,7 +219,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604440652"
     },
     {
-      "title": "Soft Landing (feat. Kyung-mo)",
+      "title": "Soft Landing (feat. Gyeongmo)",
       "artist": "TSLW",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/596/15974596_20261229160830_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604479574"
@@ -211,96 +301,6 @@
       "artist": "김여명 (KIM YEO MYUNG)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/244/15967244_20261228114245_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604461456"
-    },
-    {
-      "title": "Please hide it.",
-      "artist": "김결",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/027/15968027_20261228144030_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463642"
-    },
-    {
-      "title": "call m2",
-      "artist": "한겸 (OMEGA X)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/047/15968047_20261228144330_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463679"
-    },
-    {
-      "title": "In The Air",
-      "artist": "아스터 (ASTER)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/820/15948820_20261222102924_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604408770"
-    },
-    {
-      "title": "Feat. by me, meeju",
-      "artist": "entoy",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/40/301/15740301_20261217111015_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604353666"
-    },
-    {
-      "title": "A secret that can be shared (It's snowing)",
-      "artist": "이세준(유리상자)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/235/15967235_20261228113843_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604461438"
-    },
-    {
-      "title": "Our Seasons.",
-      "artist": "한림(Hanlim)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/045/15968045_20261228144325_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463676"
-    },
-    {
-      "title": "Feat. RYUL",
-      "artist": "Minit",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/220/15967220_20261228112734_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604461413"
-    },
-    {
-      "title": "Calendar display mode",
-      "artist": "박새별",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/714/15968714_20261228165001_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604466091"
-    },
-    {
-      "title": "Winter Story",
-      "artist": "우당탕탕 소녀단(UDTT:L)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/04/500/15804500_20261218141533_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604374061"
-    },
-    {
-      "title": "Be a flower bookmark of your youth.",
-      "artist": "성휘",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/948/15967948_20261228142922_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463486"
-    },
-    {
-      "title": "Pretending to be cool",
-      "artist": "정지아",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/995/15967995_20261228143630_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463576"
-    },
-    {
-      "title": "Awesome",
-      "artist": "이레",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/722/15968722_20261228165134_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604466102"
-    },
-    {
-      "title": "You may not know, but",
-      "artist": "여은",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/219/15967219_20261228112732_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604461411"
-    },
-    {
-      "title": "Gravity",
-      "artist": "더보이즈 (THE BOYZ)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/55/086/15955086_20261223173016_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604427779"
-    },
-    {
-      "title": "Left of Me",
-      "artist": "로이킴",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/48/807/15948807_20261222102623_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604408728"
     }
   ]
 }
