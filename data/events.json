@@ -1,10 +1,52 @@
 {
-  "generatedAt": "2026-12-30T23:04:47.649Z",
-  "lastUpdated": "2026-12-30T23:04:47.649Z",
+  "generatedAt": "2026-12-31T13:40:02.455Z",
+  "lastUpdated": "2026-12-31T13:40:02.455Z",
   "sourceSummary": [
-    "soompi-music"
+    "soompi",
+    "soompi-music",
+    "allkpop"
   ],
   "events": [
+    {
+      "id": "evt-6f51dc10661d9ac0",
+      "type": "Concert",
+      "title": "Solo Concert",
+      "artist": "NCT",
+      "group": "NCT",
+      "date": "2026-12-31",
+      "time": null,
+      "venue": "TBA",
+      "city": "TBA",
+      "country": "XX",
+      "latitude": null,
+      "longitude": null,
+      "image": "https://0.soompi.io/wp-content/uploads/2026/12/31145645/jaehyun-solo-con-1.jpg",
+      "shortDescription": "NCT SOLO CONCERT COMING UP",
+      "sourceUrl": "https://www.soompi.com/article/1901763wpp/ncts-jaehyun-announces-first-solo-concert-tour-in-asia-new-album-release-date",
+      "ticketUrl": null,
+      "source": "rss:soompi",
+      "lastUpdated": "2026-12-31T13:40:02.455Z"
+    },
+    {
+      "id": "evt-687756aa50ccfb08",
+      "type": "Fan Meeting",
+      "title": "Solo Fan Meeting",
+      "artist": "Lovelyz",
+      "group": "Lovelyz",
+      "date": "2026-12-31",
+      "time": null,
+      "venue": "TBA",
+      "city": "Seoul",
+      "country": "KR",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "shortDescription": "LOVELYZ SOLO FAN MEETING COMING UP",
+      "sourceUrl": "https://www.allkpop.com/article/2026/12/lovelyzs-kei-to-hold-first-solo-fan-meeting-in-over-four-years-this-january",
+      "ticketUrl": null,
+      "source": "rss:allkpop",
+      "lastUpdated": "2026-12-31T13:40:02.455Z"
+    },
     {
       "id": "evt-57e042cbf80dc855",
       "type": "Festival",
@@ -23,7 +65,7 @@
       "sourceUrl": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-30T23:04:47.649Z"
+      "lastUpdated": "2026-12-31T13:40:02.455Z"
     },
     {
       "id": "evt-d32676a172f863e1",
@@ -43,7 +85,7 @@
       "sourceUrl": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-30T23:04:47.649Z"
+      "lastUpdated": "2026-12-31T13:40:02.455Z"
     },
     {
       "id": "evt-7dcf52a69cdfd632",
@@ -63,7 +105,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-30T23:04:47.649Z"
+      "lastUpdated": "2026-12-31T13:40:02.455Z"
     },
     {
       "id": "evt-1f3ff6537541dac3",
@@ -83,7 +125,7 @@
       "sourceUrl": "https://www.soompi.com/article/1897034wpp/kickflip-announces-stops-for-first-tour-kick-off-the-wall",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-30T23:04:47.649Z"
+      "lastUpdated": "2026-12-31T13:40:02.455Z"
     },
     {
       "id": "evt-e5ee38b1aa22da46",
@@ -103,7 +145,7 @@
       "sourceUrl": "https://www.soompi.com/article/1896821wpp/infinites-kim-sungkyu-announces-dates-and-cities-for-lv5-legacy-of-vows-tour",
       "ticketUrl": null,
       "source": "rss:soompi-music",
-      "lastUpdated": "2026-12-30T23:04:47.649Z"
+      "lastUpdated": "2026-12-31T13:40:02.455Z"
     }
   ]
 }
