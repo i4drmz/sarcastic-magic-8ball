@@ -1,7 +1,49 @@
 {
-  "generatedAt": "2027-01-01T07:21:06.381Z",
+  "generatedAt": "2027-01-01T20:10:39.175Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Triumph Is Mine",
+      "artist": "Yudai Takenaka (다케나카 유다이/竹中 雄大)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/960/15977960_20261230143526_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604488870"
+    },
+    {
+      "title": "Everflight",
+      "artist": "마크툽 (MAKTUB)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/110/15968110_20261228145326_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604463919"
+    },
+    {
+      "title": "Please Take Care of Me (Prod. by Jo Won-sang of LUCY)",
+      "artist": "이상미",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/961/15977961_20261230143720_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604488872"
+    },
+    {
+      "title": "woori",
+      "artist": "테이크원 (TAKEONE)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/81/851/15981851_20261231120144_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604499179"
+    },
+    {
+      "title": "10th Anniversary Ver.",
+      "artist": "PERCENT",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/463/15973463_20261229114451_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604476183"
+    },
+    {
+      "title": "Call out to me",
+      "artist": "마야",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/78/016/15978016_20261230151729_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604489124"
+    },
+    {
+      "title": "The Song of the Loner",
+      "artist": "정혜일 (Hale In Ocean)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/627/15977627_20261230113026_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604487537"
+    },
     {
       "title": "Haneul Haneul",
       "artist": "파란노을 (Parannoul)",
@@ -39,7 +81,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604488938"
     },
     {
-      "title": "Unbelievable (snorting)",
+      "title": "This is ridiculous. (snorting)",
       "artist": "장용훈 (IDID)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/999/15974999_20261229180616_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604480997"
@@ -99,7 +141,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604488806"
     },
     {
-      "title": "Seoul's Moon",
+      "title": "The Moon of Seoul",
       "artist": "진진경 (真真敬)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/365/15977365_20261230100122_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604486680"
@@ -159,7 +201,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604479870"
     },
     {
-      "title": "No Comfort (Vocal: Ji-Hye Jeong)",
+      "title": "No Comfort (Vocal: Jung Ji-hye)",
       "artist": "러블리벗 (Lovelybut)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/69/372/15969372_20261228173424_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604467304"
@@ -259,48 +301,6 @@
       "artist": "강민정",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/638/15968638_20261228163536_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604465897"
-    },
-    {
-      "title": "Because it was all love to me.",
-      "artist": "민하",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/488/15968488_20261228154733_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604465084"
-    },
-    {
-      "title": "Where Love Has Passed",
-      "artist": "하비(최성용)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/604/15974604_20261229161433_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604479665"
-    },
-    {
-      "title": "Present",
-      "artist": "세이수미",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/583/15974583_20261229160527_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604479524"
-    },
-    {
-      "title": "RIGHT TO REMAIN SILENT",
-      "artist": "호미들",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/115/15973115_20261229100118_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604474891"
-    },
-    {
-      "title": "Fly Muzik",
-      "artist": "100KGOLD",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/157/44/430/15744430_20261217134403_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604354698"
-    },
-    {
-      "title": "Farewell gift",
-      "artist": "신서윤",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/726/15967726_20261229170242_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604462581"
-    },
-    {
-      "title": "Last winter",
-      "artist": "prr",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/652/15974652_20261229165437_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604479865"
     }
   ]
 }
