@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-31T20:01:33.311Z",
+  "generatedAt": "2027-01-01T07:21:06.381Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Haneul Haneul",
+      "artist": "파란노을 (Parannoul)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/244/15945244_20261221151125_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604397072"
+    },
+    {
+      "title": "Purple Postcard",
+      "artist": "남궁진",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/955/15977955_20261230143120_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604488845"
+    },
+    {
+      "title": "One step",
+      "artist": "동현 (KickFlip)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/656/15974656_20261229165738_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479872"
+    },
+    {
+      "title": "Feat. Shane, Khakii",
+      "artist": "LOTI (로티)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/662/15968662_20261228163846_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604465964"
+    },
+    {
+      "title": "Breathing You",
+      "artist": "SOONHO (순호)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/951/15977951_20261230142723_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604488832"
+    },
+    {
+      "title": "What remains after a breakup",
+      "artist": "김한결",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/982/15977982_20261230144618_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604488938"
+    },
     {
       "title": "Unbelievable (snorting)",
       "artist": "장용훈 (IDID)",
@@ -13,6 +49,18 @@
       "artist": "Def.",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/517/15977517_20261230104327_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604487206"
+    },
+    {
+      "title": "PIECE",
+      "artist": "데일로그 (Dailog)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/948/15977948_20261230142413_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604488828"
+    },
+    {
+      "title": "Gift",
+      "artist": "정다은",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/950/15977950_20261230142645_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604488830"
     },
     {
       "title": "His name is Jesus Christ",
@@ -39,6 +87,24 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604486969"
     },
     {
+      "title": "Glass slipper",
+      "artist": "Lucidskin",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/877/15977877_20261230135340_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604488505"
+    },
+    {
+      "title": "Biceps",
+      "artist": "타카피 (T.A.-COPY)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/939/15977939_20261230142114_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604488806"
+    },
+    {
+      "title": "Seoul's Moon",
+      "artist": "진진경 (真真敬)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/365/15977365_20261230100122_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604486680"
+    },
+    {
       "title": "WIN",
       "artist": "유리(YURI)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/638/15977638_20261230113229_500.jpg",
@@ -49,6 +115,12 @@
       "artist": "b!ni (비니!)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/407/15977407_20261230100521_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604486788"
+    },
+    {
+      "title": "False Dawn",
+      "artist": "GENRE (장르)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/524/15977524_20261230105231_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604487251"
     },
     {
       "title": "feat. DJ Vamos",
@@ -229,78 +301,6 @@
       "artist": "prr",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/652/15974652_20261229165437_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604479865"
-    },
-    {
-      "title": "imy",
-      "artist": "케일라(Kayla)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/158/04/395/15804395_20261218141323_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604374060"
-    },
-    {
-      "title": "No.1",
-      "artist": "롤링쿼츠 (Rolling Quartz)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/599/15974599_20261229161032_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604479579"
-    },
-    {
-      "title": "Not",
-      "artist": "박재정",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/729/15968729_20261228165239_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604466110"
-    },
-    {
-      "title": "26",
-      "artist": "배진영",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/67/193/15967193_20261228111332_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604461239"
-    },
-    {
-      "title": "skipping chores",
-      "artist": "justinforthis",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/58/681/15958681_20261224095232_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604440652"
-    },
-    {
-      "title": "Soft Landing (feat. Gyeongmo)",
-      "artist": "TSLW",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/596/15974596_20261229160830_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604479574"
-    },
-    {
-      "title": "honey",
-      "artist": "Kate Kim",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/598/15974598_20261229160932_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604479577"
-    },
-    {
-      "title": "Are you okay?",
-      "artist": "432Hz",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/487/15968487_20261228154730_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604465078"
-    },
-    {
-      "title": "STRANGE",
-      "artist": "WOOAH (우아)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/040/15968040_20261228144222_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463660"
-    },
-    {
-      "title": "Only the voice remains.",
-      "artist": "안담우",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/69/373/15969373_20261228173446_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604467309"
-    },
-    {
-      "title": "If we ever meet again someday,",
-      "artist": "란 (RAN)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/406/15973406_20261229112156_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604475985"
-    },
-    {
-      "title": "Keep Me Warm",
-      "artist": "프리멜로",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/186/15968186_20261228150535_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604464227"
     }
   ]
 }
