@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2027-01-01T20:10:39.175Z",
+  "generatedAt": "2027-01-02T06:51:47.558Z",
   "count": 50,
   "songs": [
+    {
+      "title": "Forever",
+      "artist": "잭킹콩 (JKC)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/466/15973466_20261229114552_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604476193"
+    },
+    {
+      "title": "Back to you",
+      "artist": "Aden (에이든)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/69/402/15969402_20261228174318_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604467382"
+    },
+    {
+      "title": "Twilight Blues",
+      "artist": "김용빈",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/78/029/15978029_20261230152022_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604489139"
+    },
+    {
+      "title": "At that time, we",
+      "artist": "자자 (ZAZA)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/660/15974660_20261229165933_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479889"
+    },
+    {
+      "title": "leave it open",
+      "artist": "오세웅 (OH SHE WOONG)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/78/028/15978028_20261230151927_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604489137"
+    },
+    {
+      "title": "Feat. NODY CIKA",
+      "artist": "CIELO",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/78/001/15978001_20261230151425_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604489065"
+    },
     {
       "title": "Triumph Is Mine",
       "artist": "Yudai Takenaka (다케나카 유다이/竹中 雄大)",
@@ -27,6 +63,12 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604499179"
     },
     {
+      "title": "Didn't You Know (Feat. Seo Joon, Sol) (Prod. Kwonyul)",
+      "artist": "Dowhaji (도화지)",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/597/15974597_20261229160831_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604479576"
+    },
+    {
       "title": "10th Anniversary Ver.",
       "artist": "PERCENT",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/463/15973463_20261229114451_500.jpg",
@@ -37,6 +79,12 @@
       "artist": "마야",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/78/016/15978016_20261230151729_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604489124"
+    },
+    {
+      "title": "amigo!",
+      "artist": "Nois",
+      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/107/15968107_20261228145224_500.jpg",
+      "link": "https://www.melon.com/song/detail.htm?songId=604463909"
     },
     {
       "title": "The Song of the Loner",
@@ -81,7 +129,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604488938"
     },
     {
-      "title": "This is ridiculous. (snorting)",
+      "title": "This is ridiculous. (Snorting)",
       "artist": "장용훈 (IDID)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/999/15974999_20261229180616_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604480997"
@@ -129,7 +177,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604486969"
     },
     {
-      "title": "Glass slipper",
+      "title": "Glass Slipper",
       "artist": "Lucidskin",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/877/15977877_20261230135340_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604488505"
@@ -141,7 +189,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604488806"
     },
     {
-      "title": "The Moon of Seoul",
+      "title": "Seoul's Moon",
       "artist": "진진경 (真真敬)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/365/15977365_20261230100122_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604486680"
@@ -237,7 +285,7 @@
       "link": "https://www.melon.com/song/detail.htm?songId=604479582"
     },
     {
-      "title": "But you…",
+      "title": "But you...",
       "artist": "이솔로몬",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/653/15974653_20261229165535_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604479868"
@@ -253,54 +301,6 @@
       "artist": "이창현 (JD)",
       "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/77/540/15977540_20261230110440_500.jpg",
       "link": "https://www.melon.com/song/detail.htm?songId=604487300"
-    },
-    {
-      "title": "You Are My Reason",
-      "artist": "성이언",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/053/15968053_20261228144428_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604463701"
-    },
-    {
-      "title": "A song that puts you to sleep",
-      "artist": "Labäda Bu (라바다부)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/594/15968594_20261228161328_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604465760"
-    },
-    {
-      "title": "You are my warmest winter.",
-      "artist": "란 (RAN)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/187/15968187_20261228150536_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604464228"
-    },
-    {
-      "title": "BREATH",
-      "artist": "어린제독",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/979/15974979_20261229180012_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604480949"
-    },
-    {
-      "title": "There's a man.",
-      "artist": "김기태",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/74/605/15974605_20261229161434_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604479667"
-    },
-    {
-      "title": "Good Morning Sun",
-      "artist": "윤종신",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/287/15973287_20261229103817_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604475398"
-    },
-    {
-      "title": "Holiday Remix",
-      "artist": "KickFlip(킥플립)",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/73/283/15973283_20261229103714_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604475394"
-    },
-    {
-      "title": "Alias",
-      "artist": "강민정",
-      "image": "https://cdnimg.melon.co.kr/cm2/album/images/159/68/638/15968638_20261228163536_500.jpg",
-      "link": "https://www.melon.com/song/detail.htm?songId=604465897"
     }
   ]
 }
